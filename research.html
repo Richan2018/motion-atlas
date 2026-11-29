@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#181d18">
+  <title>动效研究与文章 · Motion Archive</title>
+  <meta name="description" content="按精选收录日期查找动效论文、Apple 动画研究和创作者拆解。">
+  <link rel="icon" href="motion-archive-icon-v2.ico">
+  <link rel="stylesheet" href="style.css?v=20261129-research1">
+  <link rel="stylesheet" href="research.css?v=1">
+</head>
+<body>
+  <div class="app reading">
+    <aside>
+      <a class="brand" href="./"><span class="brandmark">m<span>↗</span></span><span>MOTION<br>ARCHIVE</span></a>
+      <div class="side-label">你的灵感档案</div>
+      <a class="nav research-nav" href="./">全部精选 <span aria-hidden="true">↗</span></a>
+      <a class="nav active research-nav" href="research.html" aria-current="page">动效研究与文章</a>
+      <div class="sidebar-foot"><span class="pulse"></span> 公开的设计参考资料库<br><small>论文 · 实践 · 创作者拆解</small></div>
+    </aside>
+    <main>
+      <header>
+        <div class="eyebrow">MOTION READING <span>DESIGN REFERENCE LIBRARY</span></div>
+        <div class="reader-intro">
+          <span class="reader-flag">延伸阅读</span>
+          <h1>动效研究与文章</h1>
+          <p>把每日精选里的论文、Apple 动画研究、工程指南和创作者拆解集中放在这里。按收录日期回看，每条保留原文链接和可借鉴的做法。</p>
+        </div>
+        <div class="stats"><div><b id="readingCount">—</b><span>条阅读条目</span></div><div><b id="readingDays">—</b><span>天有独立阅读</span></div></div>
+      </header>
+      <section class="library reading-library" aria-label="按收录日期查阅">
+        <div class="section-top"><div><span class="eyebrow">READING INDEX</span><h2>按日期读文章</h2></div></div>
+        <div class="reading-controls">
+          <label class="search"><span aria-hidden="true">⌕</span><input id="readingSearch" type="search" placeholder="例如 SwiftUI、弹簧、生成式 UI" aria-label="搜索文章、作者或关键词"></label>
+          <label class="reading-date">收录日期<select id="readingDate"><option value="">全部日期</option></select></label>
+        </div>
+        <p id="readingStatus" class="result-bar" role="status">正在读取文章…</p>
+        <div id="readingList"></div>
+        <noscript><p>请启用 JavaScript 查看归档，或返回<a href="./">精选首页</a>。</p></noscript>
+      </section>
+      <footer><span>MOTION ARCHIVE</span><span>阅读条目不计入主案例数量 · 原作版权归各创作者所有</span></footer>
+    </main>
+  </div>
+  <script type="module" src="research.mjs?v=1"></script>
+</body>
+</html>

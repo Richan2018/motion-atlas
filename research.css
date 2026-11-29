@@ -1,0 +1,24 @@
+.reading .reader-intro{padding:46px 0 12px;max-width:750px}
+.reader-flag{display:inline-block;border:1px solid #c9d4ad;border-radius:99px;padding:6px 12px;background:#e3e9d1;font-size:12px}
+.reading h1{margin:14px 0 11px}
+.reader-intro p{color:#4d5748;line-height:1.85;max-width:42em;font-size:15px;margin:0 0 9px}
+.reading .reading-library{max-width:1260px}
+.reading-controls{display:flex;gap:14px;align-items:end;margin:22px 0 14px}
+.reading-controls .search{width:min(440px,100%);margin:0}
+.reading-date{display:grid;gap:5px;color:#4d5748;font-size:12px}
+.reading-date select{height:44px;border:1px solid #d4d8cc;border-radius:9px;background:#fff;padding:0 12px;color:var(--ink)}
+.reading .result-bar{min-height:26px}
+.reading-day{display:grid;grid-template-columns:minmax(100px,1fr) minmax(0,5fr);gap:14px;border-top:1px solid var(--line);padding:22px 0}
+.reading-day h3{font:700 15px/1.4 'Space Grotesk',sans-serif;margin:5px 0;white-space:nowrap}
+.reading-day h3 span{display:block;font:400 11px/1.5 'Noto Sans SC',sans-serif;color:#56634d;margin-top:5px}
+.reading-stack{display:grid;gap:10px;min-width:0}
+.reading-item{margin:0;background:#fff;border:1px solid #dce1d3;border-radius:12px;padding:17px 19px;min-width:0;overflow-wrap:anywhere}
+.reading-item h4{font-size:17px;font-weight:700;line-height:1.48;margin:0 0 8px;color:var(--dark)}
+.reading-item p{line-height:1.8;color:#4d5748;margin:0 0 7px;font-size:13px}
+.reading-item details{margin:8px 0 4px;font-size:12px;color:#384430}
+.reading-item summary{cursor:pointer;width:fit-content;padding:8px 0}
+.reading-item details p{white-space:pre-line}
+.reading-links{display:flex;flex-wrap:wrap;align-items:center;gap:5px 15px;margin-top:2px}
+.reading-links a{display:inline-flex;align-items:center;min-height:36px;color:#344b28;text-underline-offset:3px;overflow-wrap:anywhere}
+.reading-links .primary{font-weight:700}
+@media (max-width:760px){.reading .reader-intro{padding:27px 0 8px}.reader-intro p{font-size:13px}.reading-controls{align-items:stretch;flex-direction:column;gap:11px}.reading-date{max-width:250px}.reading-day{grid-template-columns:1fr;gap:7px;padding:17px 0}.reading-day h3 span{display:inline;margin-left:10px}.reading-item{padding:15px}.reading-item h4{font-size:16px}}
