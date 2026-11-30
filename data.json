@@ -1,6 +1,6 @@
 {
   "title": "UI 与动效设计精选",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "modules": [
     "UI设计",
     "UI动效",
@@ -10,6 +10,805 @@
   ],
   "archiveNote": "按原交付日期保存；原作发布日与热度观察日见各案例。历史收录保留当时数量，不用重复案例补足新配额。",
   "days": [
+    {
+      "date": "2026-11-30",
+      "title": "2026-11-30｜UI 与动效设计精选",
+      "fullText": "# 2026-11-30｜UI 与动效设计精选\n\n共 32 个案例（UI设计 6、UI动效 10、趣味交互 5、AI产品宣传 5、AI制作动画 6）。\n\n先看 Glass Lens，只有透镜内的文字被放大、弯折；再看 QuiverAI，拿同一颗苹果讲清楚生成后的路径为什么还能编辑。想做等待反馈，Sigil 也值得看：真实进度停住时，光还在原处呼吸，不假装任务在往前走。\n\n## 一、UI 设计｜6 个\n\n1. **[Carnilove｜把品牌斜角做成电商组件规则](https://ashfall.studio/work/carnilove/)**｜Ashfall Studio；基础品牌识别 Design Bridge and Partners｜2026 年项目；CSS Design Awards 2026-11-29 日选，不等于首发\n\n手机上的酒红、奶白和大号字体让两块内容一眼分层。工作室说明以标识的 13° 斜度建立表现性排版，同时让卡片、按钮与网格组成统一的组件系统。可借鉴把可变的品牌倾斜节奏放在标题或构图，给商品检索的基础组件保留稳定的对齐规则。\n\n核验：核对工作室案例和顾客官网源码；实见工作室原始手机实拍，未操作线上购买。\n\n热度：CSSDA 日选，评审 8.16/10，非访问量（11-30 核对）\n更多：[原站](https://carnilove.ashfall.studio/) · [11 月 29 日设计日选](https://www.cssdesignawards.com/sites/carnilove/50460/)\n\n2. **[Arc Marumo｜把作品目录排成录像带转盘](https://www.arcmarumo.com/)**｜Arc Marumo｜2026-10-22 CSSDA 日选；2026-11-29 Global Web Design Awards 日选，不是新上线\n\n米白 CRT 外壳里，带着海报封面的录像带是案例入口，底部还有时码和黑白状态。首页明确提示左右键换项、回车打开中央项目。可借鉴既用物件当导航，也用明确提示建立焦点和确认动作；不必让用户先猜隐喻才看到内容。\n\n核验：实见创作者分享图和原站正文键盘提示；未实测运行中的按钮响应。\n\n热度：CSSDA 评审 8.18/10；GWDA 页无公开评审分或访问量（11-30 核对）\n更多：[10 月较早日选](https://www.cssdesignawards.com/sites/arc-marumo/50292/) · [11 月 29 日再次收录](https://globalwebdesignawards.com/sites/arcs-portfolio)\n\n3. **[Rec League｜把推荐聚成一张有主人的书桌](https://apps.apple.com/us/app/rec-league/id6754098371)**｜Lyric Technologies, Inc.｜2026-11-27 App Store 1.0.51；已上线，不是首发\n\n收藏页用连续橘色底与小尺寸、多物件拼贴讲个人趣味，搜索改用浅底与统一的商品图网格。两处视觉密度不同，是因为前者让人认识收藏者，后者让人比较结果。可借鉴为同类内容保留两种卡片密度，不拿搜索网格套所有入口。\n\n核验：实见发布方上传美国 App Store 的主页、收藏、问答和搜索静态界面；未安装。\n\n热度：美国 App Store 4.9/5，562 条评分、编辑推荐（11-30 核对；非总下载量）\n更多：[产品与作者说明](https://recleague.com/about-us)\n\n4. **[Leica LUX｜把关键参数稳在取景器下沿](https://leica-camera.com/en-int/photography/leica-apps/leica-lux)**｜Leica Camera AG｜2.0.0 为 2026-10-07，2.1.3 为 2026-11-20；已上线\n\n原图把取景画面和黑色控制带明确分开，曝光、感光度、速度与对焦排成一行，白色快门单独成为主动作。2.0 的说明还把跨应用的浏览统一到胶卷条。可借鉴更新表面材质和图库时，仍保持高频输入的固定位置。\n\n核验：实见徕卡官方取景器实拍图；共享胶卷条和 2.0 快捷菜单来自官方版本说明，不是实机测评。\n\n热度：美国 App Store 4.9/5，约 8,200 条评分（11-30 核对，非下载量）\n更多：[App Store 版本史 / 评分](https://apps.apple.com/us/app/leica-lux-pro-manual-camera/id6477182657) · [官方 2.0 改版说明](https://leica-camera.com/en-int/press/leica-camera-ag-expanding-its-ecosystem-iphone-photography)\n\n5. **[Hiromu Otsubo｜让风景成为长文的阅读入口](https://hiromuotsubo.me/)**｜Hiromu Otsubo｜2026-11-28 CSS Winner 提名；原站首发日未核\n\n开场把标题和一段引言放在几乎空白的左上，右侧是小幅肖像框；日轮、远山、树影沿下缘铺开，不在标题下面争夺同一区域。看到的是两条不同节奏：先读人，再进入风景。可借鉴在叙事网页里让主视觉从边缘进入，给正文和章节提示留固定位置。\n\n核验：拿到作者原站 HTML，实见 CSS Winner 原作截图；未实测滚动动画与声音。\n\n热度：提名页有 5 个赞、暂无评审分（11-30 核对；非浏览量）\n更多：[署名与提名日期](https://www.csswinner.com/details/hiromu-otsubo-a-story-in-shadows/19614)\n\n6. **[Sunlitt｜同一套日照刻度，让天空自己换色](https://developer.apple.com/articles/sunlitt/)**｜Flipping Hues｜2022 年夏上线，Apple 访谈 2025-06-09；老作参考\n\n同一个立方体地标和日照弧，在不同时间的蓝、浅绿、黄、橘背景中保留位置；移动的是太阳与投影，刻度没有随每种状态重排。可借鉴把读数骨架保持稳定，用背景颜色与小范围位移表达时间，不把色彩设成唯一线索。\n\n核验：实见 Apple Developer 原图四个手机画面，读创作者访谈；未实机体验。\n\n热度：2024 Apple Design Award 入围，非下载量（11-30 核对）\n更多：[原作 App Store](https://apps.apple.com/us/app/id1628751457)\n\n## 二、UI 动效｜10 个\n\n1. **[Glass Lens｜放大镜只改写镜片下面的文字](https://raw.githubusercontent.com/BigTsung/SwiftUI-Motion-Library/main/Docs/gifs/glass-lens.gif)**｜BigTsung｜2026-11-04，Motion Library 0.5.0 加入；组件演示\n\n固定的文本卡片是尺度参照，圆形镜片一移动，只有镜片内的行变大、边缘弯向不同方向，外面的字不动。做局部放大时可分开控制中心、作用半径和放大率，再让边缘采样渐渐回到 1 倍，而不是缩放整层。\n\n核验：解码作者 3 秒 GIF并核对源文件，用 0.80、1.60 秒两帧确认镜片移动时字形在局部放大和弯折。 未运行 iOS 真机，不推断设备效果。\n\n热度：11 月 29 日所见仓库 6 星，非演示观看量\n更多：[发布记录](https://github.com/BigTsung/SwiftUI-Motion-Library/releases/tag/0.5.0) · [SwiftUI 封装](https://github.com/BigTsung/SwiftUI-Motion-Library/blob/main/Sources/MotionShaders/GlassLens.swift)\n\n2. **[Brandon Yasin｜导航先缩成杂志封面，再放大进入内页](https://brandonyasin.com/)**｜Brandon Yasin（设计）、Aslan GM（开发）｜2026-11-04 作者拆解，原站首发日未确认\n\n原站把 Cases、Archive 和 About 都当作桌上封面。总览把全页缩回并排的卡片，选中的刊物再放大占满同一视口。组件化时尽量复用标题和首图，让它们既能做目录辨识锚，也能带着同一身份进入内页。\n\n核验：解码 9.6 秒作者导航录屏，确认全页、并排封面和另一整页连续交替；原站响应正常。 没有独立测试手势或手机上的转场。\n\n热度：未找到公开访问量或播放量\n更多：[作者原录屏](https://tympanus.net/codrops/wp-content/uploads/2026/11/02-Navigation-web-optimized.mp4) · [作者拆解](https://tympanus.net/codrops/2026/11/04/brandon-yasin-portfolio/)\n\n3. **[Brice Deguigne｜选项目时，粒子在同一座展厅重新结形](https://www.bricelab.dev/)**｜Brice Deguigne｜2026-11-25 作者拆解；组件首上线日未确认\n\n不是三维展厅的整屏淡入淡出：建筑视点没换，中央亮点先拆散，再合成另一幅体积清楚的形体。借鉴时把环境、镜头和信息区的参照锁住，让粒子的变化真正对应项目切换，不在每次点击都重建场景。\n\n核验：解码作者项目切换和指针悬停两段录屏，见粒子云及亮边在固定场景中改变，取 9.18 秒 Projects 录像对照。 没在设备上跑 WebGPU，也未测渲染性能。\n\n热度：未找到公开播放量\n更多：[项目转场原录屏](https://tympanus.net/codrops/wp-content/uploads/2026/11/projects.mp4) · [技术拆解](https://tympanus.net/codrops/2026/11/25/brice-deguigne-3d-portfolio/)\n\n4. **[Inkwell｜转动选择环，句子只亮起跟选择有关的一段](https://tympanus.net/codrops/wp-content/uploads/2026/11/propagande-inkwell-after-optimized.mp4)**｜SavoirFaire©（设计）、Propagande（开发）、Thomas Monavon（动效）｜2025 旧作；作者于 2026-11-20 发前后版本拆解\n\n之前转一次就重写一整段，观众得重新找变化；最终版保留句式，转盘只点亮所选词关联的部分。圆点的位置告诉人选中了哪一档，固定文字又保住阅读上下文。这种分工比用长动画强调所有改动更清楚。\n\n核验：实看作者 Before/After 录屏；最终版 6.38 秒可见亮点从右到上再往左走、中心高亮片段跟着变。 现场官网此次请求返回 503，首链用可直接看的作者成品录屏；只判断录屏。\n\n热度：作者记载 Awwwards Site of the Day / Developer Award，非播放量\n更多：[作者前后拆解](https://tympanus.net/codrops/2026/11/20/further-together-inside-propagande/) · [设计署名](https://www.commarts.com/project/37866/inkwell)\n\n5. **[MenuXL｜让字先响应指针，内容区再把舞台让回来](https://www.menuxl.fr/)**｜Amandia Kuoch（设计）、Propagande（开发）、MenuXL｜2025 旧作；作者拆解 2026-11-20\n\n把夸张运动预算留给欢迎页：进入先见一整句巨型字，指针扰动后字母解体，进入作品内容就把层次和留白收住。借鉴时让文字虽然会动，但有一个安静的可读状态，不要让整站的每一段同时抢焦点。\n\n核验：解码 24.38 秒制作方录像，看到大字在一屏内旋转散开，随后过渡到作品画面；原站可达。 触发关系来自开发方说明，未独立操作原站；不把录像剪辑总时长当 UI 动效时长。\n\n热度：作者记载 Awwwards Site of the Day，非播放量\n更多：[开发方录像](https://tympanus.net/codrops/wp-content/uploads/2026/11/propagande-menuxl-optimized.mp4) · [开发方拆解](https://tympanus.net/codrops/2026/11/20/further-together-inside-propagande/)\n\n6. **[Genies｜从全身构图推近到面部，再展开灯光工具](https://tympanus.net/codrops/wp-content/uploads/2026/11/genies-3.mp4)**｜MetaLab 设计团队；Yoann Baunach（动效）｜2022 设计旧作；团队成员于 2026-11-11 回顾\n\n整身先提供人物身份；靠近时侧边的工具轴没有消失。选择灯光后，底部面板展开而人物留在同一舞台，脸部颜色跟随色样改变。借鉴时把工具切换与镜头选择分成两层，让对比只改变一个观察变量。\n\n核验：解码 20.70 秒作品录像：全身、近景、Lights 面板和脸部光色变化均可见。 作者回顾中的画面，不视为当前 App 功能。\n\n热度：未找到该片公开播放量\n更多：[成员访谈及团队署名](https://tympanus.net/codrops/2026/11/11/stefano-de-rosa-day-after/)\n\n7. **[They Are Coming｜剪辑轨上的片段，实时变成立方体的光](https://www.patrickheintzmann.com/they-are-coming)**｜Patrick Heintzmann；音乐 573｜2026-11-13 作者拆解；原站首发日未确认\n\n每条轨道控制一种效果、片段按拍点吸附，编辑器里的时间指针一过，上方网格就变形，观众不必等剪完导出才看结果。做以音乐为基准的动效工具，可以让拍点吸附只负责对齐，让最终参数在片段里单独可编辑。\n\n核验：解码作者 20.60 秒编辑器录屏，见时间指针位移时上方立方体线框同步换状态，片段参数在同一面板浮出。 核验的是编辑器录屏，不是实物投影现场或可用商业插件。\n\n热度：未找到编辑演示播放量\n更多：[作者编辑器录像](https://tympanus.net/codrops/wp-content/uploads/2026/11/codrops_they-are-coming_editor_1600x900_v3-optimized.mp4) · [作者实现拆解](https://tympanus.net/codrops/2026/11/13/they-are-coming/)\n\n8. **[Gemini｜从输入等待的蓝光，过渡到结果区域的色彩](https://tympanus.net/codrops/wp-content/uploads/2026/11/gemini_animation.mp4)**｜Google Gemini；录屏收录于 Stefano De Rosa 访谈｜录屏发布 2026-11-11，该版本原上线日未确认\n\n结果没出现前，界面保持在原对话空间，输入区状态先发生变化；然后气泡和图片落在原来的层级，上部氛围才更亮。值得学的是把等待和结果放在同一条视觉路径，不是把颜色当真实百分比。\n\n核验：解码 16.63 秒录屏，从输入框和键盘、等待时细线与蓝色氛围到附动图结果后的绿色区域。 原产品的记录，未复跑同一版本；不能据此断言颜色含义、颜色提取或进度算法。\n封面待补：录像中的结果动图作者未标明，暂不取帧转载；保留公开录屏。\n\n热度：未找到录屏公开播放量\n更多：[录屏上下文](https://tympanus.net/codrops/2026/11/11/stefano-de-rosa-day-after/) · [产品原站](https://gemini.google.com/)\n\n9. **[Vercel Backends｜剥开卡角才露出里的蓝图](https://vercel.com/)**｜Vercel 网站团队（个人未署名）｜录屏收录于 2026-11-14 regards.design 文章；原上线日未确认\n\n未悬停时只露出一点亮蓝；进入卡片后，白色表面沿对角翻起，边缘有一条软阴影，底下的能力标签才露出，移开再折回。让翻起方向和内容揭示共用一条边，悬停就带来信息而不只是材质。\n\n核验：云端 Chromium 在 Vercel 官网 Recently shipped 对 Backends 卡片实测悬停，静置和悬停截图对照确认翻开；另解码公开录屏确认收回。 桌面宽屏实测，未测试触屏和键盘；封面是第一方官网的现场截图，不使用第三方录像帧。\n\n热度：无公开卡片播放量\n更多：[公开录屏：卡片悬停段](https://www.regards.design/blog/best-website-animation-inspiration-sites)\n\n10. **[Clerk｜移入时用品牌色把图形与名字配成一对](https://clerk.com/)**｜Clerk 网站团队（个人未署名）｜录屏收录于 2026-11-14 regards.design 文章；原上线日未确认\n\n格子面积保持不变，先用轮廓做低对比目录；选中的格子才把图标抬起来填品牌色，名字贴着图标露出来。借鉴时给未悬停状态保留足够辨识度，不用靠多个格子同时跳动。\n\n核验：云端 Chromium 在 Clerk 官网 Integrations 对 Supabase 卡片实测悬停，静置为灰色轮廓，悬停后出现绿色实心标记与名称；相邻格子不追加提示。 桌面宽屏实测，未测试触屏和键盘；封面是第一方官网的现场截图，不使用第三方录像帧。\n\n热度：无公开卡片播放量\n更多：[公开录屏：卡片悬停段](https://www.regards.design/blog/best-website-animation-inspiration-sites)\n\n## 三、好玩的交互｜5 个\n\n1. **[Pixel Worlds · Sigil｜进度停住，光还在呼吸](https://finktheartist.tech/pixel-worlds)**｜Justin Finkelman｜2026-11-11（Sigil 公开源码提交，非首映日期）\n\n像素石盘绕着一颗游火。知道进度时，让光点指向真实百分比；进度暂时停下，光仍在原处呼吸，不靠假进度制造忙碌。到 100% 后再表演一段召唤，让任务状态与装饰性收尾各管一件事。\n\n核验：抽看作者 47.57 秒原始演示的连续帧：约 38.5–40 秒读数在 44%，光点仍在同一个角度附近亮暗变化；约 41.5–43.5 秒进度到 100% 后，光收向环心再显出角色。 另实测原作固定 40% 演示，两个画面读数都为 40%，圆弧终点不动，游火在原处闪动。 演示鼠标与任务由脚本驱动，未测试真实导出或读屏。\n\n热度：GitHub 项目 33 星（11/30），非影片播放量\n更多：[Sigil 可试玩](https://pixel-worlds.vercel.app/sigil/) · [作者演示原片](https://finktheartist.tech/assets/pixel-worlds/reel.mp4) · [原作固定 40% 演示](https://pixel-worlds.vercel.app/sigil/?p=0.4)\n\n2. **[Greenwich EMS｜一笔捐款的提示退场，总进度继续留在原位](https://www.mograph.life/work/greenwich-ems-interactive-fundraising-animation)**｜Ilya Gusinski / MoGraph Life｜2026-11-09（制作方案例元数据，非活动举办日）\n\n救护车前进让画面有底层循环。每次收到事件，屏幕上方短暂亮出这一笔，右侧温度计只调整累积高度；提示走了，累计状态不走。用途上可拆成三条互不阻塞的通道：环境循环、一次性应答和持久数据。\n\n核验：解码作者的 22.83 秒互动录屏并对比多帧。约 6 秒显示样本增量、温度计抬升，约 11 秒提示离开而液面留在更高处，约 13 秒弹出感谢。 只有原作者控件录屏，未操作直播控制器；数值是演示，不是实际募集额。\n\n热度：原片播放量未公开\n更多：[原作互动录屏](https://media.mograph.life/mk2-cache/file/1510)\n\n3. **[Magnet Grid｜只有离指针近的点才被吸过去](https://guanmo-ai.github.io/ui-moments/gallery/originals/visual.html#magnet-grid)**｜Guanmo AI / UI Moments｜2026-11-26（0.1.0 公开源码，已有此组件）\n\n指针靠近一片点时，离它最近的点位移更大、颜色更深，远处的点还在原位。移出即退回中性的矩阵。80 px 局部影响与 11 px 最大偏移可以分开调，强的那一下不会牵动整个背景。\n\n核验：在云端桌面 Chrome 打开作者原作，测试鼠标、移出和右方向键。一次悬停让 40 点中 29 点受影响，最靠近的位移约 10.3 px；移出后全归零，键盘可以独立移动吸引中心。 只测桌面指针、单键和复位，不外推触屏或读屏。\n\n热度：GitHub 项目 280 星（11/30），非此单项浏览量\n更多：[原始 0.1.0 源码版本](https://github.com/guanmo-ai/ui-moments/commit/bfcc25518294d316a16c3821b05bcf1f1a85266a)\n\n4. **[Modus｜鼠标经过之后，字符里还有一阵流体余波](https://modus.fantik.studio/)**｜Fantik Studio｜2026-11-10（制作方 Three.js 论坛公开拆解，非网站上线日）\n\n鼠标轨迹不是一条始终跟着坐标的线。旧轨迹还留在原处往周围扩，字符再按亮度依次浮现和消失，像桌面上一滴墨被搅动。借鉴时让文字和按钮保持可辨读，只把余波放到背后的表现层。\n\n核验：解码作者发布的约 4 秒单独 hover 录屏，以及在整页中的第二段录屏。对比连续帧：画线转弯后，旧线段拓宽、轮廓分开，主标识在黑底上还是能读到。 未在网站独立操作 WebGL；作者称效果只用于桌面首屏。\n\n热度：作者原帖 60 浏览（11/30），非网站访问量\n更多：[作者发布与实现拆解](https://discourse.threejs.org/t/modus-a-webgl-landing-where-the-cursor-stirs-a-fluid-drawn-in-ascii/96991) · [作者整页录屏](https://canada1.discourse-cdn.com/flex035/uploads/threejs/original/3X/1/7/174f5e58b89f1d245ca243b32e56751d3daea650.mp4)\n\n5. **[Pastel Drive｜送完货，颜色是直接还给沿路的世界](https://muliache.itch.io/pastel-drive)**｜Muliache Games（作者论坛名 iolmao）｜2026-11-09（The Great Storm 更新开发日志）；11-10（作者原片公开帖）\n\n这款公路小品把递送目标落在场景里，而非只加一行分数。作者设计每类送件恢复一种颜色通道；录屏里的车与弯道连续前进，扫过画面的边缘把状态变化显示出来。可借鉴的是让结果先改变玩家正在看的世界，再让薄薄的 HUD 补充数值。\n\n核验：解码作者在论坛上传的 25 秒实录，核对约 7–12 秒的道路色调/波前变动和约 19–23 秒路灯、车辆和路旁提示，能看到同一个场景状态继续变化。 各类递送恢复一个 RGB 通道来自作者说明；未逐项实测投递、触屏或键盘。\n\n热度：Three.js 作者原帖 87 浏览（11/30），非游玩次数\n更多：[作者独立站](https://www.pasteldrive.com/) · [作者论坛实录](https://discourse.threejs.org/t/pastel-drive-a-cozy-browser-driving-game-where-deliveries-bring-the-colors-back/97000)\n\n## 四、AI 产品宣传动画｜5 个\n\n1. **[QuiverAI Arrow 2｜用同一颗苹果把 SVG 的可编辑性讲清楚](https://www.youtube.com/watch?v=NVlY2asdO5A)**｜QuiverAI｜原片 2026-11-09 发布；Arrow 2 模型发布是 2026-09-07。\n\n始终用同一颗苹果当参照。传统描摹段先放大边缘，再把蓝色路径铺满果肉；Arrow 段用小状态条依次提示分析形状、标记锚点，再把苹果拆成若干可编辑部件。最值得借鉴的是不换主体就切换比较维度：先看视觉相似度，再看路径结构。\n\n核验：查原片公开元数据，另解码同片公开备份 44.65 秒，实看蓝色路径、25–27 秒标锚点和后段分层、锚点数对照。封面取 25.6 秒。 1,365 和 26 是影片对这一个示例的标注，不是普遍效果或速度实测。未运行产品。\n\n热度：截至 11/30，原片 YouTube 页面 52 次播放、1 赞。\n更多：[矢量化官方说明](https://docs.quiver.ai/app/prompt-guide#vectorize-a-raster-image) · [同片可播放备份](https://launchscene.app/v/quiverai-image-vectorization-with-arrow-2)\n\n2. **[Tripo Studio MCP｜让同一个机器人串起四步生成](https://www.tripo3d.ai/blog/tripo-studio-mcp)**｜Tripo Team｜官方发布页更新于 2026-11-27；不是 9 月 ChatGPT 插件宣传。\n\n一张小机器人图伴随输入框出现，倾斜的深色面板保持主体所处位置，右侧 Generate / Texture / Rig / Animate 依次打勾；随即用圆形转场把这个机器人带进深色展示画面。值得借鉴的是任务状态变化时主体不重做介绍，完成态也直接接着同一对象走。\n\n核验：解码官网嵌入 16.51 秒原片，实看连接卡、图像输入、工序勾选和终版模型镜头。封面取 10.2 秒。 这是宣传演示，不代表实际耗时或自动生成步骤都被逐项验证；未连接账户或提交任务。\n\n热度：官方嵌入无公开观看数字。\n更多：[官网同一 MP4](https://cdn-blog.holymolly.ai/media/production/tripo-studio-mcp-tripo-studio-mcp-introduction-65808c22c191.mp4)\n\n3. **[Cascadeur 2026.3｜把角色骨骼、面部控制器和结果并排给人看](https://www.youtube.com/watch?v=jp6aI4KMWOY)**｜Cascadeur｜原片 2026-11-26 发布。\n\n灰色制作视窗不藏操作：先在蜘蛛型结构和柔性肢体上显示 IK 链，再将角色面部和点位面板并排；视频动捕段把真人动作和骨骼结果同屏。可借鉴的是用稳定相机保留原参考与可继续编辑的控制位置，让人知道结果来自哪里。\n\n核验：查官方嵌入及原片元数据，解码同片公开备份 201.83 秒，实看蜘蛛、面部和视频动捕三个段落。封面取 28 秒。 官方说明中 MetaHuman 脸部功能是 Alpha，AI Cloud 是测试功能；不要把所有骨骼操作都当云 AI。没有实测跟踪质量。\n\n热度：截至 11/30，原片 YouTube 页面 23,423 次播放、500 赞。\n更多：[官方发布与功能区别](https://cascadeur.com/blog/view/cascadeur-2026-3-mcp-facial-animation-creature-animation) · [同片可播放备份](https://launchscene.app/v/cascadeur-2026-3-ik-chains-and-facial-animation-cascadeur-20)\n\n4. **[Kylon × ChatGPT｜用一条状态线把对话接到团队交付](https://x.com/kylon_ai/status/2125273272711319993)**｜Kylon Team｜官方说明 2026-11-19；原帖 2026-11-24 UTC / 11-25 中国时间。\n\n开头用 Slack、日历和 ChatGPT 的快切表现上下文散落；后半保持同一活动承接画面，在顶栏推进发进房间、团队审阅、生成物料、批准、看结果。橙色三张卡片让生成产物从对话文本里跳出来。适合借鉴跨界面时如何持续提醒观众“现在做到哪一步”。\n\n核验：实看同一原帖的 28.35 秒公开备份，记录从对话变为审批房间和橙色物料的画面；官方说明交叉核对。封面取 17.7 秒。 原片的订单数字是片中示意，未核验商业结果，也未实际发帖、连接或授权。\n\n热度：LaunchScene 2026-11-27 快照约 1 千 X 播放；未独立核实实时数字。\n更多：[同片可播放备份](https://launchscene.app/v/kylon-kylon-chatgpt-doesn-t-know-your-team-kylon-does-now-ky) · [官方功能说明](https://kylon.io/blog/kylon-in-chatgpt)\n\n5. **[Punchcard in Excel｜答案出现后，再把证据从表格里拉出来](https://www.youtube.com/watch?v=iLTFP1M7vRU)**｜Punchcard / Danny Alberson｜原片 2026-11-04 发布。\n\n没有把结果锁在一个助手气泡里：片中先看原表，随后压暗表格并把带引用的金额卡提出来，再切到关联文档。高亮只作用在“这一格数字凭什么可信”这个信息层级。可借鉴：把返回结果和可追溯证据分成两个清晰动作。\n\n核验：核实作者博客嵌入与 YouTube 原片元数据；解码同片备份 107.76 秒，实看 Excel 表、弹出引用卡和凭证切换。封面取 36.2 秒。 未做会计审计或性能验证；片中计时和厂商的收益描述不当实测。\n\n热度：截至 11/30，原片 YouTube 页面 56 次播放、1 赞。\n更多：[作者发布文章](https://blog.punchcard.com/posts/punchcard-in-excel) · [同片可播放备份](https://launchscene.app/v/punchcard-punchcard-in-excel-verify-agent-work-like-a-formul)\n\n## 五、AI 制作动画｜6 个\n\n1. **[Higgsfield 30 秒动画｜用停电前后的窗口建立因果](https://higgsfield.ai/blog/how-to-make-animated-video-with-ai)**｜Higgsfield｜页面标注 2026-11-26，正文称示例 11-27 制作。\n\n用人物三视参考/特写和卧室参考统一画面，再把一个动作写成一行时间码，最后注明音效。初稿电脑出现伪文字、停电不易读，修订版删去界面可读文字，并先建立邻居亮窗再让灯光消失。人工逐时间点改写失败镜头，再整体生成；模型产出并非严格等于提示行数。做界面/道具时，需真实可读的文案可以和动作拆开，后期再合成。\n\n核验：解码官网初稿和修订稿两支 30.08 秒 MP4，逐段抽帧比对。初稿屏幕有密集文字，修订稿可见室内灯光与窗外光线的变化。 样片创作方法为厂商说明；未复做、未评估普遍成功率。\n\n热度：未见示例独立播放统计。\n更多：[最终样片](https://cdn.sanity.io/files/s479xw3z/production/15f0ff2a5f4c76271a86a7cb740ecca23786620c.mp4) · [初次样片](https://cdn.sanity.io/files/s479xw3z/production/b489cba04ebcd0145935c7054fc02ab06471baf3.mp4)\n\n2. **[My Chicken Senpai｜把角色口音也写进角色表](https://higgsfield.ai/creator-hub/case-studies/14-million-organic-views-for-chicken-cottage-by-ali-san)**｜Ali San／Chicken Cottage Southall｜案例拆解 2026-11-26；两段单独上线日未核实。\n\n作者亲自写设定与对白，角色表同时固定衣着、表情和口音；Seedance 2.5 生成视频、对白与声音，作者在 CapCut 组接和细修。柜台的日常构图是视觉锚点，切去议会或能量戏反而更夸张。借鉴：系列作品给每个角色留形象、表现和声音三类可复用输入；把一集的锚点镜头固定在观众最熟悉的场景。\n\n核验：解码官网嵌入两支 33.33／37.80 秒公开片段，实看粉发常客在柜台与店长反打、纸张插入、暗色议会与能量效果。 非全季，只抽看公开片段。\n\n热度：厂商公开账号截图：截至 2026-11-14 的 12 个月合计 1,420 万 TikTok 帖子观看；不是这两支片的播放。\n更多：[片段一](https://cdn.sanity.io/files/s479xw3z/production/0a4e113f8ac6eb60088865da578522beb335f850.mp4) · [片段二](https://cdn.sanity.io/files/s479xw3z/production/a2cc4c5783d917c8d978b909c95ebc48624442f5.mp4)\n\n3. **[WormTrain｜用拥挤人群建立怪物的空间尺度](https://kling.ai/blog/kling4-work-creative-vision-production?tab=product-features)**｜Kim Sung-soo｜Kling AI 在 2026-10-27 放出制作条目和预告，正片首映日未确认。\n\nKling 原文称导演在 Kling 4.0 能拍出此前难实现的物体碰撞后恢复制作；不能据此断定全片参数。导演的办法是把异物放进非常日常且拥挤的尺度参照。自己做此类 VFX 可以用同一镜位优先验证挤压点、肩部前后遮挡和接触时序，再扩展到更广的镜头。\n\n核验：解码并查看官方 82.33 秒预告多处画面，含约 57–74 秒拥挤通勤人群、蠕虫从肩膀之间挤入及主角到密集虫群的剪接。 仅预告；模型分镜、提示词和具体工作流未公开。\n\n热度：未见预告独立播放统计。\n更多：[官方预告原视频](https://static-61.klingai-cdn-aws.com/kling-blog/presigned_url/b5a01105-09a7-4e0b-b70d-1e04e6714242_WT_trailer_Master_FI4k.mp4)\n\n4. **[Genghis: Birth of an Empire｜先验收分镜，再比较表演备选](https://higgsfield.ai/creator-hub/case-studies/authors-first-turned-genghis-storyboards-into-video-takes-in-minutes-with-higgsfield)**｜Authors First／Conn Iggulden｜制作拆解 2026-11-09；Authors First 平台列第一季于 2026-11-17 发布。\n\n团队先定真人编剧、手绘分镜和人物设计；在已审批的分镜上用 Nano Banana 做图，Seedance 2.5 生成多个表演版本，由导演及原作作者审选。工作流的关键不是每个版本重画分镜，而是用固定分镜横向比表演：动作、目光、停顿是否表达了同一叙事意图。\n\n核验：解码官网嵌入 123.76 秒官方预告并查看抽帧，实见帐篷内婴儿、低照度人像、远景马队与篝火群像。 只核验预告和公开制作材料，没有观看正剧。\n\n热度：未见预告可核独立播放。\n更多：[预告原视频](https://cdn.sanity.io/files/s479xw3z/production/4cac2dbc989de063498bbe4aea50702dc173638e.mp4) · [Authors First 正剧发布信息](https://watch.authorsfirst.com/browse)\n\n5. **[郁欣 Ivy《Want Me Back》｜拍摄当天为生成镜头留参考](https://www.youtube.com/watch?v=XoWZk9MPDxM)**｜Henry Tao／Double Shots／郁欣 Ivy｜官方 MV 2026-04-24；公开制作拆解 2026-09-19，历史参考。\n\n工作组在分镜阶段标出要生成的镜头，并在实拍日专门拍艺人和道具作一致性参考。厂商采访称团队用 Nano Banana Pro 产静帧、Seedance 2.0 生成视频，选中的镜头用 Topaz 增强，再由人工与实拍剪在一起。借鉴：实拍清单额外留与生成镜头匹配的光线、机位、服装和道具，不把参考留到后期临时找。\n\n核验：解码厂商访谈内嵌 179.40 秒 MV，查看覆盖全长的抽帧。金色广场、蓝色反光布棚与冷暖群舞并列。 各个画面使用何种工具的标注不完整，不将整支 MV 称为 AI 生成。\n\n热度：以官网文章和官网原版视频核验；未独立确认当前播放量。\n更多：[Double Shots 制作拆解与同作品视频](https://higgsfield.ai/creator-hub/case-studies/double-shots-music-videos-cinema-studio-higgsfield) · [采访里的 MV 原视频](https://cdn.sanity.io/files/s479xw3z/production/3223cb092ef07666022fbd2f6900501a93655458.mp4)\n\n6. **[Kellogg’s Back to School｜让背景群演各自有事可做](https://higgsfield.ai/creator-hub/case-studies/dream-slate-pictures-brings-40-years-of-indian-filmmaking-to-global-brands-with-higgsfield)**｜Dream Slate Pictures｜厂商制作拆解 2026-11-11，影片独立上线日未核实。\n\n制作人先手工准备剧本、分镜、人物和学校参考，再生成视频；校服作为独立道具参考，给背景学生分配不同任务，避免群体成为复制动作。剪辑、当地法语配音及调色独立完成。借鉴：在同一个群像提示里，按前中后景分配动作和节奏，验证背景动作再验收人物一致。\n\n核验：解码官网嵌入 47.07 秒成片，实见闹钟、校铃、双主角课桌反打与放学/课间奔跑场面。 模型只按制作者所称 Seedance，不推断版本；未复现。\n\n热度：案例称 Meta 平台合计超过 100 万观看，未独立复核平台统计。\n更多：[成片原视频](https://cdn.sanity.io/files/s479xw3z/production/5f61ec25c5d928b9999b0899ceb38088cc9453f8.mp4)\n\n## 延伸阅读（不计入案例）\n\n### 等待界面加一个能点的小动画，会感觉更快吗？\n\nMaría Esther Almaral Martínez、Cinthia Paola Pascual Cáceres、José Vicente Berná Martínez｜《Displays》2026 年 7 月刊。705 人经历三种实际都为 10 秒的等待。事后估计等了 7 秒或更短的比例：只有进度提示 35.9%，加会自己动的角色 36.6%，加可点按的角色 45.5%。两种角色颜色不同，且被动版总在互动版之前，不能把差异全归因于能不能点。\n\n做原型时保持颜色、素材、进度提示和真实等待时长一致，只改点按有没有回应。除了问「等了多久」，还要看结果出现时用户有没有注意到。已核对原文方法与附录 A2；未复现实验，也没有证据说明真实加载更快。\n\n[论文原文](https://doi.org/10.1016/j.displa.2026.103436) · [大学公开全文](https://rua.ua.es/server/api/core/bitstreams/b1284867-88e8-4243-b0f9-6a5195b512c8/content)\n\n### 把一段 AI 开关动画拆成冲刺、水花和收尾\n\nJustin Finkelman｜首发日未标。Sakuga VFX 的水花开关不是让模型一口气画完，作者拆成三段 16 帧的小动画，用固定的深蓝外框对齐、剪掉重叠，拼成 43 帧。关闭也不把整段倒放，只倒放前 12 帧冲刺，避免水花像被吸回去。\n\n做类似动效，先锁不动的轮廓，再分段生成会变形的部分，逐个查接缝。开、关也不必共用一条倒放时间线。已核对作者拆解和三段原始 GIF 的帧数；未独立试玩成品。不是此前收录的「记住我」复选框。\n\n[作者制作拆解](https://finktheartist.tech/sakuga-vfx) · [原始制作素材](https://github.com/finktheartist/sakuga-vfx/tree/main/making-of/toggle)",
+      "cases": [
+        {
+          "id": "2026-11-30-carnilove-ui",
+          "date": "2026-11-30",
+          "module": "UI设计",
+          "title": "Carnilove｜把品牌斜角做成电商组件规则",
+          "author": "Ashfall Studio；基础品牌识别 Design Bridge and Partners",
+          "originalDateNote": "2026 年项目；CSS Design Awards 2026-11-29 日选，不等于首发",
+          "heat": "CSSDA 日选，评审 8.16/10，非访问量（11-30 核对）",
+          "verification": "核对工作室案例和顾客官网源码；实见工作室原始手机实拍，未操作线上购买。",
+          "limitations": "实见工作室原始手机实拍，未操作线上购买。",
+          "fullText": "手机上的酒红、奶白和大号字体让两块内容一眼分层。工作室说明以标识的 13° 斜度建立表现性排版，同时让卡片、按钮与网格组成统一的组件系统。可借鉴把可变的品牌倾斜节奏放在标题或构图，给商品检索的基础组件保留稳定的对齐规则。\n\n核验：核对工作室案例和顾客官网源码；实见工作室原始手机实拍，未操作线上购买。",
+          "links": [
+            {
+              "url": "https://ashfall.studio/work/carnilove/",
+              "label": "工作室原始作品与原站入口"
+            },
+            {
+              "url": "https://carnilove.ashfall.studio/",
+              "label": "原站"
+            },
+            {
+              "url": "https://www.cssdesignawards.com/sites/carnilove/50460/",
+              "label": "11 月 29 日设计日选"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-arc-ui",
+          "date": "2026-11-30",
+          "module": "UI设计",
+          "title": "Arc Marumo｜把作品目录排成录像带转盘",
+          "author": "Arc Marumo",
+          "originalDateNote": "2026-10-22 CSSDA 日选；2026-11-29 Global Web Design Awards 日选，不是新上线",
+          "heat": "CSSDA 评审 8.18/10；GWDA 页无公开评审分或访问量（11-30 核对）",
+          "verification": "实见创作者分享图和原站正文键盘提示；未实测运行中的按钮响应。",
+          "limitations": "未实测运行中的按钮响应。",
+          "fullText": "米白 CRT 外壳里，带着海报封面的录像带是案例入口，底部还有时码和黑白状态。首页明确提示左右键换项、回车打开中央项目。可借鉴既用物件当导航，也用明确提示建立焦点和确认动作；不必让用户先猜隐喻才看到内容。\n\n核验：实见创作者分享图和原站正文键盘提示；未实测运行中的按钮响应。",
+          "links": [
+            {
+              "url": "https://www.arcmarumo.com/",
+              "label": "作者作品集"
+            },
+            {
+              "url": "https://www.cssdesignawards.com/sites/arc-marumo/50292/",
+              "label": "10 月较早日选"
+            },
+            {
+              "url": "https://globalwebdesignawards.com/sites/arcs-portfolio",
+              "label": "11 月 29 日再次收录"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-recleague-ui",
+          "date": "2026-11-30",
+          "module": "UI设计",
+          "title": "Rec League｜把推荐聚成一张有主人的书桌",
+          "author": "Lyric Technologies, Inc.",
+          "originalDateNote": "2026-11-27 App Store 1.0.51；已上线，不是首发",
+          "heat": "美国 App Store 4.9/5，562 条评分、编辑推荐（11-30 核对；非总下载量）",
+          "verification": "实见发布方上传美国 App Store 的主页、收藏、问答和搜索静态界面；未安装。",
+          "limitations": "未安装。",
+          "fullText": "收藏页用连续橘色底与小尺寸、多物件拼贴讲个人趣味，搜索改用浅底与统一的商品图网格。两处视觉密度不同，是因为前者让人认识收藏者，后者让人比较结果。可借鉴为同类内容保留两种卡片密度，不拿搜索网格套所有入口。\n\n核验：实见发布方上传美国 App Store 的主页、收藏、问答和搜索静态界面；未安装。",
+          "links": [
+            {
+              "url": "https://apps.apple.com/us/app/rec-league/id6754098371",
+              "label": "发布者上传的界面和版本史"
+            },
+            {
+              "url": "https://recleague.com/about-us",
+              "label": "产品与作者说明"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-leica-ui",
+          "date": "2026-11-30",
+          "module": "UI设计",
+          "title": "Leica LUX｜把关键参数稳在取景器下沿",
+          "author": "Leica Camera AG",
+          "originalDateNote": "2.0.0 为 2026-10-07，2.1.3 为 2026-11-20；已上线",
+          "heat": "美国 App Store 4.9/5，约 8,200 条评分（11-30 核对，非下载量）",
+          "verification": "实见徕卡官方取景器实拍图；共享胶卷条和 2.0 快捷菜单来自官方版本说明，不是实机测评。",
+          "limitations": "共享胶卷条和 2.0 快捷菜单来自官方版本说明，不是实机测评。",
+          "fullText": "原图把取景画面和黑色控制带明确分开，曝光、感光度、速度与对焦排成一行，白色快门单独成为主动作。2.0 的说明还把跨应用的浏览统一到胶卷条。可借鉴更新表面材质和图库时，仍保持高频输入的固定位置。\n\n核验：实见徕卡官方取景器实拍图；共享胶卷条和 2.0 快捷菜单来自官方版本说明，不是实机测评。",
+          "links": [
+            {
+              "url": "https://leica-camera.com/en-int/photography/leica-apps/leica-lux",
+              "label": "官方界面与设计"
+            },
+            {
+              "url": "https://apps.apple.com/us/app/leica-lux-pro-manual-camera/id6477182657",
+              "label": "App Store 版本史 / 评分"
+            },
+            {
+              "url": "https://leica-camera.com/en-int/press/leica-camera-ag-expanding-its-ecosystem-iphone-photography",
+              "label": "官方 2.0 改版说明"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-hiromu-ui",
+          "date": "2026-11-30",
+          "module": "UI设计",
+          "title": "Hiromu Otsubo｜让风景成为长文的阅读入口",
+          "author": "Hiromu Otsubo",
+          "originalDateNote": "2026-11-28 CSS Winner 提名；原站首发日未核",
+          "heat": "提名页有 5 个赞、暂无评审分（11-30 核对；非浏览量）",
+          "verification": "拿到作者原站 HTML，实见 CSS Winner 原作截图；未实测滚动动画与声音。",
+          "limitations": "未实测滚动动画与声音。",
+          "fullText": "开场把标题和一段引言放在几乎空白的左上，右侧是小幅肖像框；日轮、远山、树影沿下缘铺开，不在标题下面争夺同一区域。看到的是两条不同节奏：先读人，再进入风景。可借鉴在叙事网页里让主视觉从边缘进入，给正文和章节提示留固定位置。\n\n核验：拿到作者原站 HTML，实见 CSS Winner 原作截图；未实测滚动动画与声音。",
+          "links": [
+            {
+              "url": "https://hiromuotsubo.me/",
+              "label": "作者原站"
+            },
+            {
+              "url": "https://www.csswinner.com/details/hiromu-otsubo-a-story-in-shadows/19614",
+              "label": "署名与提名日期"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-sunlitt-ui",
+          "date": "2026-11-30",
+          "module": "UI设计",
+          "title": "Sunlitt｜同一套日照刻度，让天空自己换色",
+          "author": "Flipping Hues",
+          "originalDateNote": "2022 年夏上线，Apple 访谈 2025-06-09；老作参考",
+          "heat": "2024 Apple Design Award 入围，非下载量（11-30 核对）",
+          "verification": "实见 Apple Developer 原图四个手机画面，读创作者访谈；未实机体验。",
+          "limitations": "未实机体验。",
+          "fullText": "同一个立方体地标和日照弧，在不同时间的蓝、浅绿、黄、橘背景中保留位置；移动的是太阳与投影，刻度没有随每种状态重排。可借鉴把读数骨架保持稳定，用背景颜色与小范围位移表达时间，不把色彩设成唯一线索。\n\n核验：实见 Apple Developer 原图四个手机画面，读创作者访谈；未实机体验。",
+          "links": [
+            {
+              "url": "https://developer.apple.com/articles/sunlitt/",
+              "label": "创作者访谈与 App 实屏"
+            },
+            {
+              "url": "https://apps.apple.com/us/app/id1628751457",
+              "label": "原作 App Store"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-bigtsung-glass-lens",
+          "date": "2026-11-30",
+          "module": "UI动效",
+          "title": "Glass Lens｜放大镜只改写镜片下面的文字",
+          "author": "BigTsung",
+          "originalDateNote": "2026-11-04，Motion Library 0.5.0 加入；组件演示",
+          "heat": "11 月 29 日所见仓库 6 星，非演示观看量",
+          "verification": "解码作者 3 秒 GIF并核对源文件，用 0.80、1.60 秒两帧确认镜片移动时字形在局部放大和弯折。",
+          "limitations": "未运行 iOS 真机，不推断设备效果。",
+          "fullText": "固定的文本卡片是尺度参照，圆形镜片一移动，只有镜片内的行变大、边缘弯向不同方向，外面的字不动。做局部放大时可分开控制中心、作用半径和放大率，再让边缘采样渐渐回到 1 倍，而不是缩放整层。\n\n核验：解码作者 3 秒 GIF并核对源文件，用 0.80、1.60 秒两帧确认镜片移动时字形在局部放大和弯折。 未运行 iOS 真机，不推断设备效果。",
+          "links": [
+            {
+              "label": "作者原始动态 GIF",
+              "url": "https://raw.githubusercontent.com/BigTsung/SwiftUI-Motion-Library/main/Docs/gifs/glass-lens.gif"
+            },
+            {
+              "label": "发布记录",
+              "url": "https://github.com/BigTsung/SwiftUI-Motion-Library/releases/tag/0.5.0"
+            },
+            {
+              "label": "SwiftUI 封装",
+              "url": "https://github.com/BigTsung/SwiftUI-Motion-Library/blob/main/Sources/MotionShaders/GlassLens.swift"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-brandon-yasin-magazine-nav",
+          "date": "2026-11-30",
+          "module": "UI动效",
+          "title": "Brandon Yasin｜导航先缩成杂志封面，再放大进入内页",
+          "author": "Brandon Yasin（设计）、Aslan GM（开发）",
+          "originalDateNote": "2026-11-04 作者拆解，原站首发日未确认",
+          "heat": "未找到公开访问量或播放量",
+          "verification": "解码 9.6 秒作者导航录屏，确认全页、并排封面和另一整页连续交替；原站响应正常。",
+          "limitations": "没有独立测试手势或手机上的转场。",
+          "fullText": "原站把 Cases、Archive 和 About 都当作桌上封面。总览把全页缩回并排的卡片，选中的刊物再放大占满同一视口。组件化时尽量复用标题和首图，让它们既能做目录辨识锚，也能带着同一身份进入内页。\n\n核验：解码 9.6 秒作者导航录屏，确认全页、并排封面和另一整页连续交替；原站响应正常。 没有独立测试手势或手机上的转场。",
+          "links": [
+            {
+              "label": "网站原作",
+              "url": "https://brandonyasin.com/"
+            },
+            {
+              "label": "作者原录屏",
+              "url": "https://tympanus.net/codrops/wp-content/uploads/2026/11/02-Navigation-web-optimized.mp4"
+            },
+            {
+              "label": "作者拆解",
+              "url": "https://tympanus.net/codrops/2026/11/04/brandon-yasin-portfolio/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-brice-deguigne-particle-projects",
+          "date": "2026-11-30",
+          "module": "UI动效",
+          "title": "Brice Deguigne｜选项目时，粒子在同一座展厅重新结形",
+          "author": "Brice Deguigne",
+          "originalDateNote": "2026-11-25 作者拆解；组件首上线日未确认",
+          "heat": "未找到公开播放量",
+          "verification": "解码作者项目切换和指针悬停两段录屏，见粒子云及亮边在固定场景中改变，取 9.18 秒 Projects 录像对照。",
+          "limitations": "没在设备上跑 WebGPU，也未测渲染性能。",
+          "fullText": "不是三维展厅的整屏淡入淡出：建筑视点没换，中央亮点先拆散，再合成另一幅体积清楚的形体。借鉴时把环境、镜头和信息区的参照锁住，让粒子的变化真正对应项目切换，不在每次点击都重建场景。\n\n核验：解码作者项目切换和指针悬停两段录屏，见粒子云及亮边在固定场景中改变，取 9.18 秒 Projects 录像对照。 没在设备上跑 WebGPU，也未测渲染性能。",
+          "links": [
+            {
+              "label": "作者网站",
+              "url": "https://www.bricelab.dev/"
+            },
+            {
+              "label": "项目转场原录屏",
+              "url": "https://tympanus.net/codrops/wp-content/uploads/2026/11/projects.mp4"
+            },
+            {
+              "label": "技术拆解",
+              "url": "https://tympanus.net/codrops/2026/11/25/brice-deguigne-3d-portfolio/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-inkwell-qualifier-dial",
+          "date": "2026-11-30",
+          "module": "UI动效",
+          "title": "Inkwell｜转动选择环，句子只亮起跟选择有关的一段",
+          "author": "SavoirFaire©（设计）、Propagande（开发）、Thomas Monavon（动效）",
+          "originalDateNote": "2025 旧作；作者于 2026-11-20 发前后版本拆解",
+          "heat": "作者记载 Awwwards Site of the Day / Developer Award，非播放量",
+          "verification": "实看作者 Before/After 录屏；最终版 6.38 秒可见亮点从右到上再往左走、中心高亮片段跟着变。",
+          "limitations": "现场官网此次请求返回 503，首链用可直接看的作者成品录屏；只判断录屏。",
+          "fullText": "之前转一次就重写一整段，观众得重新找变化；最终版保留句式，转盘只点亮所选词关联的部分。圆点的位置告诉人选中了哪一档，固定文字又保住阅读上下文。这种分工比用长动画强调所有改动更清楚。\n\n核验：实看作者 Before/After 录屏；最终版 6.38 秒可见亮点从右到上再往左走、中心高亮片段跟着变。 现场官网此次请求返回 503，首链用可直接看的作者成品录屏；只判断录屏。",
+          "links": [
+            {
+              "label": "作者最终版录像",
+              "url": "https://tympanus.net/codrops/wp-content/uploads/2026/11/propagande-inkwell-after-optimized.mp4"
+            },
+            {
+              "label": "作者前后拆解",
+              "url": "https://tympanus.net/codrops/2026/11/20/further-together-inside-propagande/"
+            },
+            {
+              "label": "设计署名",
+              "url": "https://www.commarts.com/project/37866/inkwell"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-menuxl-typographic-cursor",
+          "date": "2026-11-30",
+          "module": "UI动效",
+          "title": "MenuXL｜让字先响应指针，内容区再把舞台让回来",
+          "author": "Amandia Kuoch（设计）、Propagande（开发）、MenuXL",
+          "originalDateNote": "2025 旧作；作者拆解 2026-11-20",
+          "heat": "作者记载 Awwwards Site of the Day，非播放量",
+          "verification": "解码 24.38 秒制作方录像，看到大字在一屏内旋转散开，随后过渡到作品画面；原站可达。",
+          "limitations": "触发关系来自开发方说明，未独立操作原站；不把录像剪辑总时长当 UI 动效时长。",
+          "fullText": "把夸张运动预算留给欢迎页：进入先见一整句巨型字，指针扰动后字母解体，进入作品内容就把层次和留白收住。借鉴时让文字虽然会动，但有一个安静的可读状态，不要让整站的每一段同时抢焦点。\n\n核验：解码 24.38 秒制作方录像，看到大字在一屏内旋转散开，随后过渡到作品画面；原站可达。 触发关系来自开发方说明，未独立操作原站；不把录像剪辑总时长当 UI 动效时长。",
+          "links": [
+            {
+              "label": "网站原作",
+              "url": "https://www.menuxl.fr/"
+            },
+            {
+              "label": "开发方录像",
+              "url": "https://tympanus.net/codrops/wp-content/uploads/2026/11/propagande-menuxl-optimized.mp4"
+            },
+            {
+              "label": "开发方拆解",
+              "url": "https://tympanus.net/codrops/2026/11/20/further-together-inside-propagande/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-genies-avatar-light-controls",
+          "date": "2026-11-30",
+          "module": "UI动效",
+          "title": "Genies｜从全身构图推近到面部，再展开灯光工具",
+          "author": "MetaLab 设计团队；Yoann Baunach（动效）",
+          "originalDateNote": "2022 设计旧作；团队成员于 2026-11-11 回顾",
+          "heat": "未找到该片公开播放量",
+          "verification": "解码 20.70 秒作品录像：全身、近景、Lights 面板和脸部光色变化均可见。",
+          "limitations": "作者回顾中的画面，不视为当前 App 功能。",
+          "fullText": "整身先提供人物身份；靠近时侧边的工具轴没有消失。选择灯光后，底部面板展开而人物留在同一舞台，脸部颜色跟随色样改变。借鉴时把工具切换与镜头选择分成两层，让对比只改变一个观察变量。\n\n核验：解码 20.70 秒作品录像：全身、近景、Lights 面板和脸部光色变化均可见。 作者回顾中的画面，不视为当前 App 功能。",
+          "links": [
+            {
+              "label": "团队作品录像",
+              "url": "https://tympanus.net/codrops/wp-content/uploads/2026/11/genies-3.mp4"
+            },
+            {
+              "label": "成员访谈及团队署名",
+              "url": "https://tympanus.net/codrops/2026/11/11/stefano-de-rosa-day-after/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-they-are-coming-beat-timeline",
+          "date": "2026-11-30",
+          "module": "UI动效",
+          "title": "They Are Coming｜剪辑轨上的片段，实时变成立方体的光",
+          "author": "Patrick Heintzmann；音乐 573",
+          "originalDateNote": "2026-11-13 作者拆解；原站首发日未确认",
+          "heat": "未找到编辑演示播放量",
+          "verification": "解码作者 20.60 秒编辑器录屏，见时间指针位移时上方立方体线框同步换状态，片段参数在同一面板浮出。",
+          "limitations": "核验的是编辑器录屏，不是实物投影现场或可用商业插件。",
+          "fullText": "每条轨道控制一种效果、片段按拍点吸附，编辑器里的时间指针一过，上方网格就变形，观众不必等剪完导出才看结果。做以音乐为基准的动效工具，可以让拍点吸附只负责对齐，让最终参数在片段里单独可编辑。\n\n核验：解码作者 20.60 秒编辑器录屏，见时间指针位移时上方立方体线框同步换状态，片段参数在同一面板浮出。 核验的是编辑器录屏，不是实物投影现场或可用商业插件。",
+          "links": [
+            {
+              "label": "作者作品页",
+              "url": "https://www.patrickheintzmann.com/they-are-coming"
+            },
+            {
+              "label": "作者编辑器录像",
+              "url": "https://tympanus.net/codrops/wp-content/uploads/2026/11/codrops_they-are-coming_editor_1600x900_v3-optimized.mp4"
+            },
+            {
+              "label": "作者实现拆解",
+              "url": "https://tympanus.net/codrops/2026/11/13/they-are-coming/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-gemini-conversation-gradient",
+          "date": "2026-11-30",
+          "module": "UI动效",
+          "title": "Gemini｜从输入等待的蓝光，过渡到结果区域的色彩",
+          "author": "Google Gemini；录屏收录于 Stefano De Rosa 访谈",
+          "originalDateNote": "录屏发布 2026-11-11，该版本原上线日未确认",
+          "heat": "未找到录屏公开播放量",
+          "verification": "解码 16.63 秒录屏，从输入框和键盘、等待时细线与蓝色氛围到附动图结果后的绿色区域。",
+          "limitations": "原产品的记录，未复跑同一版本；不能据此断言颜色含义、颜色提取或进度算法。",
+          "fullText": "结果没出现前，界面保持在原对话空间，输入区状态先发生变化；然后气泡和图片落在原来的层级，上部氛围才更亮。值得学的是把等待和结果放在同一条视觉路径，不是把颜色当真实百分比。\n\n核验：解码 16.63 秒录屏，从输入框和键盘、等待时细线与蓝色氛围到附动图结果后的绿色区域。 原产品的记录，未复跑同一版本；不能据此断言颜色含义、颜色提取或进度算法。\n封面待补：录像中的结果动图作者未标明，暂不取帧转载；保留公开录屏。",
+          "links": [
+            {
+              "label": "公开实录",
+              "url": "https://tympanus.net/codrops/wp-content/uploads/2026/11/gemini_animation.mp4"
+            },
+            {
+              "label": "录屏上下文",
+              "url": "https://tympanus.net/codrops/2026/11/11/stefano-de-rosa-day-after/"
+            },
+            {
+              "label": "产品原站",
+              "url": "https://gemini.google.com/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-vercel-backends-page-peel",
+          "date": "2026-11-30",
+          "module": "UI动效",
+          "title": "Vercel Backends｜剥开卡角才露出里的蓝图",
+          "author": "Vercel 网站团队（个人未署名）",
+          "originalDateNote": "录屏收录于 2026-11-14 regards.design 文章；原上线日未确认",
+          "heat": "无公开卡片播放量",
+          "verification": "云端 Chromium 在 Vercel 官网 Recently shipped 对 Backends 卡片实测悬停，静置和悬停截图对照确认翻开；另解码公开录屏确认收回。",
+          "limitations": "桌面宽屏实测，未测试触屏和键盘；封面是第一方官网的现场截图，不使用第三方录像帧。",
+          "fullText": "未悬停时只露出一点亮蓝；进入卡片后，白色表面沿对角翻起，边缘有一条软阴影，底下的能力标签才露出，移开再折回。让翻起方向和内容揭示共用一条边，悬停就带来信息而不只是材质。\n\n核验：云端 Chromium 在 Vercel 官网 Recently shipped 对 Backends 卡片实测悬停，静置和悬停截图对照确认翻开；另解码公开录屏确认收回。 桌面宽屏实测，未测试触屏和键盘；封面是第一方官网的现场截图，不使用第三方录像帧。",
+          "links": [
+            {
+              "label": "原站：Recently shipped",
+              "url": "https://vercel.com/"
+            },
+            {
+              "label": "公开录屏：卡片悬停段",
+              "url": "https://www.regards.design/blog/best-website-animation-inspiration-sites"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-clerk-supabase-hover-label",
+          "date": "2026-11-30",
+          "module": "UI动效",
+          "title": "Clerk｜移入时用品牌色把图形与名字配成一对",
+          "author": "Clerk 网站团队（个人未署名）",
+          "originalDateNote": "录屏收录于 2026-11-14 regards.design 文章；原上线日未确认",
+          "heat": "无公开卡片播放量",
+          "verification": "云端 Chromium 在 Clerk 官网 Integrations 对 Supabase 卡片实测悬停，静置为灰色轮廓，悬停后出现绿色实心标记与名称；相邻格子不追加提示。",
+          "limitations": "桌面宽屏实测，未测试触屏和键盘；封面是第一方官网的现场截图，不使用第三方录像帧。",
+          "fullText": "格子面积保持不变，先用轮廓做低对比目录；选中的格子才把图标抬起来填品牌色，名字贴着图标露出来。借鉴时给未悬停状态保留足够辨识度，不用靠多个格子同时跳动。\n\n核验：云端 Chromium 在 Clerk 官网 Integrations 对 Supabase 卡片实测悬停，静置为灰色轮廓，悬停后出现绿色实心标记与名称；相邻格子不追加提示。 桌面宽屏实测，未测试触屏和键盘；封面是第一方官网的现场截图，不使用第三方录像帧。",
+          "links": [
+            {
+              "label": "原站：Integrations",
+              "url": "https://clerk.com/"
+            },
+            {
+              "label": "公开录屏：卡片悬停段",
+              "url": "https://www.regards.design/blog/best-website-animation-inspiration-sites"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-pixel-worlds-sigil",
+          "date": "2026-11-30",
+          "module": "趣味交互",
+          "title": "Pixel Worlds · Sigil｜进度停住，光还在呼吸",
+          "author": "Justin Finkelman",
+          "originalDateNote": "2026-11-11（Sigil 公开源码提交，非首映日期）",
+          "heat": "GitHub 项目 33 星（11/30），非影片播放量",
+          "verification": "抽看作者 47.57 秒原始演示的连续帧：约 38.5–40 秒读数在 44%，光点仍在同一个角度附近亮暗变化；约 41.5–43.5 秒进度到 100% 后，光收向环心再显出角色。 另实测原作固定 40% 演示，两个画面读数都为 40%，圆弧终点不动，游火在原处闪动。",
+          "limitations": "演示鼠标与任务由脚本驱动，未测试真实导出或读屏。",
+          "fullText": "像素石盘绕着一颗游火。知道进度时，让光点指向真实百分比；进度暂时停下，光仍在原处呼吸，不靠假进度制造忙碌。到 100% 后再表演一段召唤，让任务状态与装饰性收尾各管一件事。\n\n核验：抽看作者 47.57 秒原始演示的连续帧：约 38.5–40 秒读数在 44%，光点仍在同一个角度附近亮暗变化；约 41.5–43.5 秒进度到 100% 后，光收向环心再显出角色。 另实测原作固定 40% 演示，两个画面读数都为 40%，圆弧终点不动，游火在原处闪动。 演示鼠标与任务由脚本驱动，未测试真实导出或读屏。",
+          "links": [
+            {
+              "label": "作者原作与演示",
+              "url": "https://finktheartist.tech/pixel-worlds"
+            },
+            {
+              "label": "Sigil 可试玩",
+              "url": "https://pixel-worlds.vercel.app/sigil/"
+            },
+            {
+              "label": "作者演示原片",
+              "url": "https://finktheartist.tech/assets/pixel-worlds/reel.mp4"
+            },
+            {
+              "label": "原作固定 40% 演示",
+              "url": "https://pixel-worlds.vercel.app/sigil/?p=0.4"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-greenwich-ems-rive",
+          "date": "2026-11-30",
+          "module": "趣味交互",
+          "title": "Greenwich EMS｜一笔捐款的提示退场，总进度继续留在原位",
+          "author": "Ilya Gusinski / MoGraph Life",
+          "originalDateNote": "2026-11-09（制作方案例元数据，非活动举办日）",
+          "heat": "原片播放量未公开",
+          "verification": "解码作者的 22.83 秒互动录屏并对比多帧。约 6 秒显示样本增量、温度计抬升，约 11 秒提示离开而液面留在更高处，约 13 秒弹出感谢。",
+          "limitations": "只有原作者控件录屏，未操作直播控制器；数值是演示，不是实际募集额。",
+          "fullText": "救护车前进让画面有底层循环。每次收到事件，屏幕上方短暂亮出这一笔，右侧温度计只调整累积高度；提示走了，累计状态不走。用途上可拆成三条互不阻塞的通道：环境循环、一次性应答和持久数据。\n\n核验：解码作者的 22.83 秒互动录屏并对比多帧。约 6 秒显示样本增量、温度计抬升，约 11 秒提示离开而液面留在更高处，约 13 秒弹出感谢。 只有原作者控件录屏，未操作直播控制器；数值是演示，不是实际募集额。",
+          "links": [
+            {
+              "label": "制作方案例与互动素材",
+              "url": "https://www.mograph.life/work/greenwich-ems-interactive-fundraising-animation"
+            },
+            {
+              "label": "原作互动录屏",
+              "url": "https://media.mograph.life/mk2-cache/file/1510"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-guanmo-magnet-grid",
+          "date": "2026-11-30",
+          "module": "趣味交互",
+          "title": "Magnet Grid｜只有离指针近的点才被吸过去",
+          "author": "Guanmo AI / UI Moments",
+          "originalDateNote": "2026-11-26（0.1.0 公开源码，已有此组件）",
+          "heat": "GitHub 项目 280 星（11/30），非此单项浏览量",
+          "verification": "在云端桌面 Chrome 打开作者原作，测试鼠标、移出和右方向键。一次悬停让 40 点中 29 点受影响，最靠近的位移约 10.3 px；移出后全归零，键盘可以独立移动吸引中心。",
+          "limitations": "只测桌面指针、单键和复位，不外推触屏或读屏。",
+          "fullText": "指针靠近一片点时，离它最近的点位移更大、颜色更深，远处的点还在原位。移出即退回中性的矩阵。80 px 局部影响与 11 px 最大偏移可以分开调，强的那一下不会牵动整个背景。\n\n核验：在云端桌面 Chrome 打开作者原作，测试鼠标、移出和右方向键。一次悬停让 40 点中 29 点受影响，最靠近的位移约 10.3 px；移出后全归零，键盘可以独立移动吸引中心。 只测桌面指针、单键和复位，不外推触屏或读屏。",
+          "links": [
+            {
+              "label": "作者原作，可移动鼠标或方向键",
+              "url": "https://guanmo-ai.github.io/ui-moments/gallery/originals/visual.html#magnet-grid"
+            },
+            {
+              "label": "原始 0.1.0 源码版本",
+              "url": "https://github.com/guanmo-ai/ui-moments/commit/bfcc25518294d316a16c3821b05bcf1f1a85266a"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-modus-ascii-fluid",
+          "date": "2026-11-30",
+          "module": "趣味交互",
+          "title": "Modus｜鼠标经过之后，字符里还有一阵流体余波",
+          "author": "Fantik Studio",
+          "originalDateNote": "2026-11-10（制作方 Three.js 论坛公开拆解，非网站上线日）",
+          "heat": "作者原帖 60 浏览（11/30），非网站访问量",
+          "verification": "解码作者发布的约 4 秒单独 hover 录屏，以及在整页中的第二段录屏。对比连续帧：画线转弯后，旧线段拓宽、轮廓分开，主标识在黑底上还是能读到。",
+          "limitations": "未在网站独立操作 WebGL；作者称效果只用于桌面首屏。",
+          "fullText": "鼠标轨迹不是一条始终跟着坐标的线。旧轨迹还留在原处往周围扩，字符再按亮度依次浮现和消失，像桌面上一滴墨被搅动。借鉴时让文字和按钮保持可辨读，只把余波放到背后的表现层。\n\n核验：解码作者发布的约 4 秒单独 hover 录屏，以及在整页中的第二段录屏。对比连续帧：画线转弯后，旧线段拓宽、轮廓分开，主标识在黑底上还是能读到。 未在网站独立操作 WebGL；作者称效果只用于桌面首屏。",
+          "links": [
+            {
+              "label": "制作方原站",
+              "url": "https://modus.fantik.studio/"
+            },
+            {
+              "label": "作者发布与实现拆解",
+              "url": "https://discourse.threejs.org/t/modus-a-webgl-landing-where-the-cursor-stirs-a-fluid-drawn-in-ascii/96991"
+            },
+            {
+              "label": "作者整页录屏",
+              "url": "https://canada1.discourse-cdn.com/flex035/uploads/threejs/original/3X/1/7/174f5e58b89f1d245ca243b32e56751d3daea650.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-pastel-drive-colour",
+          "date": "2026-11-30",
+          "module": "趣味交互",
+          "title": "Pastel Drive｜送完货，颜色是直接还给沿路的世界",
+          "author": "Muliache Games（作者论坛名 iolmao）",
+          "originalDateNote": "2026-11-09（The Great Storm 更新开发日志）；11-10（作者原片公开帖）",
+          "heat": "Three.js 作者原帖 87 浏览（11/30），非游玩次数",
+          "verification": "解码作者在论坛上传的 25 秒实录，核对约 7–12 秒的道路色调/波前变动和约 19–23 秒路灯、车辆和路旁提示，能看到同一个场景状态继续变化。",
+          "limitations": "各类递送恢复一个 RGB 通道来自作者说明；未逐项实测投递、触屏或键盘。",
+          "fullText": "这款公路小品把递送目标落在场景里，而非只加一行分数。作者设计每类送件恢复一种颜色通道；录屏里的车与弯道连续前进，扫过画面的边缘把状态变化显示出来。可借鉴的是让结果先改变玩家正在看的世界，再让薄薄的 HUD 补充数值。\n\n核验：解码作者在论坛上传的 25 秒实录，核对约 7–12 秒的道路色调/波前变动和约 19–23 秒路灯、车辆和路旁提示，能看到同一个场景状态继续变化。 各类递送恢复一个 RGB 通道来自作者说明；未逐项实测投递、触屏或键盘。",
+          "links": [
+            {
+              "label": "作者 Itch 试玩页",
+              "url": "https://muliache.itch.io/pastel-drive"
+            },
+            {
+              "label": "作者独立站",
+              "url": "https://www.pasteldrive.com/"
+            },
+            {
+              "label": "作者论坛实录",
+              "url": "https://discourse.threejs.org/t/pastel-drive-a-cozy-browser-driving-game-where-deliveries-bring-the-colors-back/97000"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-quiver-arrow2",
+          "date": "2026-11-30",
+          "module": "AI产品宣传",
+          "title": "QuiverAI Arrow 2｜用同一颗苹果把 SVG 的可编辑性讲清楚",
+          "author": "QuiverAI",
+          "originalDateNote": "原片 2026-11-09 发布；Arrow 2 模型发布是 2026-09-07。",
+          "heat": "截至 11/30，原片 YouTube 页面 52 次播放、1 赞。",
+          "verification": "查原片公开元数据，另解码同片公开备份 44.65 秒，实看蓝色路径、25–27 秒标锚点和后段分层、锚点数对照。封面取 25.6 秒。",
+          "limitations": "1,365 和 26 是影片对这一个示例的标注，不是普遍效果或速度实测。未运行产品。",
+          "fullText": "始终用同一颗苹果当参照。传统描摹段先放大边缘，再把蓝色路径铺满果肉；Arrow 段用小状态条依次提示分析形状、标记锚点，再把苹果拆成若干可编辑部件。最值得借鉴的是不换主体就切换比较维度：先看视觉相似度，再看路径结构。\n\n核验：查原片公开元数据，另解码同片公开备份 44.65 秒，实看蓝色路径、25–27 秒标锚点和后段分层、锚点数对照。封面取 25.6 秒。 1,365 和 26 是影片对这一个示例的标注，不是普遍效果或速度实测。未运行产品。",
+          "links": [
+            {
+              "label": "官方 YouTube 原片",
+              "url": "https://www.youtube.com/watch?v=NVlY2asdO5A"
+            },
+            {
+              "label": "矢量化官方说明",
+              "url": "https://docs.quiver.ai/app/prompt-guide#vectorize-a-raster-image"
+            },
+            {
+              "label": "同片可播放备份",
+              "url": "https://launchscene.app/v/quiverai-image-vectorization-with-arrow-2"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-tripo-studio-mcp",
+          "date": "2026-11-30",
+          "module": "AI产品宣传",
+          "title": "Tripo Studio MCP｜让同一个机器人串起四步生成",
+          "author": "Tripo Team",
+          "originalDateNote": "官方发布页更新于 2026-11-27；不是 9 月 ChatGPT 插件宣传。",
+          "heat": "官方嵌入无公开观看数字。",
+          "verification": "解码官网嵌入 16.51 秒原片，实看连接卡、图像输入、工序勾选和终版模型镜头。封面取 10.2 秒。",
+          "limitations": "这是宣传演示，不代表实际耗时或自动生成步骤都被逐项验证；未连接账户或提交任务。",
+          "fullText": "一张小机器人图伴随输入框出现，倾斜的深色面板保持主体所处位置，右侧 Generate / Texture / Rig / Animate 依次打勾；随即用圆形转场把这个机器人带进深色展示画面。值得借鉴的是任务状态变化时主体不重做介绍，完成态也直接接着同一对象走。\n\n核验：解码官网嵌入 16.51 秒原片，实看连接卡、图像输入、工序勾选和终版模型镜头。封面取 10.2 秒。 这是宣传演示，不代表实际耗时或自动生成步骤都被逐项验证；未连接账户或提交任务。",
+          "links": [
+            {
+              "label": "官方发布与内嵌原片",
+              "url": "https://www.tripo3d.ai/blog/tripo-studio-mcp"
+            },
+            {
+              "label": "官网同一 MP4",
+              "url": "https://cdn-blog.holymolly.ai/media/production/tripo-studio-mcp-tripo-studio-mcp-introduction-65808c22c191.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-cascadeur-2026-3",
+          "date": "2026-11-30",
+          "module": "AI产品宣传",
+          "title": "Cascadeur 2026.3｜把角色骨骼、面部控制器和结果并排给人看",
+          "author": "Cascadeur",
+          "originalDateNote": "原片 2026-11-26 发布。",
+          "heat": "截至 11/30，原片 YouTube 页面 23,423 次播放、500 赞。",
+          "verification": "查官方嵌入及原片元数据，解码同片公开备份 201.83 秒，实看蜘蛛、面部和视频动捕三个段落。封面取 28 秒。",
+          "limitations": "官方说明中 MetaHuman 脸部功能是 Alpha，AI Cloud 是测试功能；不要把所有骨骼操作都当云 AI。没有实测跟踪质量。",
+          "fullText": "灰色制作视窗不藏操作：先在蜘蛛型结构和柔性肢体上显示 IK 链，再将角色面部和点位面板并排；视频动捕段把真人动作和骨骼结果同屏。可借鉴的是用稳定相机保留原参考与可继续编辑的控制位置，让人知道结果来自哪里。\n\n核验：查官方嵌入及原片元数据，解码同片公开备份 201.83 秒，实看蜘蛛、面部和视频动捕三个段落。封面取 28 秒。 官方说明中 MetaHuman 脸部功能是 Alpha，AI Cloud 是测试功能；不要把所有骨骼操作都当云 AI。没有实测跟踪质量。",
+          "links": [
+            {
+              "label": "官方 YouTube 原片",
+              "url": "https://www.youtube.com/watch?v=jp6aI4KMWOY"
+            },
+            {
+              "label": "官方发布与功能区别",
+              "url": "https://cascadeur.com/blog/view/cascadeur-2026-3-mcp-facial-animation-creature-animation"
+            },
+            {
+              "label": "同片可播放备份",
+              "url": "https://launchscene.app/v/cascadeur-2026-3-ik-chains-and-facial-animation-cascadeur-20"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-kylon-chatgpt",
+          "date": "2026-11-30",
+          "module": "AI产品宣传",
+          "title": "Kylon × ChatGPT｜用一条状态线把对话接到团队交付",
+          "author": "Kylon Team",
+          "originalDateNote": "官方说明 2026-11-19；原帖 2026-11-24 UTC / 11-25 中国时间。",
+          "heat": "LaunchScene 2026-11-27 快照约 1 千 X 播放；未独立核实实时数字。",
+          "verification": "实看同一原帖的 28.35 秒公开备份，记录从对话变为审批房间和橙色物料的画面；官方说明交叉核对。封面取 17.7 秒。",
+          "limitations": "原片的订单数字是片中示意，未核验商业结果，也未实际发帖、连接或授权。",
+          "fullText": "开头用 Slack、日历和 ChatGPT 的快切表现上下文散落；后半保持同一活动承接画面，在顶栏推进发进房间、团队审阅、生成物料、批准、看结果。橙色三张卡片让生成产物从对话文本里跳出来。适合借鉴跨界面时如何持续提醒观众“现在做到哪一步”。\n\n核验：实看同一原帖的 28.35 秒公开备份，记录从对话变为审批房间和橙色物料的画面；官方说明交叉核对。封面取 17.7 秒。 原片的订单数字是片中示意，未核验商业结果，也未实际发帖、连接或授权。",
+          "links": [
+            {
+              "label": "原作者宣传片",
+              "url": "https://x.com/kylon_ai/status/2125273272711319993"
+            },
+            {
+              "label": "同片可播放备份",
+              "url": "https://launchscene.app/v/kylon-kylon-chatgpt-doesn-t-know-your-team-kylon-does-now-ky"
+            },
+            {
+              "label": "官方功能说明",
+              "url": "https://kylon.io/blog/kylon-in-chatgpt"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-punchcard-excel",
+          "date": "2026-11-30",
+          "module": "AI产品宣传",
+          "title": "Punchcard in Excel｜答案出现后，再把证据从表格里拉出来",
+          "author": "Punchcard / Danny Alberson",
+          "originalDateNote": "原片 2026-11-04 发布。",
+          "heat": "截至 11/30，原片 YouTube 页面 56 次播放、1 赞。",
+          "verification": "核实作者博客嵌入与 YouTube 原片元数据；解码同片备份 107.76 秒，实看 Excel 表、弹出引用卡和凭证切换。封面取 36.2 秒。",
+          "limitations": "未做会计审计或性能验证；片中计时和厂商的收益描述不当实测。",
+          "fullText": "没有把结果锁在一个助手气泡里：片中先看原表，随后压暗表格并把带引用的金额卡提出来，再切到关联文档。高亮只作用在“这一格数字凭什么可信”这个信息层级。可借鉴：把返回结果和可追溯证据分成两个清晰动作。\n\n核验：核实作者博客嵌入与 YouTube 原片元数据；解码同片备份 107.76 秒，实看 Excel 表、弹出引用卡和凭证切换。封面取 36.2 秒。 未做会计审计或性能验证；片中计时和厂商的收益描述不当实测。",
+          "links": [
+            {
+              "label": "官方 YouTube 原片",
+              "url": "https://www.youtube.com/watch?v=iLTFP1M7vRU"
+            },
+            {
+              "label": "作者发布文章",
+              "url": "https://blog.punchcard.com/posts/punchcard-in-excel"
+            },
+            {
+              "label": "同片可播放备份",
+              "url": "https://launchscene.app/v/punchcard-punchcard-in-excel-verify-agent-work-like-a-formul"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-higgsfield-blackout-shot-list",
+          "date": "2026-11-30",
+          "module": "AI制作动画",
+          "title": "Higgsfield 30 秒动画｜用停电前后的窗口建立因果",
+          "author": "Higgsfield",
+          "originalDateNote": "页面标注 2026-11-26，正文称示例 11-27 制作。",
+          "heat": "未见示例独立播放统计。",
+          "verification": "解码官网初稿和修订稿两支 30.08 秒 MP4，逐段抽帧比对。初稿屏幕有密集文字，修订稿可见室内灯光与窗外光线的变化。",
+          "limitations": "样片创作方法为厂商说明；未复做、未评估普遍成功率。",
+          "fullText": "用人物三视参考/特写和卧室参考统一画面，再把一个动作写成一行时间码，最后注明音效。初稿电脑出现伪文字、停电不易读，修订版删去界面可读文字，并先建立邻居亮窗再让灯光消失。人工逐时间点改写失败镜头，再整体生成；模型产出并非严格等于提示行数。做界面/道具时，需真实可读的文案可以和动作拆开，后期再合成。\n\n核验：解码官网初稿和修订稿两支 30.08 秒 MP4，逐段抽帧比对。初稿屏幕有密集文字，修订稿可见室内灯光与窗外光线的变化。 样片创作方法为厂商说明；未复做、未评估普遍成功率。",
+          "links": [
+            {
+              "label": "官方教程与两个版本",
+              "url": "https://higgsfield.ai/blog/how-to-make-animated-video-with-ai"
+            },
+            {
+              "label": "最终样片",
+              "url": "https://cdn.sanity.io/files/s479xw3z/production/15f0ff2a5f4c76271a86a7cb740ecca23786620c.mp4"
+            },
+            {
+              "label": "初次样片",
+              "url": "https://cdn.sanity.io/files/s479xw3z/production/b489cba04ebcd0145935c7054fc02ab06471baf3.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-ali-san-chicken-senpai",
+          "date": "2026-11-30",
+          "module": "AI制作动画",
+          "title": "My Chicken Senpai｜把角色口音也写进角色表",
+          "author": "Ali San／Chicken Cottage Southall",
+          "originalDateNote": "案例拆解 2026-11-26；两段单独上线日未核实。",
+          "heat": "厂商公开账号截图：截至 2026-11-14 的 12 个月合计 1,420 万 TikTok 帖子观看；不是这两支片的播放。",
+          "verification": "解码官网嵌入两支 33.33／37.80 秒公开片段，实看粉发常客在柜台与店长反打、纸张插入、暗色议会与能量效果。",
+          "limitations": "非全季，只抽看公开片段。",
+          "fullText": "作者亲自写设定与对白，角色表同时固定衣着、表情和口音；Seedance 2.5 生成视频、对白与声音，作者在 CapCut 组接和细修。柜台的日常构图是视觉锚点，切去议会或能量戏反而更夸张。借鉴：系列作品给每个角色留形象、表现和声音三类可复用输入；把一集的锚点镜头固定在观众最熟悉的场景。\n\n核验：解码官网嵌入两支 33.33／37.80 秒公开片段，实看粉发常客在柜台与店长反打、纸张插入、暗色议会与能量效果。 非全季，只抽看公开片段。",
+          "links": [
+            {
+              "label": "官方作品片段与工作流",
+              "url": "https://higgsfield.ai/creator-hub/case-studies/14-million-organic-views-for-chicken-cottage-by-ali-san"
+            },
+            {
+              "label": "片段一",
+              "url": "https://cdn.sanity.io/files/s479xw3z/production/0a4e113f8ac6eb60088865da578522beb335f850.mp4"
+            },
+            {
+              "label": "片段二",
+              "url": "https://cdn.sanity.io/files/s479xw3z/production/a2cc4c5783d917c8d978b909c95ebc48624442f5.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-kim-wormtrain-trailer",
+          "date": "2026-11-30",
+          "module": "AI制作动画",
+          "title": "WormTrain｜用拥挤人群建立怪物的空间尺度",
+          "author": "Kim Sung-soo",
+          "originalDateNote": "Kling AI 在 2026-10-27 放出制作条目和预告，正片首映日未确认。",
+          "heat": "未见预告独立播放统计。",
+          "verification": "解码并查看官方 82.33 秒预告多处画面，含约 57–74 秒拥挤通勤人群、蠕虫从肩膀之间挤入及主角到密集虫群的剪接。",
+          "limitations": "仅预告；模型分镜、提示词和具体工作流未公开。",
+          "fullText": "Kling 原文称导演在 Kling 4.0 能拍出此前难实现的物体碰撞后恢复制作；不能据此断定全片参数。导演的办法是把异物放进非常日常且拥挤的尺度参照。自己做此类 VFX 可以用同一镜位优先验证挤压点、肩部前后遮挡和接触时序，再扩展到更广的镜头。\n\n核验：解码并查看官方 82.33 秒预告多处画面，含约 57–74 秒拥挤通勤人群、蠕虫从肩膀之间挤入及主角到密集虫群的剪接。 仅预告；模型分镜、提示词和具体工作流未公开。",
+          "links": [
+            {
+              "label": "Kling 官方案例与预告",
+              "url": "https://kling.ai/blog/kling4-work-creative-vision-production?tab=product-features"
+            },
+            {
+              "label": "官方预告原视频",
+              "url": "https://static-61.klingai-cdn-aws.com/kling-blog/presigned_url/b5a01105-09a7-4e0b-b70d-1e04e6714242_WT_trailer_Master_FI4k.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-authors-first-genghis",
+          "date": "2026-11-30",
+          "module": "AI制作动画",
+          "title": "Genghis: Birth of an Empire｜先验收分镜，再比较表演备选",
+          "author": "Authors First／Conn Iggulden",
+          "originalDateNote": "制作拆解 2026-11-09；Authors First 平台列第一季于 2026-11-17 发布。",
+          "heat": "未见预告可核独立播放。",
+          "verification": "解码官网嵌入 123.76 秒官方预告并查看抽帧，实见帐篷内婴儿、低照度人像、远景马队与篝火群像。",
+          "limitations": "只核验预告和公开制作材料，没有观看正剧。",
+          "fullText": "团队先定真人编剧、手绘分镜和人物设计；在已审批的分镜上用 Nano Banana 做图，Seedance 2.5 生成多个表演版本，由导演及原作作者审选。工作流的关键不是每个版本重画分镜，而是用固定分镜横向比表演：动作、目光、停顿是否表达了同一叙事意图。\n\n核验：解码官网嵌入 123.76 秒官方预告并查看抽帧，实见帐篷内婴儿、低照度人像、远景马队与篝火群像。 只核验预告和公开制作材料，没有观看正剧。",
+          "links": [
+            {
+              "label": "官方预告与制作拆解",
+              "url": "https://higgsfield.ai/creator-hub/case-studies/authors-first-turned-genghis-storyboards-into-video-takes-in-minutes-with-higgsfield"
+            },
+            {
+              "label": "预告原视频",
+              "url": "https://cdn.sanity.io/files/s479xw3z/production/4cac2dbc989de063498bbe4aea50702dc173638e.mp4"
+            },
+            {
+              "label": "Authors First 正剧发布信息",
+              "url": "https://watch.authorsfirst.com/browse"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-double-shots-ivy-want-me-back",
+          "date": "2026-11-30",
+          "module": "AI制作动画",
+          "title": "郁欣 Ivy《Want Me Back》｜拍摄当天为生成镜头留参考",
+          "author": "Henry Tao／Double Shots／郁欣 Ivy",
+          "originalDateNote": "官方 MV 2026-04-24；公开制作拆解 2026-09-19，历史参考。",
+          "heat": "以官网文章和官网原版视频核验；未独立确认当前播放量。",
+          "verification": "解码厂商访谈内嵌 179.40 秒 MV，查看覆盖全长的抽帧。金色广场、蓝色反光布棚与冷暖群舞并列。",
+          "limitations": "各个画面使用何种工具的标注不完整，不将整支 MV 称为 AI 生成。",
+          "fullText": "工作组在分镜阶段标出要生成的镜头，并在实拍日专门拍艺人和道具作一致性参考。厂商采访称团队用 Nano Banana Pro 产静帧、Seedance 2.0 生成视频，选中的镜头用 Topaz 增强，再由人工与实拍剪在一起。借鉴：实拍清单额外留与生成镜头匹配的光线、机位、服装和道具，不把参考留到后期临时找。\n\n核验：解码厂商访谈内嵌 179.40 秒 MV，查看覆盖全长的抽帧。金色广场、蓝色反光布棚与冷暖群舞并列。 各个画面使用何种工具的标注不完整，不将整支 MV 称为 AI 生成。",
+          "links": [
+            {
+              "label": "音乐人官方 MV",
+              "url": "https://www.youtube.com/watch?v=XoWZk9MPDxM"
+            },
+            {
+              "label": "Double Shots 制作拆解与同作品视频",
+              "url": "https://higgsfield.ai/creator-hub/case-studies/double-shots-music-videos-cinema-studio-higgsfield"
+            },
+            {
+              "label": "采访里的 MV 原视频",
+              "url": "https://cdn.sanity.io/files/s479xw3z/production/3223cb092ef07666022fbd2f6900501a93655458.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-dream-slate-kellogg-recess",
+          "date": "2026-11-30",
+          "module": "AI制作动画",
+          "title": "Kellogg’s Back to School｜让背景群演各自有事可做",
+          "author": "Dream Slate Pictures",
+          "originalDateNote": "厂商制作拆解 2026-11-11，影片独立上线日未核实。",
+          "heat": "案例称 Meta 平台合计超过 100 万观看，未独立复核平台统计。",
+          "verification": "解码官网嵌入 47.07 秒成片，实见闹钟、校铃、双主角课桌反打与放学/课间奔跑场面。",
+          "limitations": "模型只按制作者所称 Seedance，不推断版本；未复现。",
+          "fullText": "制作人先手工准备剧本、分镜、人物和学校参考，再生成视频；校服作为独立道具参考，给背景学生分配不同任务，避免群体成为复制动作。剪辑、当地法语配音及调色独立完成。借鉴：在同一个群像提示里，按前中后景分配动作和节奏，验证背景动作再验收人物一致。\n\n核验：解码官网嵌入 47.07 秒成片，实见闹钟、校铃、双主角课桌反打与放学/课间奔跑场面。 模型只按制作者所称 Seedance，不推断版本；未复现。",
+          "links": [
+            {
+              "label": "厂商案例与成片",
+              "url": "https://higgsfield.ai/creator-hub/case-studies/dream-slate-pictures-brings-40-years-of-indian-filmmaking-to-global-brands-with-higgsfield"
+            },
+            {
+              "label": "成片原视频",
+              "url": "https://cdn.sanity.io/files/s479xw3z/production/5f61ec25c5d928b9999b0899ceb38088cc9453f8.mp4"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "title": "2026-11-29｜让动效说清楚状态",

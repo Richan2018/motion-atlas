@@ -5323,5 +5323,191 @@
     "alt": "蓝紫底邮件演示中，错误句子标色并出现发送前核查提醒",
     "sourceUrl": "https://goodaiguide.com/videos/day-one.mp4",
     "credit": "Fabian Mösli／Good AI Guide｜发布片原帧，仅等比缩小；站点原内容 CC BY-NC-SA 4.0"
+  },
+  "2026-11-30-carnilove-ui": {
+    "src": "covers/2026-11-30-carnilove-ui.jpg",
+    "alt": "Ashfall Studio 原案例中的 Carnilove 移动网页实拍",
+    "sourceUrl": "https://ashfall.studio/work/carnilove/",
+    "credit": "Ashfall Studio；基础品牌识别 Design Bridge and Partners"
+  },
+  "2026-11-30-arc-ui": {
+    "src": "covers/2026-11-30-arc-ui.jpg",
+    "alt": "Arc Marumo 作者分享图：CRT 屏幕里的 VHS 作品封面",
+    "sourceUrl": "https://www.arcmarumo.com/",
+    "credit": "Arc Marumo"
+  },
+  "2026-11-30-recleague-ui": {
+    "src": "covers/2026-11-30-recleague-ui.jpg",
+    "alt": "Lyric Technologies 上传的原始 Rec League 收藏主页截图",
+    "sourceUrl": "https://apps.apple.com/us/app/rec-league/id6754098371",
+    "credit": "Lyric Technologies, Inc."
+  },
+  "2026-11-30-leica-ui": {
+    "src": "covers/2026-11-30-leica-ui.jpg",
+    "alt": "Leica Camera AG 官方 Leica LUX 手机取景和控制区",
+    "sourceUrl": "https://leica-camera.com/en-int/photography/leica-apps/leica-lux",
+    "credit": "Leica Camera AG"
+  },
+  "2026-11-30-hiromu-ui": {
+    "src": "covers/2026-11-30-hiromu-ui.jpg",
+    "alt": "Hiromu Otsubo 的个人叙事网页首屏，CSS Winner 收录原作截图",
+    "sourceUrl": "https://www.csswinner.com/details/hiromu-otsubo-a-story-in-shadows/19614",
+    "credit": "Hiromu Otsubo"
+  },
+  "2026-11-30-sunlitt-ui": {
+    "src": "covers/2026-11-30-sunlitt-ui.jpg",
+    "alt": "Flipping Hues 界面，由 Apple Developer 公开展示：四个时间与光照颜色",
+    "sourceUrl": "https://developer.apple.com/articles/sunlitt/",
+    "credit": "Flipping Hues"
+  },
+  "2026-11-30-bigtsung-glass-lens": {
+    "src": "covers/2026-11-30-bigtsung-glass-lens.jpg",
+    "alt": "玻璃镜片局部放大文字，镜片外排版保持不变",
+    "sourceUrl": "https://raw.githubusercontent.com/BigTsung/SwiftUI-Motion-Library/main/Docs/gifs/glass-lens.gif",
+    "credit": "BigTsung"
+  },
+  "2026-11-30-brandon-yasin-magazine-nav": {
+    "src": "covers/2026-11-30-brandon-yasin-magazine-nav.jpg",
+    "alt": "Cases、Archive、About 并排成三张杂志封面",
+    "sourceUrl": "https://tympanus.net/codrops/wp-content/uploads/2026/11/02-Navigation-web-optimized.mp4",
+    "credit": "Brandon Yasin（设计）、Aslan GM（开发）"
+  },
+  "2026-11-30-brice-deguigne-particle-projects": {
+    "src": "covers/2026-11-30-brice-deguigne-particle-projects.jpg",
+    "alt": "固定暗色展厅内，白色粒子正在重组为新的项目造型",
+    "sourceUrl": "https://tympanus.net/codrops/wp-content/uploads/2026/11/projects.mp4",
+    "credit": "Brice Deguigne"
+  },
+  "2026-11-30-inkwell-qualifier-dial": {
+    "src": "covers/2026-11-30-inkwell-qualifier-dial.jpg",
+    "alt": "浅色渐变上的选择圆环、发光指针与中间句子片段",
+    "sourceUrl": "https://tympanus.net/codrops/wp-content/uploads/2026/11/propagande-inkwell-after-optimized.mp4",
+    "credit": "SavoirFaire©（设计）、Propagande（开发）、Thomas Monavon（动效）"
+  },
+  "2026-11-30-menuxl-typographic-cursor": {
+    "src": "covers/2026-11-30-menuxl-typographic-cursor.jpg",
+    "alt": "MenuXL 的巨型字母从整句散开并旋转",
+    "sourceUrl": "https://tympanus.net/codrops/wp-content/uploads/2026/11/propagande-menuxl-optimized.mp4",
+    "credit": "Amandia Kuoch（设计）、Propagande（开发）、MenuXL"
+  },
+  "2026-11-30-genies-avatar-light-controls": {
+    "src": "covers/2026-11-30-genies-avatar-light-controls.jpg",
+    "alt": "角色脸部近景和底部 Lights 调光面板",
+    "sourceUrl": "https://tympanus.net/codrops/wp-content/uploads/2026/11/genies-3.mp4",
+    "credit": "MetaLab 设计团队；Yoann Baunach（动效）"
+  },
+  "2026-11-30-they-are-coming-beat-timeline": {
+    "src": "covers/2026-11-30-they-are-coming-beat-timeline.jpg",
+    "alt": "深色界面的多轨剪辑器实时显示立方体投影预览",
+    "sourceUrl": "https://tympanus.net/codrops/wp-content/uploads/2026/11/codrops_they-are-coming_editor_1600x900_v3-optimized.mp4",
+    "credit": "Patrick Heintzmann；音乐 573"
+  },
+  "2026-11-30-vercel-backends-page-peel": {
+    "src": "covers/2026-11-30-vercel-backends-page-peel.jpg",
+    "alt": "Vercel Backends 卡片的白色纸角翻起，露出蓝色网格和三枚功能标签",
+    "sourceUrl": "https://vercel.com/",
+    "credit": "Vercel 网站团队（个人未署名）"
+  },
+  "2026-11-30-clerk-supabase-hover-label": {
+    "src": "covers/2026-11-30-clerk-supabase-hover-label.jpg",
+    "alt": "Clerk 集成区里的 Supabase 卡片悬停后以绿色实心标记和标签照亮",
+    "sourceUrl": "https://clerk.com/",
+    "credit": "Clerk 网站团队（个人未署名）"
+  },
+  "2026-11-30-pixel-worlds-sigil": {
+    "src": "covers/2026-11-30-pixel-worlds-sigil.jpg",
+    "alt": "Sigil 原作约 42 秒，已充满的符文环与聚向中心的游火",
+    "sourceUrl": "https://finktheartist.tech/assets/pixel-worlds/reel.mp4",
+    "credit": "Justin Finkelman / Pixel Worlds，作者演示截帧"
+  },
+  "2026-11-30-greenwich-ems-rive": {
+    "src": "covers/2026-11-30-greenwich-ems-rive.jpg",
+    "alt": "Greenwich EMS 原作约 13.75 秒，行驶的救护车、感谢气泡与累计温度计",
+    "sourceUrl": "https://media.mograph.life/mk2-cache/file/1510",
+    "credit": "Ilya Gusinski / MoGraph Life，原作互动录屏截帧"
+  },
+  "2026-11-30-guanmo-magnet-grid": {
+    "src": "covers/2026-11-30-guanmo-magnet-grid.jpg",
+    "alt": "Magnet Grid 实测鼠标悬停，局部五行点阵向吸引中心偏移",
+    "sourceUrl": "https://guanmo-ai.github.io/ui-moments/gallery/originals/visual.html#magnet-grid",
+    "credit": "Guanmo AI / UI Moments，原作体验截图"
+  },
+  "2026-11-30-modus-ascii-fluid": {
+    "src": "covers/2026-11-30-modus-ascii-fluid.jpg",
+    "alt": "Modus 原作整页录屏，字符组成的标识与经过后的灰色余波",
+    "sourceUrl": "https://canada1.discourse-cdn.com/flex035/uploads/threejs/original/3X/1/7/174f5e58b89f1d245ca243b32e56751d3daea650.mp4",
+    "credit": "Fantik Studio，作者原始录屏截帧"
+  },
+  "2026-11-30-pastel-drive-colour": {
+    "src": "covers/2026-11-30-pastel-drive-colour.jpg",
+    "alt": "Pastel Drive 作者实录，车辆开过夜晚弯道与环形色调过渡",
+    "sourceUrl": "https://canada1.discourse-cdn.com/flex035/uploads/threejs/original/3X/f/4/f48fe032e053c7416d7f9cd91b45589a9b5ec031.mp4",
+    "credit": "Muliache Games，作者论坛原片截帧"
+  },
+  "2026-11-30-quiver-arrow2": {
+    "src": "covers/2026-11-30-quiver-arrow2.jpg",
+    "alt": "原片抽帧：红苹果边缘出现蓝色路径，中央提示正在标记锚点。",
+    "sourceUrl": "https://www.youtube.com/watch?v=NVlY2asdO5A",
+    "credit": "QuiverAI"
+  },
+  "2026-11-30-tripo-studio-mcp": {
+    "src": "covers/2026-11-30-tripo-studio-mcp.jpg",
+    "alt": "原片抽帧：倾斜黑色操作卡，左侧机器人，右侧前三个工序已完成，正在执行动画。",
+    "sourceUrl": "https://www.tripo3d.ai/blog/tripo-studio-mcp",
+    "credit": "Tripo Team"
+  },
+  "2026-11-30-cascadeur-2026-3": {
+    "src": "covers/2026-11-30-cascadeur-2026-3.jpg",
+    "alt": "原片抽帧：Cascadeur 灰色制作视窗内显示蜘蛛形体和可见的腿部控制。",
+    "sourceUrl": "https://www.youtube.com/watch?v=jp6aI4KMWOY",
+    "credit": "Cascadeur"
+  },
+  "2026-11-30-kylon-chatgpt": {
+    "src": "covers/2026-11-30-kylon-chatgpt.jpg",
+    "alt": "原片抽帧：审批状态上方带步骤线，下方并排三张橙色营销物料。",
+    "sourceUrl": "https://x.com/kylon_ai/status/2125273272711319993",
+    "credit": "Kylon Team"
+  },
+  "2026-11-30-punchcard-excel": {
+    "src": "covers/2026-11-30-punchcard-excel.jpg",
+    "alt": "原片抽帧：Excel 上浮出一张带蓝色引用链接的审计结果卡。",
+    "sourceUrl": "https://www.youtube.com/watch?v=iLTFP1M7vRU",
+    "credit": "Punchcard / Danny Alberson"
+  },
+  "2026-11-30-higgsfield-blackout-shot-list": {
+    "src": "covers/2026-11-30-higgsfield-blackout-shot-list.jpg",
+    "alt": "青蓝显示器前的手指和键盘",
+    "sourceUrl": "https://higgsfield.ai/blog/how-to-make-animated-video-with-ai",
+    "credit": "Higgsfield"
+  },
+  "2026-11-30-ali-san-chicken-senpai": {
+    "src": "covers/2026-11-30-ali-san-chicken-senpai.jpg",
+    "alt": "竖版动画中鸡肉店柜台后的粉发角色",
+    "sourceUrl": "https://higgsfield.ai/creator-hub/case-studies/14-million-organic-views-for-chicken-cottage-by-ali-san",
+    "credit": "Ali San／Chicken Cottage Southall"
+  },
+  "2026-11-30-kim-wormtrain-trailer": {
+    "src": "covers/2026-11-30-kim-wormtrain-trailer.jpg",
+    "alt": "带原水印的预告中蠕虫挤入人群",
+    "sourceUrl": "https://kling.ai/blog/kling4-work-creative-vision-production?tab=product-features",
+    "credit": "Kim Sung-soo"
+  },
+  "2026-11-30-authors-first-genghis": {
+    "src": "covers/2026-11-30-authors-first-genghis.jpg",
+    "alt": "低照度帐篷内围着婴儿的人物",
+    "sourceUrl": "https://higgsfield.ai/creator-hub/case-studies/authors-first-turned-genghis-storyboards-into-video-takes-in-minutes-with-higgsfield",
+    "credit": "Authors First／Conn Iggulden"
+  },
+  "2026-11-30-double-shots-ivy-want-me-back": {
+    "src": "covers/2026-11-30-double-shots-ivy-want-me-back.jpg",
+    "alt": "《Want Me Back》金色广场场景",
+    "sourceUrl": "https://higgsfield.ai/creator-hub/case-studies/double-shots-music-videos-cinema-studio-higgsfield",
+    "credit": "Henry Tao／Double Shots／郁欣 Ivy"
+  },
+  "2026-11-30-dream-slate-kellogg-recess": {
+    "src": "covers/2026-11-30-dream-slate-kellogg-recess.jpg",
+    "alt": "穿校服的两位主角在课桌前相对",
+    "sourceUrl": "https://higgsfield.ai/creator-hub/case-studies/dream-slate-pictures-brings-40-years-of-indian-filmmaking-to-global-brands-with-higgsfield",
+    "credit": "Dream Slate Pictures"
   }
 }
