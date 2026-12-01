@@ -5509,5 +5509,197 @@
     "alt": "穿校服的两位主角在课桌前相对",
     "sourceUrl": "https://higgsfield.ai/creator-hub/case-studies/dream-slate-pictures-brings-40-years-of-indian-filmmaking-to-global-brands-with-higgsfield",
     "credit": "Dream Slate Pictures"
+  },
+  "2026-12-01-cielia-ui": {
+    "src": "cover-2026-12-01-cielia-ui.webp",
+    "alt": "CIELIA COMPASS 主视觉，原站分享图",
+    "sourceUrl": "https://www.cielia.com/m/special/compass/",
+    "credit": "PRIME CROSS；Kanden Realty & Development"
+  },
+  "2026-12-01-gentler-ui": {
+    "src": "cover-2026-12-01-gentler-ui.webp",
+    "alt": "Gentler Stories 上传的 Today 活动界面截屏",
+    "sourceUrl": "https://apps.apple.com/us/app/gentler-streak-workout-tracker/id1576857102",
+    "credit": "Gentler Stories LLC"
+  },
+  "2026-12-01-noto-ui": {
+    "src": "cover-2026-12-01-noto-ui.webp",
+    "alt": "Soysauce Lab 提交的 Noto 4 编辑器截图",
+    "sourceUrl": "https://apps.apple.com/us/app/noto-notes-lists-journal/id1459055246",
+    "credit": "Soysauce Lab"
+  },
+  "2026-12-01-garuda-ui": {
+    "src": "cover-2026-12-01-garuda-ui.webp",
+    "alt": "OFFWG × Screenagers 原站的红色冠军杯柜门画面",
+    "sourceUrl": "https://garuda2026.offwg.com/home",
+    "credit": "OFFWG × Screenagers；24 名印尼插画师"
+  },
+  "2026-12-01-patrick-ui": {
+    "src": "cover-2026-12-01-patrick-ui.webp",
+    "alt": "Patrick Tischendorf 原作白底标题首页，CSS Winner 收录",
+    "sourceUrl": "https://www.csswinner.com/details/patrick-tischendorf/19578",
+    "credit": "Patrick Tischendorf"
+  },
+  "2026-12-01-plasma-wallet-particle-send": {
+    "src": "cover-2026-12-01-plasma-wallet-particle-send.webp",
+    "alt": "Plasma 发送滑轨移动时，原页面金额散成黑色粒子",
+    "sourceUrl": "https://recent.design/i/cq4f1e0-plasma-wallet-send-flow",
+    "credit": "Sergei Semenov"
+  },
+  "2026-12-01-kevin-bending-nav-indicator": {
+    "src": "cover-2026-12-01-kevin-bending-nav-indicator.webp",
+    "alt": "文档目录左侧的细线只在激活条目边上形成小弧",
+    "sourceUrl": "https://recent.design/i/u8fpnli-bending-nav-indicator",
+    "credit": "Kevin（@keviduk）"
+  },
+  "2026-12-01-pitus-agentic-toast-microviz": {
+    "src": "cover-2026-12-01-pitus-agentic-toast-microviz.webp",
+    "alt": "多条开发代理提示共享容器，各有独立小图表",
+    "sourceUrl": "https://recent.design/i/jxikl9m-agentic-toast-notifications",
+    "credit": "Phil Pitus（@pitus_）"
+  },
+  "2026-12-01-sasha-stock-gift-capsule": {
+    "src": "cover-2026-12-01-sasha-stock-gift-capsule.webp",
+    "alt": "有品牌标志的币片正落入透明胶囊，底部显示装入项",
+    "sourceUrl": "https://recent.design/i/x8xr1s6-stock-gift-capsule",
+    "credit": "Sasha（@builtbysasha）"
+  },
+  "2026-12-01-satya-weekly-vault-onboarding": {
+    "src": "cover-2026-12-01-satya-weekly-vault-onboarding.webp",
+    "alt": "Weekly Vault 引导原作里的密码转盘与固定底部按钮",
+    "sourceUrl": "https://recent.design/i/qunuepe-weekly-vault-onboarding",
+    "credit": "Satya（@heysatya_）"
+  },
+  "2026-12-01-xk-studio-filmstrip-timeline": {
+    "src": "cover-2026-12-01-xk-studio-filmstrip-timeline.webp",
+    "alt": "XK Studio 官网电影画面下方保留同组缩略画面和影片标题",
+    "sourceUrl": "https://xk.studio/",
+    "credit": "Bureau Cool（网站）、XK Studio（影片）"
+  },
+  "2026-12-01-tiledmedia-multiview-racing": {
+    "src": "cover-2026-12-01-tiledmedia-multiview-racing.webp",
+    "alt": "TiledMedia 双车手分屏，配同色车手信息、速度和赛道图",
+    "sourceUrl": "https://media.mograph.life/mk2-cache/file/1115",
+    "credit": "Ilya Gusinski / MoGraph Life × TiledMedia"
+  },
+  "2026-12-01-kora-power-dash-edge-glow": {
+    "src": "cover-2026-12-01-kora-power-dash-edge-glow.webp",
+    "alt": "Kora 电池卡的绿色光带与独立面光、边缘和速度控制",
+    "sourceUrl": "https://media.mograph.life/mk2-cache/file/1386",
+    "credit": "Ilya Gusinski / MoGraph Life × Kora Power"
+  },
+  "2026-12-01-dolsten-flower-loader-handoff": {
+    "src": "cover-2026-12-01-dolsten-flower-loader-handoff.webp",
+    "alt": "花茎在加载与首屏之间保留，花瓣展开到标语两侧",
+    "sourceUrl": "https://tympanus.net/codrops/wp-content/uploads/2026/01/dolstenco-pageload.mp4",
+    "credit": "Dylan Brouwer（设计/开发）、Yan Paul Dubbelman（3D）"
+  },
+  "2026-12-01-palmer-dinnerware-panning-canvas": {
+    "src": "cover-2026-12-01-palmer-dinnerware-panning-canvas.webp",
+    "alt": "Palmer 餐盘俯视图在体验画布中以不同直径和颜色铺开",
+    "sourceUrl": "https://tympanus.net/codrops/wp-content/uploads/2026/01/palmer-gsap-compressed.mp4",
+    "credit": "UNCOMMON；Dylan Brouwer、Alexis Sejourné 等"
+  },
+  "2026-12-01-living-ukiyoe-wave-lab": {
+    "src": "cover-2026-12-01-living-ukiyoe-wave-lab.webp",
+    "alt": "Living Ukiyo-e 原作 GIF 截帧，葛饰北斋大浪和近处层层卷浪",
+    "sourceUrl": "https://canada1.discourse-cdn.com/flex035/uploads/threejs/original/3X/7/7/77b2865a711b4620a0aa8ca9d024caa64710d686.gif",
+    "credit": "AlloVince 动态演绎 / 葛饰北斋原画"
+  },
+  "2026-12-01-pixel-peaks-yeti": {
+    "src": "cover-2026-12-01-pixel-peaks-yeti.webp",
+    "alt": "在 Pixel Peaks 里按下 Yeti 的实测画面：雪怪在像素雪堆里举起手臂",
+    "sourceUrl": "https://cundi.neocities.org/pixel-peaks",
+    "credit": "ndrewcc 原作试玩截图"
+  },
+  "2026-12-01-finalfinal-room-mode": {
+    "src": "cover-2026-12-01-finalfinal-room-mode.webp",
+    "alt": "Locomotive 演示原片：FinalFinal 的 Room Mode 区域里头像与讨论卡聚成一桌",
+    "sourceUrl": "https://locomotive.ca/en/work/finalfinal",
+    "credit": "Locomotive / FinalFinal，原作录屏截帧"
+  },
+  "2026-12-01-tinker-shelf-screws": {
+    "src": "cover-2026-12-01-tinker-shelf-screws.webp",
+    "alt": "Tinker Shelf 作者演示截帧：工作台上的复古相机转向侧面，露出不同颜色的螺丝",
+    "sourceUrl": "https://canada1.discourse-cdn.com/flex035/uploads/threejs/original/3X/e/1/e14dc57a526b1b9a4959a1083a20f8ee7f855169.mp4",
+    "credit": "Selestinskiy 原作演示截帧"
+  },
+  "2026-12-01-skydive-infinity-flight": {
+    "src": "cover-2026-12-01-skydive-infinity-flight.webp",
+    "alt": "SkyDive Infinity 原片截帧：蓝色海面上角色斜飞、双尾迹与黄色导航圆环",
+    "sourceUrl": "https://canada1.discourse-cdn.com/flex035/uploads/threejs/original/3X/8/e/8e2facca69a01dfac8d708860f156912ae422770.mp4",
+    "credit": "harshvishu 作者原始实录"
+  },
+  "2026-12-01-elevenlabs-layers": {
+    "src": "cover-2026-12-01-elevenlabs-layers.webp",
+    "alt": "抽帧：同一跑团海报的橙、蓝、绿、红四个配色并列。",
+    "sourceUrl": "https://www.youtube.com/watch?v=yrkAZ0DaHM8",
+    "credit": "ElevenLabs"
+  },
+  "2026-12-01-lottiefiles-generative-icons": {
+    "src": "cover-2026-12-01-lottiefiles-generative-icons.webp",
+    "alt": "抽帧：左边为盆栽图标生成步骤，右边显示叶片运动和曲线。",
+    "sourceUrl": "https://www.youtube.com/watch?v=TM4MTyQOIkA",
+    "credit": "LottieFiles"
+  },
+  "2026-12-01-veeton-mcp": {
+    "src": "cover-2026-12-01-veeton-mcp.webp",
+    "alt": "抽帧：Claude 对话中上排服装近照，下排四张模特试穿图。",
+    "sourceUrl": "https://www.youtube.com/watch?v=6DSEhTn5AWM",
+    "credit": "Veeton"
+  },
+  "2026-12-01-synthesia-claude": {
+    "src": "cover-2026-12-01-synthesia-claude.webp",
+    "alt": "抽帧：Claude 对话内 Synthesia 视频卡正在 Keyframing。",
+    "sourceUrl": "https://www.youtube.com/watch?v=Za9gJmU9pXw",
+    "credit": "Synthesia"
+  },
+  "2026-12-01-voyager-agent": {
+    "src": "cover-2026-12-01-voyager-agent.webp",
+    "alt": "抽帧：Blender 视窗展示罐状产品转台、灯光和 Voyager 指令。",
+    "sourceUrl": "https://www.youtube.com/watch?v=-b2nih3M83M",
+    "credit": "Create with Voyager"
+  },
+  "2026-12-01-kling-4-hdr-florida": {
+    "src": "cover-2026-12-01-kling-4-hdr-florida.webp",
+    "alt": "抽帧：跨桥行驶的绿车在同一画面左右并排对比。",
+    "sourceUrl": "https://www.youtube.com/watch?v=IFqvfzp1c0s",
+    "credit": "Kling AI"
+  },
+  "2026-12-01-byteplus-seed-audio-15": {
+    "src": "cover-2026-12-01-byteplus-seed-audio-15.webp",
+    "alt": "抽帧：餐桌表演画面上叠着带人物缩略图和波形的声音参考面板。",
+    "sourceUrl": "https://www.youtube.com/watch?v=059kAj6Q3ZM",
+    "credit": "BytePlus"
+  },
+  "2026-12-01-humanverse-castorama-turtle": {
+    "src": "cover-2026-12-01-humanverse-castorama-turtle.webp",
+    "alt": "热带岛上冲过坡面的小龟",
+    "sourceUrl": "https://higgsfield.ai/creator-hub/case-studies/humanverse-castorama-turtle-campaign-higgsfield",
+    "credit": "Antoni Nykowski／Humanverse × Papaya Films"
+  },
+  "2026-12-01-techhalla-house-motion-beats": {
+    "src": "cover-2026-12-01-techhalla-house-motion-beats.webp",
+    "alt": "固定车载视角下滚动的白色房屋与尘土",
+    "sourceUrl": "https://kling.ai/blog/kling4-TechHalla-control-flash-speed?tab=all",
+    "credit": "Luis／TechHalla"
+  },
+  "2026-12-01-vertexcgi-netflix-moria": {
+    "src": "cover-2026-12-01-vertexcgi-netflix-moria.webp",
+    "alt": "从车窗看见粉色巨型装置掠过建筑",
+    "sourceUrl": "https://higgsfield.ai/creator-hub/case-studies/vertexcgi-moria-campaign-higgsfield",
+    "credit": "Vertex CGI／Netflix Chile"
+  },
+  "2026-12-01-kerri-zane-period-previs": {
+    "src": "cover-2026-12-01-kerri-zane-period-previs.webp",
+    "alt": "人物走在年代感石板街",
+    "sourceUrl": "https://higgsfield.ai/creator-hub/case-studies/kerri-zane-emmy-producer-ai-film-test-higgsfield",
+    "credit": "Kerri Zane Enterprises"
+  },
+  "2026-12-01-gaia-preproduction-timeline": {
+    "src": "cover-2026-12-01-gaia-preproduction-timeline.webp",
+    "alt": "蓝色发光的人形站在停车场，保留 Gaia 水印",
+    "sourceUrl": "https://higgsfield.ai/creator-hub/case-studies/gaia-cut-animation-time-with-higgsfield-enterprise",
+    "credit": "Gaia 后期组／David Kalish"
   }
 }
