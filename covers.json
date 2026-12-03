@@ -5905,5 +5905,221 @@
     "alt": "狭間 Hazama｜先拍真实的演员，再让生成风景成为布景，原作预览画面",
     "sourceUrl": "https://diffuse.runway.com/project/08e4e2de-a1f2-49b1-ad48-bd1c284d8d72",
     "credit": "Victor Moreno"
+  },
+  "2026-12-03-ui-design-3aab5a9642": {
+    "src": "covers/2026-12-03/3aab5a9642b7c1.jpg",
+    "alt": "Shutabug：让画廊和列表成为同一个商店的两种入口，原作画面",
+    "sourceUrl": "https://mesh3d.gallery/website/shutabug",
+    "credit": "Mayowa Alabi × The Blackpepper Studio"
+  },
+  "2026-12-03-ui-design-5944fdbf2d": {
+    "src": "covers/2026-12-03/5944fdbf2d55e1.jpg",
+    "alt": "Raylie：先看窗景，再选哪侧座位，原作画面",
+    "sourceUrl": "https://apps.apple.com/us/app/raylie-flight-view-guide/id6793443320",
+    "credit": "ooo.engineering Inc."
+  },
+  "2026-12-03-ui-design-52ae8be147": {
+    "src": "covers/2026-12-03/52ae8be147c550.jpg",
+    "alt": "Broadside 2037：让角色预览和筛选共处一屏，原作画面",
+    "sourceUrl": "https://www.csswinner.com/details/broadside-2037-anime-avatar-studio/19592",
+    "credit": "Vector Meldrew、Matt Mason"
+  },
+  "2026-12-03-ui-design-b847fd3f06": {
+    "src": "covers/2026-12-03/b847fd3f0656d6.jpg",
+    "alt": "What About Sunrise?：把片名字形放进主角画面，原作画面",
+    "sourceUrl": "https://www.csswinner.com/details/what-about-sunrise/19585",
+    "credit": "Valentina Pastushenko"
+  },
+  "2026-12-03-ui-design-1e5b308ba2": {
+    "src": "covers/2026-12-03/1e5b308ba29288.jpg",
+    "alt": "Embankment 8：从建筑故事走到户型信息，原作画面",
+    "sourceUrl": "https://www.embankment8.com/en/",
+    "credit": "Introck.studio"
+  },
+  "2026-12-03-ui-design-d92a8bb706": {
+    "src": "covers/2026-12-03/d92a8bb7062380.jpg",
+    "alt": "Cosmos：用图像尺寸安排发现节奏，原作画面",
+    "sourceUrl": "https://apps.apple.com/us/app/cosmos-search-discover/id1577975475",
+    "credit": "Cosmos Entity"
+  },
+  "2026-12-03-ui-motion-ca47b674fa": {
+    "src": "covers/2026-12-03/ca47b674faa5e4.jpg",
+    "alt": "Incard App Store：输入从标题之间展开，结果长成应用墙，原作画面",
+    "sourceUrl": "https://x.com/anagramclub/status/2127795530554339584",
+    "credit": "Anagram"
+  },
+  "2026-12-03-ui-motion-a4a188e639": {
+    "src": "covers/2026-12-03/a4a188e639e141.jpg",
+    "alt": "Tinder Tab Bar：胶囊移动与图标填色一一对应，原作画面",
+    "sourceUrl": "https://www.portorocha.com/tinder",
+    "credit": "PORTO ROCHA"
+  },
+  "2026-12-03-ui-motion-25526041d5": {
+    "src": "covers/2026-12-03/25526041d5e0a6.jpg",
+    "alt": "OEM Dot Ring：光团经过时，相邻的点短暂聚成一体，原作画面",
+    "sourceUrl": "https://mouthwash.studio/project/oem/",
+    "credit": "Mouthwash Studio"
+  },
+  "2026-12-03-ui-motion-c9503218ea": {
+    "src": "covers/2026-12-03/c9503218ea5853.jpg",
+    "alt": "Nothing Adaptive ANC：让动景衬出固定玻璃卡，原作画面",
+    "sourceUrl": "https://x.com/s7rx_com/status/2115467652126912755",
+    "credit": "s.engineering"
+  },
+  "2026-12-03-ui-motion-ab36987ebe": {
+    "src": "covers/2026-12-03/ab36987ebe2e5a.jpg",
+    "alt": "Transaction Details：从最近交易贴边长出详情，原作画面",
+    "sourceUrl": "https://x.com/PostiauxCharles/status/2128075707163271515",
+    "credit": "Charles Postiaux"
+  },
+  "2026-12-03-ui-motion-8c7d533d8a": {
+    "src": "covers/2026-12-03/8c7d533d8a5f7e.jpg",
+    "alt": "Brain Waves：让粒子和网点分担脑波的表达，原作画面",
+    "sourceUrl": "https://x.com/praveenisomer/status/2127002136034910636",
+    "credit": "Praveen Kumar"
+  },
+  "2026-12-03-ui-motion-6e2a1a418e": {
+    "src": "covers/2026-12-03/6e2a1a418e7b6b.jpg",
+    "alt": "Agent Status Icons：用小符号区分代理正在做的事，原作画面",
+    "sourceUrl": "https://x.com/HeyAnantJ/status/2127837447493234709",
+    "credit": "Anant／Designpixil"
+  },
+  "2026-12-03-ui-motion-be54135c58": {
+    "src": "covers/2026-12-03/be54135c5897ea.jpg",
+    "alt": "Onboarding Checklist：打勾的任务移到已完成区，原作画面",
+    "sourceUrl": "https://x.com/noechague/status/2127070626670129502",
+    "credit": "Noe Chague × @dev_ya"
+  },
+  "2026-12-03-ui-motion-fcaea48434": {
+    "src": "covers/2026-12-03/fcaea484341db4.jpg",
+    "alt": "Connect a Bank：让面板跟随信息密度变化，原作画面",
+    "sourceUrl": "https://x.com/salungprastyo/status/2126987527722836027",
+    "credit": "Salung Prastyo"
+  },
+  "2026-12-03-ui-motion-4ee84a359b": {
+    "src": "covers/2026-12-03/4ee84a359bdf3a.jpg",
+    "alt": "Model Router：用流线解释模型路由，原作画面",
+    "sourceUrl": "https://x.com/flohoeller/status/2124086788893581443",
+    "credit": "Flo Höller"
+  },
+  "2026-12-03-ui-motion-dc954e2a6c": {
+    "src": "covers/2026-12-03/dc954e2a6cc8f7.jpg",
+    "alt": "Onboarding Prototype：表单变化时，预览同步交接，原作画面",
+    "sourceUrl": "https://x.com/k_bachanek/status/2125470538206413237",
+    "credit": "Kamil Bachanek × madebymicrodose"
+  },
+  "2026-12-03-ui-motion-7d10e050ec": {
+    "src": "covers/2026-12-03/7d10e050ecdaf4.jpg",
+    "alt": "ExodeUI Resizable：外框不动，只把空间重新分给两栏，原作画面",
+    "sourceUrl": "https://www.exodeui.com/examples/#ui-resizable",
+    "credit": "ExodeUI"
+  },
+  "2026-12-03-ui-motion-f3f7fee551": {
+    "src": "covers/2026-12-03/f3f7fee551a2c4.jpg",
+    "alt": "Alma Track：加号直接展开成食物记录输入框，原作画面",
+    "sourceUrl": "https://60fps.design/shots/alma-track-interaction",
+    "credit": "Alma Nutrition"
+  },
+  "2026-12-03-playful-795262d100": {
+    "src": "covers/2026-12-03/795262d100ab2d.jpg",
+    "alt": "One More Place：拉开椅子，整张桌子一起让位，原作画面",
+    "sourceUrl": "https://designpages.dev/one-more-place",
+    "credit": "Laqaer"
+  },
+  "2026-12-03-playful-be68f966ca": {
+    "src": "covers/2026-12-03/be68f966cace39.jpg",
+    "alt": "Petrillo.studio：让时钟成为可重排的界面，原作画面",
+    "sourceUrl": "https://petrillo.studio/",
+    "credit": "Arthur Petrillo"
+  },
+  "2026-12-03-playful-5818cfc39e": {
+    "src": "covers/2026-12-03/5818cfc39e19a7.jpg",
+    "alt": "ASCII Koi：用被点到的位置掀开整池的配色，原作画面",
+    "sourceUrl": "https://github.com/pursurer/ascii-koi",
+    "credit": "pursurer"
+  },
+  "2026-12-03-playful-f8dd215790": {
+    "src": "covers/2026-12-03/f8dd215790bc56.jpg",
+    "alt": "3D CD Collection：把专辑封面变回能打开的唱片盒，原作画面",
+    "sourceUrl": "https://recent.design/i/vzs43d0-interactive-3d-cd-collection",
+    "credit": "yi.xiang"
+  },
+  "2026-12-03-playful-0e1b62f564": {
+    "src": "covers/2026-12-03/0e1b62f564d5cc.jpg",
+    "alt": "Profound 空文件柜：把帮助入口做进会动的抽屉，原作画面",
+    "sourceUrl": "https://recent.design/i/yb741sq-interactive-empty-state",
+    "credit": "Mariana Castilho"
+  },
+  "2026-12-03-ai-promo-cc919065e3": {
+    "src": "covers/2026-12-03/cc919065e357d8.jpg",
+    "alt": "Claude：从空白桌面长出白板、表格和图表，原作画面",
+    "sourceUrl": "https://x.com/claudeai/status/2120206365759094857",
+    "credit": "Anthropic"
+  },
+  "2026-12-03-ai-promo-19f6225184": {
+    "src": "covers/2026-12-03/19f6225184ee77.jpg",
+    "alt": "TensorOrbit：同一机位分出六条预测结果，原作画面",
+    "sourceUrl": "https://x.com/TensorWorldAI/status/2127225895069098411",
+    "credit": "TensorWorld"
+  },
+  "2026-12-03-ai-promo-bf6d03b145": {
+    "src": "covers/2026-12-03/bf6d03b1457d5e.jpg",
+    "alt": "Krea Multiplayer Nodes：把协作者的移动留在作品里，原作画面",
+    "sourceUrl": "https://x.com/krea_ai/status/2116190908916146488",
+    "credit": "Krea"
+  },
+  "2026-12-03-ai-promo-c035dbec7a": {
+    "src": "covers/2026-12-03/c035dbec7a4eee.jpg",
+    "alt": "Topview Motion Studio：同一提示卡接出不同媒介，原作画面",
+    "sourceUrl": "https://www.youtube.com/watch?v=HYfFNma46u4",
+    "credit": "TopviewAI"
+  },
+  "2026-12-03-ai-promo-7ff7b3e041": {
+    "src": "covers/2026-12-03/7ff7b3e0417836.jpg",
+    "alt": "SpAItial Echo-3 Mesh：同一个房间，从结构变成可改的场景，原作画面",
+    "sourceUrl": "https://x.com/SpAItial_AI/status/2127764790521303360",
+    "credit": "SpAItial AI"
+  },
+  "2026-12-03-ai-promo-71ba58bc65": {
+    "src": "covers/2026-12-03/71ba58bc6512f6.jpg",
+    "alt": "Copilot Workspaces：让人和 AI 的身份标记进入同一工作区，原作画面",
+    "sourceUrl": "https://www.youtube.com/watch?v=Jwp2aZDSVss",
+    "credit": "Microsoft"
+  },
+  "2026-12-03-ai-promo-076c82108d": {
+    "src": "covers/2026-12-03/076c82108dc59a.jpg",
+    "alt": "Hypernatural for Mac：镜头变了，讲述者还在原位，原作画面",
+    "sourceUrl": "https://x.com/rebkos/status/2120906984115347600",
+    "credit": "Rebecca Kossnick／Hypernatural"
+  },
+  "2026-12-03-ai-production-d046655801": {
+    "src": "covers/2026-12-03/d04665580165d7.jpg",
+    "alt": "First Fish：把京都厨房拍成武士决斗，原作画面",
+    "sourceUrl": "https://kodoga.com/news/2026/first-fish-ai-anime-short-film/",
+    "credit": "KODŌGA／Agony"
+  },
+  "2026-12-03-ai-production-80f60777ee": {
+    "src": "covers/2026-12-03/80f60777ee13c0.jpg",
+    "alt": "A Game of HORSE：先冻结两人的站位，再拍变身，原作画面",
+    "sourceUrl": "https://runway.com/prompts/a-game-of-horse",
+    "credit": "Runway"
+  },
+  "2026-12-03-ai-production-e55914c458": {
+    "src": "covers/2026-12-03/e55914c458b3d6.jpg",
+    "alt": "The Girl On The Boat：用原创歌曲串起超现实旅程，原作画面",
+    "sourceUrl": "https://www.youtube.com/watch?v=cmfaqmc_VZI",
+    "credit": "Kelly Boesch"
+  },
+  "2026-12-03-ai-production-53cb76c414": {
+    "src": "covers/2026-12-03/53cb76c4141091.jpg",
+    "alt": "The Four Coats：先锁四个角色，再推进十分钟短片，原作画面",
+    "sourceUrl": "https://vimeo.com/1230371270",
+    "credit": "Mohamed Khaled／HelloVoice"
+  },
+  "2026-12-03-ai-production-a971283123": {
+    "src": "covers/2026-12-03/a971283123a73f.jpg",
+    "alt": "UNBÜRNT：用小孩的手持录像讲末日短片，原作画面",
+    "sourceUrl": "https://www.youtube.com/watch?v=nxTAAzHLQcc",
+    "credit": "Studio 141"
   }
 }
