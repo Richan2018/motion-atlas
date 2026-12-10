@@ -7393,5 +7393,221 @@
     "alt": "沙漠短片｜先低分辨率试拍第一幕｜原作画面",
     "sourceUrl": "https://i.ytimg.com/vi/-AxAfFTR44o/maxresdefault.jpg",
     "credit": "AiMinds"
+  },
+  "2026-12-10-ui-motion-a417340c2c": {
+    "src": "new-covers/2026-12-10-ui-motion-a417340c2c.webp",
+    "alt": "FLIP Layout Animation｜中间插一张，尾卡顺延到下一行｜原作画面",
+    "sourceUrl": "https://lab.stealthis.dev/ui-components/flip-layout-animation/",
+    "credit": "StealThis.dev Lab"
+  },
+  "2026-12-10-ui-motion-3b6c7d1100": {
+    "src": "new-covers/2026-12-10-ui-motion-3b6c7d1100.webp",
+    "alt": "Ripple Orb｜用同一颗粒子球讲 AI 状态｜原作画面",
+    "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2130006343100817408/img/1Mph0OQfSUAK01xH.jpg",
+    "credit": "Adi / Aditya Sur"
+  },
+  "2026-12-10-ui-motion-18a5833ddc": {
+    "src": "new-covers/2026-12-10-ui-motion-18a5833ddc.webp",
+    "alt": "Slide Away Input｜阅读时把提问栏滑走｜原作画面",
+    "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2089008229489557505/img/4epK-3YWDhCseC71.jpg",
+    "credit": "Eduard Wieandt"
+  },
+  "2026-12-10-ui-motion-840a3eb8e5": {
+    "src": "new-covers/2026-12-10-ui-motion-840a3eb8e5.webp",
+    "alt": "五个线框图标，不用换位也能讲清动作｜原作画面",
+    "sourceUrl": "https://pbs.twimg.com/amplify_video_thumb/2129930707648573440/img/lmEqS0uWTbyUjnd9.jpg",
+    "credit": "Charles Postiaux"
+  },
+  "2026-12-10-ui-design-0a9b7da949": {
+    "src": "new-covers/2026-12-10-ui-design-0a9b7da949.webp",
+    "alt": "emblematica agency｜把不同作品排成一行视觉样本｜原作画面",
+    "sourceUrl": "https://static.tildacdn.com/tila3035-6561-4632-a561-353133326665/photo.jpg",
+    "credit": "emblematica agency"
+  },
+  "2026-12-10-ui-design-10787d1d02": {
+    "src": "new-covers/2026-12-10-ui-design-10787d1d02.webp",
+    "alt": "Format-3｜给发光标志留下真正的留白｜原作画面",
+    "sourceUrl": "https://cdn.csswinner.com/images/websites/2026/dec/1171559373.jpg",
+    "credit": "Format-3"
+  },
+  "2026-12-10-ui-design-e00f2a92ab": {
+    "src": "new-covers/2026-12-10-ui-design-e00f2a92ab.webp",
+    "alt": "Dragon Capital｜收益一句话，配置结构一整列｜原作画面",
+    "sourceUrl": "https://cdn.dribbble.com/userupload/49885374/file/0c4dfe58b79c41c2a4300ae2eff31b3d.png",
+    "credit": "Halo UI/UX / HALO LAB"
+  },
+  "2026-12-10-ui-design-eef71521cf": {
+    "src": "new-covers/2026-12-10-ui-design-eef71521cf.webp",
+    "alt": "Credio｜给常读数字一致的卡片骨架｜原作画面",
+    "sourceUrl": "https://cdn.dribbble.com/userupload/49832139/file/a85b46c4a02255d900ef73d958b802aa.png",
+    "credit": "Halo UI/UX / HALO LAB"
+  },
+  "2026-12-10-ui-design-84437cdaac": {
+    "src": "new-covers/2026-12-10-ui-design-84437cdaac.webp",
+    "alt": "AI Platform Onboarding｜氛围放左边，做决定放右边｜原作画面",
+    "sourceUrl": "https://cdn.dribbble.com/userupload/49796583/file/still-044c088d01c997cf587de2138b36344c.png",
+    "credit": "Outcrowd"
+  },
+  "2026-12-10-ui-motion-54d0717ce4": {
+    "src": "new-covers/2026-12-10-ui-motion-54d0717ce4.webp",
+    "alt": "Animated Tabs｜悬停是预览，按下才选中｜原作画面",
+    "sourceUrl": "https://cdn.21st.dev/user_registry_sona-ui_1783714802757/sona-animated-tabs/default/preview.1796668171254.webp",
+    "credit": "sona-ui"
+  },
+  "2026-12-10-ui-motion-7ffc90a4de": {
+    "src": "new-covers/2026-12-10-ui-motion-7ffc90a4de.webp",
+    "alt": "Sales Analytics｜AI 侧栏留在原位，分析图按序补齐｜原作画面",
+    "sourceUrl": "https://cdn.dribbble.com/userupload/49353043/file/still-dad459addf1cf341a377c372356596fd.png",
+    "credit": "Imran Jakir"
+  },
+  "2026-12-10-ui-motion-d6c46e2763": {
+    "src": "new-covers/2026-12-10-ui-motion-d6c46e2763.webp",
+    "alt": "Crypto Dashboard｜从整屏涨跌总览推向单币指标｜原作画面",
+    "sourceUrl": "https://cdn.dribbble.com/userupload/49352768/file/still-b5b3e46d60744de3c3acb1d782d3b451.png",
+    "credit": "JK Mahbub / Lynor Studio"
+  },
+  "2026-12-10-ui-motion-b8d4dd301e": {
+    "src": "new-covers/2026-12-10-ui-motion-b8d4dd301e.webp",
+    "alt": "Atrium｜维护单从总表上打开｜原作画面",
+    "sourceUrl": "https://cdn.dribbble.com/userupload/49356433/file/still-44ff0ef129c85e6977a6c354269c82b4.png",
+    "credit": "Ilias Miah"
+  },
+  "2026-12-10-ui-motion-b94e087f9c": {
+    "src": "new-covers/2026-12-10-ui-motion-b94e087f9c.webp",
+    "alt": "能源看板｜环图上弹出局部读数｜原作画面",
+    "sourceUrl": "https://cdn.dribbble.com/userupload/49598204/file/still-82c34e5bb330e41870737df09a87e13a.png",
+    "credit": "Azmir Sheikh"
+  },
+  "2026-12-10-ui-motion-d3a52b5921": {
+    "src": "new-covers/2026-12-10-ui-motion-d3a52b5921.webp",
+    "alt": "仓储图｜地图不动，统计围着它出现｜原作画面",
+    "sourceUrl": "https://cdn.dribbble.com/userupload/49604661/file/still-000eb9374bfcbd4eafff9df5e7dbd19a.png",
+    "credit": "Kiarash Amalivand / Dmazing"
+  },
+  "2026-12-10-ui-motion-fb948194ff": {
+    "src": "new-covers/2026-12-10-ui-motion-fb948194ff.webp",
+    "alt": "Ebbline｜同个看板从现金流切到趋势｜原作画面",
+    "sourceUrl": "https://cdn.dribbble.com/userupload/49503479/file/still-7202a1cff94974378b0757d157259375.png",
+    "credit": "Ilias Miah"
+  },
+  "2026-12-10-ui-motion-503b8c5385": {
+    "src": "new-covers/2026-12-10-ui-motion-503b8c5385.webp",
+    "alt": "Assay｜把发票匹配拆成三张证据界面｜原作画面",
+    "sourceUrl": "https://cdn.dribbble.com/userupload/49305259/file/still-7ec8a1fedaa9af52a24dd1e952b04518.png",
+    "credit": "Puji Ari (North) / Dipa Inhouse"
+  },
+  "2026-12-10-play-986a51ba59": {
+    "src": "new-covers/2026-12-10-play-986a51ba59.webp",
+    "alt": "Silhouette text wrap pro｜轮廓换了，整词跟着重新排｜原作画面",
+    "sourceUrl": "https://brik.space/media/images/public/69cbcd44d3da2a5cef013f5e/c60aef02c_static-cover.jpg/v1/fit/w_1280%2Ch_1280/file.jpg",
+    "credit": "Ori Tirosh / Brik"
+  },
+  "2026-12-10-play-e620d9d24a": {
+    "src": "new-covers/2026-12-10-play-e620d9d24a.webp",
+    "alt": "Metrum｜把对齐反馈藏进钟面机构｜原作画面",
+    "sourceUrl": "https://img.itch.zone/aW1hZ2UvNTU1OTUxOC8zMzU2MTM4OC5naWY=/original/3GAcX8.gif",
+    "credit": "NQ Games"
+  },
+  "2026-12-10-play-67744306ba": {
+    "src": "new-covers/2026-12-10-play-67744306ba.webp",
+    "alt": "A Study of a Fan｜照片沿同一个轴折扇式打开｜原作画面",
+    "sourceUrl": "https://media.memorabl.es/works/a-study-of-a-fan-360.mp4#t=2",
+    "credit": "Corentin Bernadou"
+  },
+  "2026-12-10-play-be7f0df804": {
+    "src": "new-covers/2026-12-10-play-be7f0df804.webp",
+    "alt": "Cocoon｜光像是从壳里透出来｜原作画面",
+    "sourceUrl": "https://tympanus.net/codrops/wp-content/uploads/2026/12/CodevemberCocoonMrdoob_cover-400x300.jpg",
+    "credit": "Ricardo Cabello / Mr.doob"
+  },
+  "2026-12-10-play-7c9d3eb40e": {
+    "src": "new-covers/2026-12-10-play-7c9d3eb40e.webp",
+    "alt": "Anamorph｜用小人物稳住不可能的空间｜原作画面",
+    "sourceUrl": "https://tympanus.net/codrops/wp-content/uploads/2026/12/CodevemberAnamorphAkella_cover-400x300.jpg",
+    "credit": "Yuri Artiukh / akella"
+  },
+  "2026-12-10-play-f9a35f1003": {
+    "src": "new-covers/2026-12-10-play-f9a35f1003.webp",
+    "alt": "hdra｜外轮廓稳住，只让触须彼此错相｜原作画面",
+    "sourceUrl": "https://tympanus.net/codrops/wp-content/uploads/2026/12/hdra_cover-400x300.jpg",
+    "credit": "Khondokar Sadid Mostofa"
+  },
+  "2026-12-10-ai-making-b16f4dd2fc": {
+    "src": "new-covers/2026-12-10-ai-making-b16f4dd2fc.webp",
+    "alt": "UNCHECKED｜用一条屏幕笔画把视线切回现实｜原作画面",
+    "sourceUrl": "https://i.ytimg.com/vi/l2tcIZPUuZU/maxresdefault.jpg",
+    "credit": "Lili Rozet / My Kind of Reality"
+  },
+  "2026-12-10-ai-making-3b31618cf5": {
+    "src": "new-covers/2026-12-10-ai-making-3b31618cf5.webp",
+    "alt": "I Met A Strange Man In Paris｜上一镜的形状决定下一镜｜原作画面",
+    "sourceUrl": "https://i.ytimg.com/vi/09SSPt68oPw/maxresdefault.jpg",
+    "credit": "Kelly Boesch"
+  },
+  "2026-12-10-ai-making-0dd437e3e5": {
+    "src": "new-covers/2026-12-10-ai-making-0dd437e3e5.webp",
+    "alt": "RETURN｜让红围巾接住雨夜跳切｜原作画面",
+    "sourceUrl": "https://i.ytimg.com/vi/hiqgwY5cu1o/maxresdefault.jpg",
+    "credit": "Alex Bokor / Genial Production"
+  },
+  "2026-12-10-ai-making-a92d145856": {
+    "src": "new-covers/2026-12-10-ai-making-a92d145856.webp",
+    "alt": "The Miracle｜从蓝色路面过渡到仪表盘｜原作画面",
+    "sourceUrl": "https://i.ytimg.com/vi/fYrzDFgHvb4/maxresdefault.jpg",
+    "credit": "Sam Wasserman / Flick"
+  },
+  "2026-12-10-ai-making-6e00afca54": {
+    "src": "new-covers/2026-12-10-ai-making-6e00afca54.webp",
+    "alt": "I Left The Keys On The Table｜用冷暖切换给歌曲分段｜原作画面",
+    "sourceUrl": "https://i.ytimg.com/vi/pjqyWGk9bbk/maxresdefault.jpg",
+    "credit": "NoiraDEVIL"
+  },
+  "2026-12-10-ai-making-6572f557bb": {
+    "src": "new-covers/2026-12-10-ai-making-6572f557bb.webp",
+    "alt": "HOLED · One Name Each｜用物件特写给广景加证据｜原作画面",
+    "sourceUrl": "https://i.ytimg.com/vi/zCYl6eaQBLU/maxresdefault.jpg",
+    "credit": "Daniił Vołkaŭ"
+  },
+  "2026-12-10-ai-product-818936d626": {
+    "src": "new-covers/2026-12-10-ai-product-818936d626.webp",
+    "alt": "Canva Cora｜从一个提示展开整套企划｜原作画面",
+    "sourceUrl": "https://cdn.launchscene.app/canva-cora-a-breakthrough-in-creative-ai/frames/0042.jpg",
+    "credit": "Canva（Business Wire 发布视频）"
+  },
+  "2026-12-10-ai-product-ae45bd0dbb": {
+    "src": "new-covers/2026-12-10-ai-product-ae45bd0dbb.webp",
+    "alt": "Everygen AI Clipper｜从 16:9 素材接到 9:16 切片｜原作画面",
+    "sourceUrl": "https://cdn.launchscene.app/everygen-ai-clipper/frames/0031.jpg",
+    "credit": "Everygen"
+  },
+  "2026-12-10-ai-product-2e9e1531a8": {
+    "src": "new-covers/2026-12-10-ai-product-2e9e1531a8.webp",
+    "alt": "MemoriesReplay｜把第一视角录像变成可检索对象｜原作画面",
+    "sourceUrl": "https://cdn.launchscene.app/memories-ai-we-started-memories-ai-as-a-visual-intelligence/frames/0024.jpg",
+    "credit": "Shawn Shen / Memories.ai"
+  },
+  "2026-12-10-ai-product-9f220d9884": {
+    "src": "new-covers/2026-12-10-ai-product-9f220d9884.webp",
+    "alt": "Olunix｜发布前先给一张回执｜原作画面",
+    "sourceUrl": "https://cdn.launchscene.app/olunix-launch-video/frames/0046.jpg",
+    "credit": "Ryan Gambrell / Olunix"
+  },
+  "2026-12-10-ai-product-aaecfb0e11": {
+    "src": "new-covers/2026-12-10-ai-product-aaecfb0e11.webp",
+    "alt": "Hermes Agent 1.0｜把状态变化做成终端片头｜原作画面",
+    "sourceUrl": "https://cdn.launchscene.app/nous-research-were-officially-out-of-beta-hermes-agent-1-0-0/frames/0038.jpg",
+    "credit": "Nous Research"
+  },
+  "2026-12-10-ai-product-e91afc1fbc": {
+    "src": "new-covers/2026-12-10-ai-product-e91afc1fbc.webp",
+    "alt": "ChatGPT for Real Estate｜一条对话接到可交付页面｜原作画面",
+    "sourceUrl": "https://cdn.launchscene.app/openai-now-available-chatgpt-for-real-estate/frames/0032.jpg",
+    "credit": "OpenAI"
+  },
+  "2026-12-10-ai-product-f275056bb3": {
+    "src": "new-covers/2026-12-10-ai-product-f275056bb3.webp",
+    "alt": "FrameMux · Day Zero｜切模型，但保留同一个项目｜原作画面",
+    "sourceUrl": "https://framemux.com/media/videos/day-zero-latest-models.webp",
+    "credit": "FrameMux"
   }
 }
