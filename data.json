@@ -1,6 +1,6 @@
 {
   "title": "UI 与动效设计精选",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "modules": [
     "UI设计",
     "UI动效",
@@ -10,6 +10,633 @@
   ],
   "archiveNote": "按原交付日期保存；原作发布日与热度观察日见各案例。历史收录保留当时数量，不用重复案例补足新配额。",
   "days": [
+    {
+      "date": "2026-12-13",
+      "title": "12月13日｜动效设计精选",
+      "cases": [
+        {
+          "id": "2026-12-13-design-9c477e03cd",
+          "date": "2026-12-13",
+          "title": "Meraia｜让人物与机械的留白指向行动",
+          "author": "Meraia",
+          "originalDateNote": "2026-12-12 CSS Winner SOTD；首发未核",
+          "module": "UI设计",
+          "fullText": "人手与机械手从左右伸入，指尖之间留空放文案，红色标题把视线引向体验入口。\n\n可借鉴：让两侧素材把视线收向统一 CTA，不用满屏视觉挤占入口。\n\n核验：已目视参赛原首屏，未核导航或渲染交互。\n\n热度：CSS Winner 12/12 SOTD 7.6/10，为评审分。",
+          "verification": "已目视参赛原首屏，未核导航或渲染交互。",
+          "limitations": "已目视参赛原首屏，未核导航或渲染交互。",
+          "heat": "CSS Winner 12/12 SOTD 7.6/10，为评审分。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://meraia.it/"
+            },
+            {
+              "label": "评审页",
+              "url": "https://www.csswinner.com/details/meraia/19616"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-design-699097896d",
+          "date": "2026-12-13",
+          "title": "Adrien Quéchon 2026｜主标题变形，导航不跟着变",
+          "author": "Okey Studio、Adrien Quéchon、Clarisse Michard",
+          "originalDateNote": "2026-12-12 CSSDA WOTD；11/04 已有桌面截图，首发未核",
+          "module": "UI设计",
+          "fullText": "大号衬线标题在灰色场中拉伸部分字母；身份资料和导航沿固定横轴独立留位。\n\n可借鉴：变形留给展示字，操作文字保留原始字形和稳定位置。\n\n核验：核验原站和桌面截图；未核动态切换、频闪或移动布局。\n\n热度：12/12 CSSDA WOTD，非播放量。",
+          "verification": "核验原站和桌面截图；未核动态切换、频闪或移动布局。",
+          "limitations": "核验原站和桌面截图；未核动态切换、频闪或移动布局。",
+          "heat": "12/12 CSSDA WOTD，非播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.adrienquechon.com/"
+            },
+            {
+              "label": "CSSDA",
+              "url": "https://www.cssdesignawards.com/sites/adrien-quechon-2026-website/50647/"
+            },
+            {
+              "label": "截图出处",
+              "url": "https://peekpaper.com/2026/10/22/adrien-quechon-2026-website"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-design-a41941c874",
+          "date": "2026-12-13",
+          "title": "AI Meeting Assistant｜入口、逐字讨论与结论各一屏",
+          "author": "Kris Anfalova",
+          "originalDateNote": "首发未核；12/13 观察",
+          "module": "UI设计",
+          "fullText": "左屏进会议，中屏显示发言人和句子，右屏把日期和会后任务转成可扫摘要。\n\n可借鉴：摘要独立于逐字稿；待办保留对应会议的来路。\n\n核验：目视作者三屏静帧；未验证录制、转写或准确性。\n\n热度：12/13 Dribbble 移动榜约 30.6k 浏览、251 喜欢。",
+          "verification": "目视作者三屏静帧；未验证录制、转写或准确性。",
+          "limitations": "目视作者三屏静帧；未验证录制、转写或准确性。",
+          "heat": "12/13 Dribbble 移动榜约 30.6k 浏览、251 喜欢。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27966190-Mobile-App-Design-AI-Meeting-Assistant-App"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-design-97f624b974",
+          "date": "2026-12-13",
+          "title": "Bank App Account Balance｜余额、仓位与走势图各一层",
+          "author": "Ronas IT | UI/UX Team",
+          "originalDateNote": "首发未核；12/13 观察",
+          "module": "UI设计",
+          "fullText": "暖色余额卡概括总数，暗底对齐表放股票明细，右侧行情页独立高亮趋势和操作。\n\n可借鉴：让强背景色只标记该层最重要的一项信息。\n\n核验：目视作者三屏原静帧；未核真实账务、行情或交易。\n\n热度：12/13 Dribbble 移动榜约 31.5k 浏览、239 喜欢。",
+          "verification": "目视作者三屏原静帧；未核真实账务、行情或交易。",
+          "limitations": "目视作者三屏原静帧；未核真实账务、行情或交易。",
+          "heat": "12/13 Dribbble 移动榜约 31.5k 浏览、239 喜欢。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27934690-Bank-App-Account-Balance-Overview"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-design-eef829199b",
+          "date": "2026-12-13",
+          "title": "Goodworld Travel｜让地貌缩略图先讲清旅行主题",
+          "author": "Alamin Hossen",
+          "originalDateNote": "首发未核；12/13 观察",
+          "module": "UI设计",
+          "fullText": "故事条中的不同地貌统一用窄圆头裁切，目的地大图独占一层，同行头像与操作放底部。\n\n可借鉴：用轮廓分组，用内容/标签辨别目的地，别让按钮压住景观细节。\n\n核验：目视作者原图；未验证 AI 规划、社交或预订。\n\n热度：12/13 Dribbble 移动榜约 18.3k 浏览、111 喜欢。",
+          "verification": "目视作者原图；未验证 AI 规划、社交或预订。",
+          "limitations": "目视作者原图；未验证 AI 规划、社交或预订。",
+          "heat": "12/13 Dribbble 移动榜约 18.3k 浏览、111 喜欢。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27953026-AI-Travel-App-UI-Smart-Trip-Planner-Social-Travel-Experience"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-motion-45d64ce693",
+          "date": "2026-12-13",
+          "title": "手机概念 OS｜让涟漪指向账单交互的落点",
+          "author": "Mohnish Bansal",
+          "originalDateNote": "2026-12-08",
+          "module": "UI动效",
+          "fullText": "手机框保持不动，费用面板先露出；账单横条、黄色确认键和绿色开关按不同节拍入场。指针的光圈标记动作落点。\n\n可借鉴：一套 OS 弹层里保留卡槽和状态区，只把反馈强度留给当前动作。\n\n核验：作者原片约 0–17.5 秒抽查；OS 风格概念，非实际上线系统。\n\n热度：12/13 Contra 0 赞、1 浏览。",
+          "verification": "作者原片约 0–17.5 秒抽查；OS 风格概念，非实际上线系统。",
+          "limitations": "作者原片约 0–17.5 秒抽查；OS 风格概念，非实际上线系统。",
+          "heat": "12/13 Contra 0 赞、1 浏览。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/MvqFMMkO-living-phone-os-takeover"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-motion-fee94569d1",
+          "date": "2026-12-13",
+          "title": "NexTable｜从锁屏消息到点开可订时段",
+          "author": "Daniel Allison",
+          "originalDateNote": "2026-08-11（历史回看）",
+          "module": "UI动效",
+          "fullText": "锁屏消息叠出，随后转到深色地图与餐厅详情；约 12–15 秒，指针点日期，红色时段键依次就地出现，主图和标题不动。\n\n可借鉴：预约反馈就在日期下展示时段，不必跳一屏让用户重新定位。\n\n核验：作者原片 0–21 秒抽帧；概念展示，未实际预约。\n\n热度：12/13 Contra 0 赞、0 浏览。",
+          "verification": "作者原片 0–21 秒抽帧；概念展示，未实际预约。",
+          "limitations": "作者原片 0–21 秒抽帧；概念展示，未实际预约。",
+          "heat": "12/13 Contra 0 赞、0 浏览。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/Nsb2oYEA-what-if-booking-a-restaurant"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-motion-f699bb7383",
+          "date": "2026-12-13",
+          "title": "产品 Reel｜每个界面先露出一个可读目标",
+          "author": "Asaad Mahmood / The Small Square",
+          "originalDateNote": "2026-12-11",
+          "module": "UI动效",
+          "fullText": "开头切红色趋势图、单张手机审批卡、浅色表单和深色指标区；手机里的 12,480 先立住，再交代下方信息。\n\n可借鉴：多界面联播给每个镜头选一个数字或决定，不要只有切换效果。\n\n核验：53 秒作者 reel 抽查前约 17.5 秒；未核实际产品。\n\n热度：12/13 Contra 0 赞、0 浏览。",
+          "verification": "53 秒作者 reel 抽查前约 17.5 秒；未核实际产品。",
+          "limitations": "53 秒作者 reel 抽查前约 17.5 秒；未核实际产品。",
+          "heat": "12/13 Contra 0 赞、0 浏览。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/OreWYYFX-recent-product-ui-work-in-under-a-minute"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-motion-e59afb2cca",
+          "date": "2026-12-13",
+          "title": "TREAD｜让产品颜色接住两次场景切换",
+          "author": "Antonio Nikolov",
+          "originalDateNote": "2026-12-10",
+          "module": "UI动效",
+          "fullText": "紫色分栏呈现运动员与短标签；约 2.5 秒荧黄接管背景，切到鞋近景，红鞋继续做视觉锚。\n\n可借鉴：落地页切色时保留产品形状或颜色，让新背景和原镜头仍有连续性。\n\n核验：目视原作者动图片段抽帧，未核移动网页行为。\n\n热度：12/13 Contra 0 赞、0 浏览。",
+          "verification": "目视原作者动图片段抽帧，未核移动网页行为。",
+          "limitations": "目视原作者动图片段抽帧，未核移动网页行为。",
+          "heat": "12/13 Contra 0 赞、0 浏览。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/bU2N66BQ-tread"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-motion-dfccddcd3e",
+          "date": "2026-12-13",
+          "title": "Sokosumi｜动的是光边，不是按钮",
+          "author": "Abdelaziz A",
+          "originalDateNote": "2026-12-09",
+          "module": "UI动效",
+          "fullText": "白色标题与预览面板保留，粉蓝边框光改变相位，按钮不被光效盖过。\n\n可借鉴：让光在内容外面框住区域，别拿主要交互当装饰灯带。\n\n核验：原片抽帧，未验证真实产品。\n\n热度：12/13 Contra 0 赞、2 浏览。",
+          "verification": "原片抽帧，未验证真实产品。",
+          "limitations": "原片抽帧，未验证真实产品。",
+          "heat": "12/13 Contra 0 赞、2 浏览。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/UPm2ssLm-sokosumi-landing-page-motion"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-motion-7f198fc8ee",
+          "date": "2026-12-13",
+          "title": "Fancy Flip Card｜把补充说明藏进同一张卡",
+          "author": "rama / Fancy UI",
+          "originalDateNote": "2026-12-11",
+          "module": "UI动效",
+          "fullText": "鼠标移上卡片后，原本的 Front 原位翻成 Back Side，显出补充文案。\n\n可借鉴：同一对象的第二层信息可以留在背面，不用离开卡片列表。\n\n核验：云端悬停实测，未测触屏。\n\n热度：未见可靠公开热度。",
+          "verification": "云端悬停实测，未测触屏。",
+          "limitations": "云端悬停实测，未测触屏。",
+          "heat": "未见可靠公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://docs.21st.dev/@rama/components/fancy-flip-card"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-motion-c7e1603729",
+          "date": "2026-12-13",
+          "title": "Fancy Gift Reveal｜礼盒先开，感谢卡再显形",
+          "author": "rama / Fancy UI",
+          "originalDateNote": "2026-12-11",
+          "module": "UI动效",
+          "fullText": "点开礼盒后，容器先展开，卡上的 Thank you 由透明到可见。\n\n可借鉴：把展开结构和文字可读分成两个节奏。\n\n核验：云端实测收起到展开及文案显现。\n\n热度：未见可靠公开热度。",
+          "verification": "云端实测收起到展开及文案显现。",
+          "limitations": "云端实测收起到展开及文案显现。",
+          "heat": "未见可靠公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://docs.21st.dev/@rama/components/fancy-gift-reveal"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-motion-9d9f6bf0ad",
+          "date": "2026-12-13",
+          "title": "Fancy Animated Tooltip｜移到谁，玻璃名片就跟谁",
+          "author": "rama / Fancy UI",
+          "originalDateNote": "2026-12-11",
+          "module": "UI动效",
+          "fullText": "四个头像叠在一排；悬停 Jane 后对应头像上出现姓名和角色提示，底部人数不换位。\n\n可借鉴：局部详情就近出现，周围说明保持原位。\n\n核验：云端实测悬停显现名片，未测键盘路径。\n\n热度：未见可靠公开热度。",
+          "verification": "云端实测悬停显现名片，未测键盘路径。",
+          "limitations": "云端实测悬停显现名片，未测键盘路径。",
+          "heat": "未见可靠公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://preview.21st.dev/@rama/components/fancy-animated-tooltip"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-motion-3e79d5a486",
+          "date": "2026-12-13",
+          "title": "3D Card Carousel｜滚轮让卡叠深度和转轴一起变",
+          "author": "Jainil",
+          "originalDateNote": "2026-12-06",
+          "module": "UI动效",
+          "fullText": "滚轮触发后，前卡在同一 3D 轴上从 Z=400、X 旋转 0° 变到约 Z=386、−10°，上下位置同步变化。\n\n可借鉴：让位移、深度和转角共用一条进度，保留卡堆的整体关系。\n\n核验：云端滚轮后读原页面实际 transform，并抽查中间帧。\n\n热度：未见可靠公开热度。",
+          "verification": "云端滚轮后读原页面实际 transform，并抽查中间帧。",
+          "limitations": "云端滚轮后读原页面实际 transform，并抽查中间帧。",
+          "heat": "未见可靠公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://preview.21st.dev/@Jainil/components/3d-card-carousel"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-motion-9704d62fe4",
+          "date": "2026-12-13",
+          "title": "Fan View｜从同一个点展开五张操作卡",
+          "author": "sona-ui",
+          "originalDateNote": "2026-12-04",
+          "module": "UI动效",
+          "fullText": "点击后，音乐、视频、图像、学习、文档沿扇面错开显现，收合键留在原入口。\n\n可借鉴：展开前后操作原点不动，选项用错开的出场方向表达层级。\n\n核验：云端点击实测开扇、选项显现；未验证 Escape 关闭。\n\n热度：未见可靠公开热度。",
+          "verification": "云端点击实测开扇、选项显现；未验证 Escape 关闭。",
+          "limitations": "云端点击实测开扇、选项显现；未验证 Escape 关闭。",
+          "heat": "未见可靠公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://preview.21st.dev/@sona-ui/components/sona-fan-view"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-play-5d3f92f104",
+          "date": "2026-12-13",
+          "title": "Moonpond｜撒鱼食，三条锦鲤各自围过来",
+          "author": "Shane P. Booker",
+          "originalDateNote": "2026-12-12",
+          "module": "趣味交互",
+          "fullText": "手势在池中撒食，引来三条鱼；切到 Jellyfish 后，舞台预览也随对象变化。\n\n可借鉴：拖动不是直接控制某一条鱼，而是改变它们共同追随的目标；群体反馈更自然。\n\n核验：云端拖动喂食及切换预览实测；未核录制或付费莲池版本。\n\n热度：未核公开使用数据。",
+          "verification": "云端拖动喂食及切换预览实测；未核录制或付费莲池版本。",
+          "limitations": "云端拖动喂食及切换预览实测；未核录制或付费莲池版本。",
+          "heat": "未核公开使用数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://play-moonpond.shane-p-booker.chatgpt.site/"
+            },
+            {
+              "label": "作者预告",
+              "url": "https://play-moonpond.shane-p-booker.chatgpt.site/trailer.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-play-772b4de09e",
+          "date": "2026-12-13",
+          "title": "Cocoon｜破茧、上枝、起飞是三次动作",
+          "author": "Adam Chernick",
+          "originalDateNote": "Codevember Day 20（2026）；首发日未核",
+          "module": "趣味交互",
+          "fullText": "作者的原作 GIF 可见悬垂蛹壳与枝条上的蓝蝶。交互说明是点击蛹壳、悬停一次飞到枝条、再悬停才飞走。属于同题 Codevember 作品，与 Jaume 和 Mr.doob 的同名作品不同。\n\n可借鉴：把自然过程切成几次语义明确的操作，不把触发后所有阶段挤进一次自动播放。\n\n核验：目视作者 GIF 与技术说明；云端现场 WebGPU/WebGL2 未成功运行，未实测三次动作。\n\n热度：公开观看量未核实。",
+          "verification": "目视作者 GIF 与技术说明；云端现场 WebGPU/WebGL2 未成功运行，未实测三次动作。",
+          "limitations": "目视作者 GIF 与技术说明；云端现场 WebGPU/WebGL2 未成功运行，未实测三次动作。",
+          "heat": "公开观看量未核实。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://adamwebsite.com/codevember/20-cocoon/"
+            },
+            {
+              "label": "作者说明与原作动图",
+              "url": "https://github.com/acher249/codevember-2026/blob/main/20-cocoon/README.md"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-play-e930c30524",
+          "date": "2026-12-13",
+          "title": "Tout en Place｜厨具放得进去，还得对准方向",
+          "author": "Atelier Louis / vroomzo",
+          "originalDateNote": "2026；原首发日待核",
+          "module": "趣味交互",
+          "fullText": "厨房收纳把拖放、旋转和占位变成主操作。放对一件后，进度从 0 到 22%。\n\n可借鉴：拖放成功同时对齐目标位置并反馈已完成状态，不只给一个浮层提示。\n\n核验：云端实测旋转及拖进一件厨具；未通关。\n\n热度：公开播放量未核。",
+          "verification": "云端实测旋转及拖进一件厨具；未通关。",
+          "limitations": "云端实测旋转及拖进一件厨具；未通关。",
+          "heat": "公开播放量未核。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://vroomzo-jeu.itch.io/tout-en-place"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-play-02740b0126",
+          "date": "2026-12-13",
+          "title": "Trap the Mouse｜每放一块六边形，局面都变一下",
+          "author": "Heiha07 / Mouse House Game",
+          "originalDateNote": "首发未核；12/13 观察",
+          "module": "趣味交互",
+          "fullText": "在六边形棋盘点一个格，落下堵路块，同时更新 Moves。回应在棋盘和状态数上都能看见。\n\n可借鉴：一次棋盘操作要让位置变化和回合状态同时读出来。\n\n核验：云端点一格，Moves 由 0 到 1；未通关。\n\n热度：未核公开数据。",
+          "verification": "云端点一格，Moves 由 0 到 1；未通关。",
+          "limitations": "云端点一格，Moves 由 0 到 1；未通关。",
+          "heat": "未核公开数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://mousehousegame.com/games/trap-the-mouse"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-play-6b3781c6f7",
+          "date": "2026-12-13",
+          "title": "Orbit Gap｜用连续绕行把可穿越时机画出来",
+          "author": "streetdategames",
+          "originalDateNote": "2026-12-12",
+          "module": "趣味交互",
+          "fullText": "围绕中心的轨道与不断改变相对位置的缺口就是操作提示，碰撞时游戏舞台直接进入 CRASHED。\n\n可借鉴：让可通过的区段出现在运动轨迹本身，不需要在外围叠一个时间条。\n\n核验：实测点击画布，核对第一关碰撞反馈；未独立测量转向节拍。\n\n热度：未核公开数据。",
+          "verification": "实测点击画布，核对第一关碰撞反馈；未独立测量转向节拍。",
+          "limitations": "实测点击画布，核对第一关碰撞反馈；未独立测量转向节拍。",
+          "heat": "未核公开数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://streetdategames.itch.io/orbit-gap"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-promo-6da4ba1f87",
+          "date": "2026-12-13",
+          "title": "Ivy｜把素材墙剪成创作工具轨道",
+          "author": "FLORA / Weber Wong",
+          "originalDateNote": "2026-12-11（北京时间）",
+          "module": "AI产品宣传",
+          "fullText": "0:01 多格素材墙，0:04 黑白圆盘，0:08 手写影像；约 0:25 工具标志绕圈，0:35 Save 与竖屏画板叠现。\n\n可借鉴：先让素材密度建立创作语境，让工具图标沿同一路径聚合，最后用一次具体操作落地。\n\n核验：核对原帖及发布片抽帧；合成段不是实操证明。\n\n热度：What Ships 12/11 记录 X 约 121.5 万观看。",
+          "verification": "核对原帖及发布片抽帧；合成段不是实操证明。",
+          "limitations": "核对原帖及发布片抽帧；合成段不是实操证明。",
+          "heat": "What Ships 12/11 记录 X 约 121.5 万观看。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/weberwongwong/status/2131086802450526661"
+            },
+            {
+              "label": "FLORA 官方介绍",
+              "url": "https://flora.ai/blog/introducing-ivy"
+            },
+            {
+              "label": "可观看原片镜像",
+              "url": "https://whatships.com/videos/ivy-526661/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-promo-56d894e660",
+          "date": "2026-12-13",
+          "title": "Grok Bot｜在日历和 Slack 上直接指给 AI 看",
+          "author": "xAI / @bot",
+          "originalDateNote": "2026-12-12（北京时间）",
+          "module": "AI产品宣传",
+          "fullText": "彩色日历铺底，蓝色气泡贴着所指位置出现；约 0:13 Slack 窗口与助手响应分层。\n\n可借鉴：先保留用户正在看的应用，把助手输入和所指区域绑定，不跳去独立聊天页。\n\n核验：核对发布者原帖 ID 和公开视频抽帧；非本机实测。\n\n热度：What Ships 12/12 记录 X 约 149.2 万观看。",
+          "verification": "核对发布者原帖 ID 和公开视频抽帧；非本机实测。",
+          "limitations": "核对发布者原帖 ID 和公开视频抽帧；非本机实测。",
+          "heat": "What Ships 12/12 记录 X 约 149.2 万观看。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/bot/status/2131436802481467495"
+            },
+            {
+              "label": "可观看原片镜像",
+              "url": "https://whatships.com/videos/grok-bot-467495/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-promo-8210420a58",
+          "date": "2026-12-13",
+          "title": "GPT‑6.3 Astra｜把输入影像排成可敲的节拍格",
+          "author": "OpenAI",
+          "originalDateNote": "2026-12-12（北京时间）",
+          "module": "AI产品宣传",
+          "fullText": "0:01 手指点按小方格，0:18 原始片段和节拍槽并置，0:25 素材逐格排列，0:35 节点编辑器，0:47 手机上展示结果。\n\n可借鉴：用同一套格子连接原始输入、处理中间态和可继续操作的结果。\n\n核验：OpenAI 原片画面抽验；未核音频本身或模型可用范围。\n\n热度：Launchscene 12/12 记载 YouTube 约 4 万观看。",
+          "verification": "OpenAI 原片画面抽验；未核音频本身或模型可用范围。",
+          "limitations": "OpenAI 原片画面抽验；未核音频本身或模型可用范围。",
+          "heat": "Launchscene 12/12 记载 YouTube 约 4 万观看。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=0WppbTW8nb4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-promo-433988f99a",
+          "date": "2026-12-13",
+          "title": "ElevenCreative MCP｜从聊天指令里拉出生成结果卡",
+          "author": "ElevenLabs",
+          "originalDateNote": "12/12 观察；精确上传日未核",
+          "module": "AI产品宣传",
+          "fullText": "0:04 暗底聊天与素材缩略图，0:08 白色结果卡逐个出现，0:25 竖幅生成画面和加载环并置。\n\n可借鉴：中间状态卡和成品卡延续同一阅读路径，不要让一次加载把对话跳走。\n\n核验：核对品牌原片和抽帧；未实际调用 MCP。\n\n热度：Launchscene 12/12 记载 YouTube 约 5,300 观看。",
+          "verification": "核对品牌原片和抽帧；未实际调用 MCP。",
+          "limitations": "核对品牌原片和抽帧；未实际调用 MCP。",
+          "heat": "Launchscene 12/12 记载 YouTube 约 5,300 观看。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=3iMvbU5kNG4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-promo-eeea201628",
+          "date": "2026-12-13",
+          "title": "LetzAI × Astra｜让纸上笔迹接上玩具车的路线",
+          "author": "LetzAI",
+          "originalDateNote": "12/12 观察；精确上传日未核",
+          "module": "AI产品宣传",
+          "fullText": "桌面绿车和女孩同框；从笔尖在纸上画过切到开阔白地上的同色车，最后回到桌面。\n\n可借鉴：用重复的车身轮廓和颜色连接现实与想象，做两次交接而不需要说明字幕。\n\n核验：品牌原片抽帧；发行概念短片，不是生成界面实录。\n\n热度：Launchscene 12/12 记载 YouTube 3 次观看。",
+          "verification": "品牌原片抽帧；发行概念短片，不是生成界面实录。",
+          "limitations": "品牌原片抽帧；发行概念短片，不是生成界面实录。",
+          "heat": "Launchscene 12/12 记载 YouTube 3 次观看。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=GU_jvP7j-UY"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-promo-a526e29160",
+          "date": "2026-12-13",
+          "title": "Onfire｜先建立旧工具的办公现场，再让手机改变节奏",
+          "author": "Onfire / Tal Peretz",
+          "originalDateNote": "2026-12-11（北京时间）",
+          "module": "AI产品宣传",
+          "fullText": "俯拍老式办公桌，经过人物近景和空间转暗，约 1:02 出白底发布牌，1:17 人物旁出现手机界面。\n\n可借鉴：用人物和设备交代现在的做法，再让一次界面出场给出替代路径。\n\n核验：创始人原帖及公开片抽帧；叙事广告，未验证产品执行。\n\n热度：Launchscene 12/12 记载 X 约 120 万观看。",
+          "verification": "创始人原帖及公开片抽帧；叙事广告，未验证产品执行。",
+          "limitations": "创始人原帖及公开片抽帧；叙事广告，未验证产品执行。",
+          "heat": "Launchscene 12/12 记载 X 约 120 万观看。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/TalPeretz13/status/2131067930200686592"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-make-204e733316",
+          "date": "2026-12-13",
+          "title": "MoQiu墨秋｜先做白模动作，再给角色分段转绘",
+          "author": "MoQiu墨秋",
+          "originalDateNote": "2026-05-02",
+          "module": "AI制作动画",
+          "fullText": "不到 17 秒的动作展示交替出现持蓝色大剑的着色角色与灰模动作。原作者说，3ds Max 先做动作、灯光与镜头，GPT Image 2 提供角色多视图，Seedance 2.0 分段转绘，最后人工剪接。\n\n可借鉴：高速运动先锁定转身、低身和道具的关键位置，再分段做风格化；回看动作是否还读得清，而不是只看材质。\n\n核验：云端原页播放并目视抽查约 2、4、7、10、13 秒，见着色与灰模画面及片尾；未逐帧配准，未获得可编辑工程，不量化保真。\n\n热度：12/13 原页显示 1,222 播放、47 喜欢。",
+          "verification": "云端原页播放并目视抽查约 2、4、7、10、13 秒，见着色与灰模画面及片尾；未逐帧配准，未获得可编辑工程，不量化保真。",
+          "limitations": "云端原页播放并目视抽查约 2、4、7、10、13 秒，见着色与灰模画面及片尾；未逐帧配准，未获得可编辑工程，不量化保真。",
+          "heat": "12/13 原页显示 1,222 播放、47 喜欢。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.bilibili.com/video/BV1xF99BhEYa/"
+            },
+            {
+              "label": "原视频可播放页",
+              "url": "https://www.bilibili.com/en/video/BV1xF99BhEYa/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-make-590452538a",
+          "date": "2026-12-13",
+          "title": "Santa Zombie｜让绿眼成为黑猫的识别锚点",
+          "author": "Production Pi / 프로덕션 파이",
+          "originalDateNote": "2026-12-12（韩国）",
+          "module": "AI制作动画",
+          "fullText": "工作室在 Higgsfield 项目公开了 292 次生成，Happy Wan 占 44.9%、Nano Banana 2.1 占 25.3%，还混用 GPT Image 2.6、Seedream 5.5 等。比例是生成次数，非成片时长；声音分工未公布。\n\n可借鉴：暗场先只保留高对比的绿眼，再让全身轮廓回到画面，观众仍能把两个景别认成同一个角色。\n\n核验：核对作者项目并目视原片预览帧：红发孩子、绿色眼睛、墙边黑猫；未完整播放。\n\n热度：12/12 UTC YouTube 57 播放。",
+          "verification": "核对作者项目并目视原片预览帧：红发孩子、绿色眼睛、墙边黑猫；未完整播放。",
+          "limitations": "核对作者项目并目视原片预览帧：红发孩子、绿色眼睛、墙边黑猫；未完整播放。",
+          "heat": "12/12 UTC YouTube 57 播放。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=rrusjA5Tq8I"
+            },
+            {
+              "label": "官方制作项目",
+              "url": "https://higgsfield.ai/@production_pi/projects/santa-zombi"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-make-d544722ed7",
+          "date": "2026-12-13",
+          "title": "GREEN LEAVES｜用一个绿色物件接住镜头间的情绪",
+          "author": "RiffLogic",
+          "originalDateNote": "2026-12-11",
+          "module": "AI制作动画",
+          "fullText": "作者说先准备人物、道具参考表，再在 Higgsfield 用 Seedance 2.0 分约 15 秒生成；动作音随视频生成，Suno 配乐，无对白。绿色物件逆重力，是影片讲放手的视觉线索。\n\n可借鉴：先用特写交代袖口或道具，再让同一细节接上后面的大动作，检验分段输出是否还读作同一个对象。\n\n核验：目视原始封面及原片三张预览，人脸、绿色物件与街景；平台 68 秒，未全放。\n\n热度：12/12 UTC YouTube 13 播放。",
+          "verification": "目视原始封面及原片三张预览，人脸、绿色物件与街景；平台 68 秒，未全放。",
+          "limitations": "目视原始封面及原片三张预览，人脸、绿色物件与街景；平台 68 秒，未全放。",
+          "heat": "12/12 UTC YouTube 13 播放。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=1Je6kJuv2sg"
+            },
+            {
+              "label": "作者参赛帖",
+              "url": "https://x.com/rifflogic/status/2130317411303760202"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-make-d2663ad202",
+          "date": "2026-12-13",
+          "title": "Abliterated｜把歌词和提示字卡做成叙事层",
+          "author": "Jay Ashraf / Sara Aurorix",
+          "originalDateNote": "2026-12-12 索引；原首发未核",
+          "module": "AI制作动画",
+          "fullText": "作者自述 Suno 做歌，Nano Banana 2.1、Google Flow、Kling 3.0、OmniHuman 2.0 用于视觉和表演。影片在个人近景、合唱和屏上字卡之间切换。\n\n可借鉴：让字卡承担画面暂时说不清的叙事信息，不要把歌词和功能提示混做一种排版。\n\n核验：已核原片的三张预览，见表演广角、绿调近景与合照；未独立核验口型。\n\n热度：公开播放量未核实。",
+          "verification": "已核原片的三张预览，见表演广角、绿调近景与合照；未独立核验口型。",
+          "limitations": "已核原片的三张预览，见表演广角、绿调近景与合照；未独立核验口型。",
+          "heat": "公开播放量未核实。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=ZeQtT6s6Acg"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-make-17354ab1ed",
+          "date": "2026-12-13",
+          "title": "A Donkey Who Wanted to Be a Unicorn｜黑白童话里先读人物关系",
+          "author": "J. Felipe Orozco / Star Stuff Studios / The Blue Lab",
+          "originalDateNote": "2026-12-08",
+          "module": "AI制作动画",
+          "fullText": "一部以 1948 年意大利为背景的黑白童话。作者署名写作与导演，Freddy Sheinfeld 配乐；披露使用 AI，未公开确切模型和工具链。\n\n可借鉴：在无色彩标记的镜头里，用人物与动物的间距和脸部高光引导注意力。\n\n核验：核对原封面与原片三张预览（街巷与驴、长者近景、孩子低头）；987 秒未全放。\n\n热度：12/12 UTC YouTube 604 播放。",
+          "verification": "核对原封面与原片三张预览（街巷与驴、长者近景、孩子低头）；987 秒未全放。",
+          "limitations": "核对原封面与原片三张预览（街巷与驴、长者近景、孩子低头）；987 秒未全放。",
+          "heat": "12/12 UTC YouTube 604 播放。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=Kc1aIF1X-9s"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-make-87963cb351",
+          "date": "2026-12-13",
+          "title": "Cola vs. Pepsi｜用光带和景别变化组织夸张登场",
+          "author": "Fifth Enigma / FEntertainment",
+          "originalDateNote": "2026-12-12",
+          "module": "AI制作动画",
+          "fullText": "非官方、无品牌赞助的动画戏仿。作者披露 AI 协助动画；剧本、导演、编辑和原创歌曲由人完成，未公开模型。\n\n可借鉴：近景和全身景之间留一个持续运动的光带，帮助观众在大幅改变构图时仍认得动作方向。\n\n核验：目视原片预览帧的光带绕身、面部对切和人物；882 秒未全放。\n\n热度：12/12 UTC YouTube 133 播放。",
+          "verification": "目视原片预览帧的光带绕身、面部对切和人物；882 秒未全放。",
+          "limitations": "目视原片预览帧的光带绕身、面部对切和人物；882 秒未全放。",
+          "heat": "12/12 UTC YouTube 133 播放。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=OH86hcAroJc"
+            }
+          ]
+        }
+      ],
+      "fullText": "# 12月13日｜动效设计精选\n\n共 32 个案例：UI设计 5 个、UI动效 10 个、趣味交互 5 个、AI产品宣传 6 个、AI制作动画 6 个。另有 2 篇延伸阅读，不计入案例。\n\n## UI设计\n\n### Meraia｜让人物与机械的留白指向行动\nMeraia｜2026-12-12 CSS Winner SOTD；首发未核\n[查看原作](https://meraia.it/) · [评审页](https://www.csswinner.com/details/meraia/19616)\n\n人手与机械手从左右伸入，指尖之间留空放文案，红色标题把视线引向体验入口。\n\n可借鉴：让两侧素材把视线收向统一 CTA，不用满屏视觉挤占入口。\n\n核验：已目视参赛原首屏，未核导航或渲染交互。\n\n热度：CSS Winner 12/12 SOTD 7.6/10，为评审分。\n\n### Adrien Quéchon 2026｜主标题变形，导航不跟着变\nOkey Studio、Adrien Quéchon、Clarisse Michard｜2026-12-12 CSSDA WOTD；11/04 已有桌面截图，首发未核\n[查看原作](https://www.adrienquechon.com/) · [CSSDA](https://www.cssdesignawards.com/sites/adrien-quechon-2026-website/50647/) · [截图出处](https://peekpaper.com/2026/10/22/adrien-quechon-2026-website)\n\n大号衬线标题在灰色场中拉伸部分字母；身份资料和导航沿固定横轴独立留位。\n\n可借鉴：变形留给展示字，操作文字保留原始字形和稳定位置。\n\n核验：核验原站和桌面截图；未核动态切换、频闪或移动布局。\n\n热度：12/12 CSSDA WOTD，非播放量。\n\n### AI Meeting Assistant｜入口、逐字讨论与结论各一屏\nKris Anfalova｜首发未核；12/13 观察\n[查看原作](https://dribbble.com/shots/27966190-Mobile-App-Design-AI-Meeting-Assistant-App)\n\n左屏进会议，中屏显示发言人和句子，右屏把日期和会后任务转成可扫摘要。\n\n可借鉴：摘要独立于逐字稿；待办保留对应会议的来路。\n\n核验：目视作者三屏静帧；未验证录制、转写或准确性。\n\n热度：12/13 Dribbble 移动榜约 30.6k 浏览、251 喜欢。\n\n### Bank App Account Balance｜余额、仓位与走势图各一层\nRonas IT | UI/UX Team｜首发未核；12/13 观察\n[查看原作](https://dribbble.com/shots/27934690-Bank-App-Account-Balance-Overview)\n\n暖色余额卡概括总数，暗底对齐表放股票明细，右侧行情页独立高亮趋势和操作。\n\n可借鉴：让强背景色只标记该层最重要的一项信息。\n\n核验：目视作者三屏原静帧；未核真实账务、行情或交易。\n\n热度：12/13 Dribbble 移动榜约 31.5k 浏览、239 喜欢。\n\n### Goodworld Travel｜让地貌缩略图先讲清旅行主题\nAlamin Hossen｜首发未核；12/13 观察\n[查看原作](https://dribbble.com/shots/27953026-AI-Travel-App-UI-Smart-Trip-Planner-Social-Travel-Experience)\n\n故事条中的不同地貌统一用窄圆头裁切，目的地大图独占一层，同行头像与操作放底部。\n\n可借鉴：用轮廓分组，用内容/标签辨别目的地，别让按钮压住景观细节。\n\n核验：目视作者原图；未验证 AI 规划、社交或预订。\n\n热度：12/13 Dribbble 移动榜约 18.3k 浏览、111 喜欢。\n\n## UI动效\n\n### 手机概念 OS｜让涟漪指向账单交互的落点\nMohnish Bansal｜2026-12-08\n[查看原作](https://contra.com/p/MvqFMMkO-living-phone-os-takeover)\n\n手机框保持不动，费用面板先露出；账单横条、黄色确认键和绿色开关按不同节拍入场。指针的光圈标记动作落点。\n\n可借鉴：一套 OS 弹层里保留卡槽和状态区，只把反馈强度留给当前动作。\n\n核验：作者原片约 0–17.5 秒抽查；OS 风格概念，非实际上线系统。\n\n热度：12/13 Contra 0 赞、1 浏览。\n\n### NexTable｜从锁屏消息到点开可订时段\nDaniel Allison｜2026-08-11（历史回看）\n[查看原作](https://contra.com/p/Nsb2oYEA-what-if-booking-a-restaurant)\n\n锁屏消息叠出，随后转到深色地图与餐厅详情；约 12–15 秒，指针点日期，红色时段键依次就地出现，主图和标题不动。\n\n可借鉴：预约反馈就在日期下展示时段，不必跳一屏让用户重新定位。\n\n核验：作者原片 0–21 秒抽帧；概念展示，未实际预约。\n\n热度：12/13 Contra 0 赞、0 浏览。\n\n### 产品 Reel｜每个界面先露出一个可读目标\nAsaad Mahmood / The Small Square｜2026-12-11\n[查看原作](https://contra.com/p/OreWYYFX-recent-product-ui-work-in-under-a-minute)\n\n开头切红色趋势图、单张手机审批卡、浅色表单和深色指标区；手机里的 12,480 先立住，再交代下方信息。\n\n可借鉴：多界面联播给每个镜头选一个数字或决定，不要只有切换效果。\n\n核验：53 秒作者 reel 抽查前约 17.5 秒；未核实际产品。\n\n热度：12/13 Contra 0 赞、0 浏览。\n\n### TREAD｜让产品颜色接住两次场景切换\nAntonio Nikolov｜2026-12-10\n[查看原作](https://contra.com/p/bU2N66BQ-tread)\n\n紫色分栏呈现运动员与短标签；约 2.5 秒荧黄接管背景，切到鞋近景，红鞋继续做视觉锚。\n\n可借鉴：落地页切色时保留产品形状或颜色，让新背景和原镜头仍有连续性。\n\n核验：目视原作者动图片段抽帧，未核移动网页行为。\n\n热度：12/13 Contra 0 赞、0 浏览。\n\n### Sokosumi｜动的是光边，不是按钮\nAbdelaziz A｜2026-12-09\n[查看原作](https://contra.com/p/UPm2ssLm-sokosumi-landing-page-motion)\n\n白色标题与预览面板保留，粉蓝边框光改变相位，按钮不被光效盖过。\n\n可借鉴：让光在内容外面框住区域，别拿主要交互当装饰灯带。\n\n核验：原片抽帧，未验证真实产品。\n\n热度：12/13 Contra 0 赞、2 浏览。\n\n### Fancy Flip Card｜把补充说明藏进同一张卡\nrama / Fancy UI｜2026-12-11\n[查看原作](https://docs.21st.dev/@rama/components/fancy-flip-card)\n\n鼠标移上卡片后，原本的 Front 原位翻成 Back Side，显出补充文案。\n\n可借鉴：同一对象的第二层信息可以留在背面，不用离开卡片列表。\n\n核验：云端悬停实测，未测触屏。\n\n热度：未见可靠公开热度。\n\n### Fancy Gift Reveal｜礼盒先开，感谢卡再显形\nrama / Fancy UI｜2026-12-11\n[查看原作](https://docs.21st.dev/@rama/components/fancy-gift-reveal)\n\n点开礼盒后，容器先展开，卡上的 Thank you 由透明到可见。\n\n可借鉴：把展开结构和文字可读分成两个节奏。\n\n核验：云端实测收起到展开及文案显现。\n\n热度：未见可靠公开热度。\n\n### Fancy Animated Tooltip｜移到谁，玻璃名片就跟谁\nrama / Fancy UI｜2026-12-11\n[查看原作](https://preview.21st.dev/@rama/components/fancy-animated-tooltip)\n\n四个头像叠在一排；悬停 Jane 后对应头像上出现姓名和角色提示，底部人数不换位。\n\n可借鉴：局部详情就近出现，周围说明保持原位。\n\n核验：云端实测悬停显现名片，未测键盘路径。\n\n热度：未见可靠公开热度。\n\n### 3D Card Carousel｜滚轮让卡叠深度和转轴一起变\nJainil｜2026-12-06\n[查看原作](https://preview.21st.dev/@Jainil/components/3d-card-carousel)\n\n滚轮触发后，前卡在同一 3D 轴上从 Z=400、X 旋转 0° 变到约 Z=386、−10°，上下位置同步变化。\n\n可借鉴：让位移、深度和转角共用一条进度，保留卡堆的整体关系。\n\n核验：云端滚轮后读原页面实际 transform，并抽查中间帧。\n\n热度：未见可靠公开热度。\n\n### Fan View｜从同一个点展开五张操作卡\nsona-ui｜2026-12-04\n[查看原作](https://preview.21st.dev/@sona-ui/components/sona-fan-view)\n\n点击后，音乐、视频、图像、学习、文档沿扇面错开显现，收合键留在原入口。\n\n可借鉴：展开前后操作原点不动，选项用错开的出场方向表达层级。\n\n核验：云端点击实测开扇、选项显现；未验证 Escape 关闭。\n\n热度：未见可靠公开热度。\n\n## 趣味交互\n\n### Moonpond｜撒鱼食，三条锦鲤各自围过来\nShane P. Booker｜2026-12-12\n[查看原作](https://play-moonpond.shane-p-booker.chatgpt.site/) · [作者预告](https://play-moonpond.shane-p-booker.chatgpt.site/trailer.mp4)\n\n手势在池中撒食，引来三条鱼；切到 Jellyfish 后，舞台预览也随对象变化。\n\n可借鉴：拖动不是直接控制某一条鱼，而是改变它们共同追随的目标；群体反馈更自然。\n\n核验：云端拖动喂食及切换预览实测；未核录制或付费莲池版本。\n\n热度：未核公开使用数据。\n\n### Cocoon｜破茧、上枝、起飞是三次动作\nAdam Chernick｜Codevember Day 20（2026）；首发日未核\n[查看原作](https://adamwebsite.com/codevember/20-cocoon/) · [作者说明与原作动图](https://github.com/acher249/codevember-2026/blob/main/20-cocoon/README.md)\n\n作者的原作 GIF 可见悬垂蛹壳与枝条上的蓝蝶。交互说明是点击蛹壳、悬停一次飞到枝条、再悬停才飞走。属于同题 Codevember 作品，与 Jaume 和 Mr.doob 的同名作品不同。\n\n可借鉴：把自然过程切成几次语义明确的操作，不把触发后所有阶段挤进一次自动播放。\n\n核验：目视作者 GIF 与技术说明；云端现场 WebGPU/WebGL2 未成功运行，未实测三次动作。\n\n热度：公开观看量未核实。\n\n### Tout en Place｜厨具放得进去，还得对准方向\nAtelier Louis / vroomzo｜2026；原首发日待核\n[查看原作](https://vroomzo-jeu.itch.io/tout-en-place)\n\n厨房收纳把拖放、旋转和占位变成主操作。放对一件后，进度从 0 到 22%。\n\n可借鉴：拖放成功同时对齐目标位置并反馈已完成状态，不只给一个浮层提示。\n\n核验：云端实测旋转及拖进一件厨具；未通关。\n\n热度：公开播放量未核。\n\n### Trap the Mouse｜每放一块六边形，局面都变一下\nHeiha07 / Mouse House Game｜首发未核；12/13 观察\n[查看原作](https://mousehousegame.com/games/trap-the-mouse)\n\n在六边形棋盘点一个格，落下堵路块，同时更新 Moves。回应在棋盘和状态数上都能看见。\n\n可借鉴：一次棋盘操作要让位置变化和回合状态同时读出来。\n\n核验：云端点一格，Moves 由 0 到 1；未通关。\n\n热度：未核公开数据。\n\n### Orbit Gap｜用连续绕行把可穿越时机画出来\nstreetdategames｜2026-12-12\n[查看原作](https://streetdategames.itch.io/orbit-gap)\n\n围绕中心的轨道与不断改变相对位置的缺口就是操作提示，碰撞时游戏舞台直接进入 CRASHED。\n\n可借鉴：让可通过的区段出现在运动轨迹本身，不需要在外围叠一个时间条。\n\n核验：实测点击画布，核对第一关碰撞反馈；未独立测量转向节拍。\n\n热度：未核公开数据。\n\n## AI产品宣传\n\n### Ivy｜把素材墙剪成创作工具轨道\nFLORA / Weber Wong｜2026-12-11（北京时间）\n[查看原作](https://x.com/weberwongwong/status/2131086802450526661) · [FLORA 官方介绍](https://flora.ai/blog/introducing-ivy) · [可观看原片镜像](https://whatships.com/videos/ivy-526661/)\n\n0:01 多格素材墙，0:04 黑白圆盘，0:08 手写影像；约 0:25 工具标志绕圈，0:35 Save 与竖屏画板叠现。\n\n可借鉴：先让素材密度建立创作语境，让工具图标沿同一路径聚合，最后用一次具体操作落地。\n\n核验：核对原帖及发布片抽帧；合成段不是实操证明。\n\n热度：What Ships 12/11 记录 X 约 121.5 万观看。\n\n### Grok Bot｜在日历和 Slack 上直接指给 AI 看\nxAI / @bot｜2026-12-12（北京时间）\n[查看原作](https://x.com/bot/status/2131436802481467495) · [可观看原片镜像](https://whatships.com/videos/grok-bot-467495/)\n\n彩色日历铺底，蓝色气泡贴着所指位置出现；约 0:13 Slack 窗口与助手响应分层。\n\n可借鉴：先保留用户正在看的应用，把助手输入和所指区域绑定，不跳去独立聊天页。\n\n核验：核对发布者原帖 ID 和公开视频抽帧；非本机实测。\n\n热度：What Ships 12/12 记录 X 约 149.2 万观看。\n\n### GPT‑6.3 Astra｜把输入影像排成可敲的节拍格\nOpenAI｜2026-12-12（北京时间）\n[查看原作](https://www.youtube.com/watch?v=0WppbTW8nb4)\n\n0:01 手指点按小方格，0:18 原始片段和节拍槽并置，0:25 素材逐格排列，0:35 节点编辑器，0:47 手机上展示结果。\n\n可借鉴：用同一套格子连接原始输入、处理中间态和可继续操作的结果。\n\n核验：OpenAI 原片画面抽验；未核音频本身或模型可用范围。\n\n热度：Launchscene 12/12 记载 YouTube 约 4 万观看。\n\n### ElevenCreative MCP｜从聊天指令里拉出生成结果卡\nElevenLabs｜12/12 观察；精确上传日未核\n[查看原作](https://www.youtube.com/watch?v=3iMvbU5kNG4)\n\n0:04 暗底聊天与素材缩略图，0:08 白色结果卡逐个出现，0:25 竖幅生成画面和加载环并置。\n\n可借鉴：中间状态卡和成品卡延续同一阅读路径，不要让一次加载把对话跳走。\n\n核验：核对品牌原片和抽帧；未实际调用 MCP。\n\n热度：Launchscene 12/12 记载 YouTube 约 5,300 观看。\n\n### LetzAI × Astra｜让纸上笔迹接上玩具车的路线\nLetzAI｜12/12 观察；精确上传日未核\n[查看原作](https://www.youtube.com/watch?v=GU_jvP7j-UY)\n\n桌面绿车和女孩同框；从笔尖在纸上画过切到开阔白地上的同色车，最后回到桌面。\n\n可借鉴：用重复的车身轮廓和颜色连接现实与想象，做两次交接而不需要说明字幕。\n\n核验：品牌原片抽帧；发行概念短片，不是生成界面实录。\n\n热度：Launchscene 12/12 记载 YouTube 3 次观看。\n\n### Onfire｜先建立旧工具的办公现场，再让手机改变节奏\nOnfire / Tal Peretz｜2026-12-11（北京时间）\n[查看原作](https://x.com/TalPeretz13/status/2131067930200686592)\n\n俯拍老式办公桌，经过人物近景和空间转暗，约 1:02 出白底发布牌，1:17 人物旁出现手机界面。\n\n可借鉴：用人物和设备交代现在的做法，再让一次界面出场给出替代路径。\n\n核验：创始人原帖及公开片抽帧；叙事广告，未验证产品执行。\n\n热度：Launchscene 12/12 记载 X 约 120 万观看。\n\n## AI制作动画\n\n### MoQiu墨秋｜先做白模动作，再给角色分段转绘\nMoQiu墨秋｜2026-05-02\n[查看原作](https://www.bilibili.com/video/BV1xF99BhEYa/) · [原视频可播放页](https://www.bilibili.com/en/video/BV1xF99BhEYa/)\n\n不到 17 秒的动作展示交替出现持蓝色大剑的着色角色与灰模动作。原作者说，3ds Max 先做动作、灯光与镜头，GPT Image 2 提供角色多视图，Seedance 2.0 分段转绘，最后人工剪接。\n\n可借鉴：高速运动先锁定转身、低身和道具的关键位置，再分段做风格化；回看动作是否还读得清，而不是只看材质。\n\n核验：云端原页播放并目视抽查约 2、4、7、10、13 秒，见着色与灰模画面及片尾；未逐帧配准，未获得可编辑工程，不量化保真。\n\n热度：12/13 原页显示 1,222 播放、47 喜欢。\n\n### Santa Zombie｜让绿眼成为黑猫的识别锚点\nProduction Pi / 프로덕션 파이｜2026-12-12（韩国）\n[查看原作](https://www.youtube.com/watch?v=rrusjA5Tq8I) · [官方制作项目](https://higgsfield.ai/@production_pi/projects/santa-zombi)\n\n工作室在 Higgsfield 项目公开了 292 次生成，Happy Wan 占 44.9%、Nano Banana 2.1 占 25.3%，还混用 GPT Image 2.6、Seedream 5.5 等。比例是生成次数，非成片时长；声音分工未公布。\n\n可借鉴：暗场先只保留高对比的绿眼，再让全身轮廓回到画面，观众仍能把两个景别认成同一个角色。\n\n核验：核对作者项目并目视原片预览帧：红发孩子、绿色眼睛、墙边黑猫；未完整播放。\n\n热度：12/12 UTC YouTube 57 播放。\n\n### GREEN LEAVES｜用一个绿色物件接住镜头间的情绪\nRiffLogic｜2026-12-11\n[查看原作](https://www.youtube.com/watch?v=1Je6kJuv2sg) · [作者参赛帖](https://x.com/rifflogic/status/2130317411303760202)\n\n作者说先准备人物、道具参考表，再在 Higgsfield 用 Seedance 2.0 分约 15 秒生成；动作音随视频生成，Suno 配乐，无对白。绿色物件逆重力，是影片讲放手的视觉线索。\n\n可借鉴：先用特写交代袖口或道具，再让同一细节接上后面的大动作，检验分段输出是否还读作同一个对象。\n\n核验：目视原始封面及原片三张预览，人脸、绿色物件与街景；平台 68 秒，未全放。\n\n热度：12/12 UTC YouTube 13 播放。\n\n### Abliterated｜把歌词和提示字卡做成叙事层\nJay Ashraf / Sara Aurorix｜2026-12-12 索引；原首发未核\n[查看原作](https://www.youtube.com/watch?v=ZeQtT6s6Acg)\n\n作者自述 Suno 做歌，Nano Banana 2.1、Google Flow、Kling 3.0、OmniHuman 2.0 用于视觉和表演。影片在个人近景、合唱和屏上字卡之间切换。\n\n可借鉴：让字卡承担画面暂时说不清的叙事信息，不要把歌词和功能提示混做一种排版。\n\n核验：已核原片的三张预览，见表演广角、绿调近景与合照；未独立核验口型。\n\n热度：公开播放量未核实。\n\n### A Donkey Who Wanted to Be a Unicorn｜黑白童话里先读人物关系\nJ. Felipe Orozco / Star Stuff Studios / The Blue Lab｜2026-12-08\n[查看原作](https://www.youtube.com/watch?v=Kc1aIF1X-9s)\n\n一部以 1948 年意大利为背景的黑白童话。作者署名写作与导演，Freddy Sheinfeld 配乐；披露使用 AI，未公开确切模型和工具链。\n\n可借鉴：在无色彩标记的镜头里，用人物与动物的间距和脸部高光引导注意力。\n\n核验：核对原封面与原片三张预览（街巷与驴、长者近景、孩子低头）；987 秒未全放。\n\n热度：12/12 UTC YouTube 604 播放。\n\n### Cola vs. Pepsi｜用光带和景别变化组织夸张登场\nFifth Enigma / FEntertainment｜2026-12-12\n[查看原作](https://www.youtube.com/watch?v=OH86hcAroJc)\n\n非官方、无品牌赞助的动画戏仿。作者披露 AI 协助动画；剧本、导演、编辑和原创歌曲由人完成，未公开模型。\n\n可借鉴：近景和全身景之间留一个持续运动的光带，帮助观众在大幅改变构图时仍认得动作方向。\n\n核验：目视原片预览帧的光带绕身、面部对切和人物；882 秒未全放。\n\n热度：12/12 UTC YouTube 133 播放。\n\n## 延伸阅读（不计入案例）\n\n### 车机分屏动效：先选入场方式，再决定要不要错开\nXinyuan Zhao 等（湖南大学）｜2023\n[查看原文](https://doi.org/10.54941/ahfe1003382) · [全文（图 6、表 4）](https://openaccess-api.cms-conferences.org/articles/download/978-1-958651-53-7_24#page=8)\n\n31 人在静止车机模拟器上体验从地图到地图＋音乐分屏。旧地图缩放时，新面板滑入在同步条件下满意度均值最高；新面板若淡入或缩放，则后起 150 ms 的均值最高。同步与 B 后起 150 ms 的总体满意度没有显著差异。部分受试者把新内容覆盖尚未腾位的旧画面描述成卡顿。\n\n可借鉴：保持起终布局和缓动一致，比较同步出现和真正腾出空间再出现；先逐帧看是否盖住旧内容，再看整体是否连贯。150 ms 是某个实验条件，不是推荐时长。\n\n核验：查阅方法、图 6 与表 4。Figma/ProtoPie 单一场景、静止模拟器、主观满意度与访谈；不代表路测或驾驶安全。\n\n热度：开放会议论文，不以下载量作证据。\n\n### Blender 灰模预演：镜头里看不清，生成后也未必能修回来\nYuzhe Chen、Muxi Diao、Lele Yang 等｜2026-11-18 修订（预印本）\n[查看原文](https://arxiv.org/html/2611.15789v2#A3.SS5) · [图 2：灰模与成片对照](https://arxiv.org/html/2611.15789v2#S1.F2) · [作者项目](https://vibeprevisbench.github.io/)\n\n作者把 Blender 里机位、轨迹正确，以及动作在灰模视频里能不能看清分开评。两组 Seedance 2.5 对照使用组内同提示词；机位太高、场地太平，以及转弯的车离镜头太远，两类问题都出现在对应成片中。\n\n可借鉴：先验工程里的机位和路径，再用成片尺寸看动作在灰模里是否读得出来。镜头不对先改灰模，不指望转绘顺手修构图。\n\n核验：核对预印本图 2 与附录 C.5；两组只说明错误可能传下去，不代表发生率，不建议据此更换模型。项目媒体未独立播放。\n\n热度：开放预印本，不用排行榜代替成片质量。"
+    },
     {
       "date": "2026-12-12",
       "title": "12月12日｜动效设计精选",
