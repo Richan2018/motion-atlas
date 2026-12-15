@@ -1,6 +1,6 @@
 {
   "title": "UI 与动效设计精选",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "modules": [
     "UI设计",
     "UI动效",
@@ -10,6 +10,729 @@
   ],
   "archiveNote": "按原交付日期保存；原作发布日与热度观察日见各案例。历史收录保留当时数量，不用重复案例补足新配额。",
   "days": [
+    {
+      "date": "2026-12-15",
+      "title": "12月15日｜动效设计精选",
+      "fullText": "# 12月15日｜动效设计精选\n\n共 32 个案例：UI设计 5 个、UI动效 11 个、趣味交互 5 个、AI产品宣传 6 个、AI制作动画 5 个。另有 3 篇延伸阅读，不计入案例。\n\n## UI设计\n\n### See Italy｜让山地照片接住旅行入口\n\nNOOO Agency｜2026-12-14 CSS Winner Star\n[查看原作](https://seeitalytravel.com/) · [评审页](https://www.csswinner.com/details/see-italy/19606)\n\n左下角用白色衬线大字叠在较暗山体，右上预订留在亮色胶囊，细边框不切断风景。\n\n可借鉴：摄影与点击入口分层，让按钮落在可读的背景上。\n\n核验：静图目视；未实测行程或预订。\n\n热度：12/15 核查 CSS Winner 7.5/10；系评审记录，不是观看量。\n\n### The Fold｜印刷术词汇用报纸交代来历\n\nOFF+BRAND.｜2026-12-14 CSSDA WOTD；11/18 已有公开记录\n[查看原作](https://thefold.news/) · [评审页](https://www.cssdesignawards.com/sites/the-fold/50839/)\n\n官网预览以滚筒上的纸张和大衬线刊名建立报纸语境；原作围绕 fold、leading 等来自印刷的网页用词。\n\n可借鉴：先让视觉材料说明隐喻，再用正文提供可检索的术语定义。\n\n核验：官方 OG 目视，不是页面截图，未核滚动。\n\n热度：12/15 核查 CSSDA WOTD 8.28/10；系评审记录，不是观看量。\n\n### GroundAI｜建筑摄影占舞台，工具只有一个入口\n\nRonald Olsen / Awsmd｜首发未核；2026-12-15 观察\n[查看原作](https://dribbble.com/shots/27954976-AI-SaaS-Web-Platform)\n\n暖灰混凝土柱与水平顶板框住中央三行文案，白色行动按钮不与边缘导航混淆。\n\n可借鉴：用有方向性的场景框住文案；按钮保留稳定底色，避免背景变化降低辨读。\n\n核验：作者原帧目视，未核为正式产品或播放。\n\n热度：Dribbble 产品周榜可见；数量未核\n\n### Untitled UI Account Menu｜用户菜单区分换账号和账户操作\n\nJordan Hughes｜首发未核；2026-12-15 观察（历史补录）\n[查看原作](https://dribbble.com/shots/27412118-Account-menu-Untitled-UI)\n\n悬浮菜单的上半是头像名单和选中账号，下半是资料、设置、设备管理等动作；已选账号所在行把齿轮留在右侧。\n\n可借鉴：多账号菜单把身份选择与身份操作分组，留一个明确的当前账户提示。\n\n核验：作者原图目视；导航行为未实测。\n\n热度：Dribbble 产品周榜可见；数量未核\n\n### Frantz Lamothe Round Gallery｜把空间分区当作两组作品的导航\n\nVanced Media / Frantz Lamothe｜2026-12-14 CSS Winner SOTD；首发未核\n[查看原作](https://frantz-lamothe.com/) · [评审页](https://www.csswinner.com/details/frantz-lamothe-the-round-gallery/19627)\n\n作者资料说明环形画廊用曲墙陈列画作，另开一道门切换到手绘夹克。\n\n可借鉴：用房间区分不同类别，进入门前应让下一空间的内容可发现。\n\n核验：作者参赛原图；未实际走完房间。\n\n热度：12/15 核查 CSS Winner 7.7/10；系评审记录，不是观看量。\n\n## UI动效\n\n### CMS 项目卡：照片让位给介绍\n\nGustavio Gusto｜2026-12-08\n[查看原作](https://www.framer.com/marketplace/components/cms-hover-card/) · [原作者可操作演示](https://cms-hover-card.framer.website/)\n\n悬停时 Brandt Kitchen 照片底边缩回，黑底说明和 Antwerp, 2025 在原卡内部显现，其他卡片不重新排布。\n\n可借鉴：上下文留在原卡，不用弹窗打断浏览。\n\n核验：云端实测悬停并查看原演示截图；未测试触屏。\n\n热度：Framer Marketplace 未见可靠公开互动量。\n\n### 四张流程卡伸缩让位\n\nStudio Digital｜2026-11-26\n[查看原作](https://www.framer.com/marketplace/components/interactive-process/) · [原作者可操作演示](https://receptive-tetragon-845106.framer.app/)\n\n指针移到第二步 Design 后，蓝色建筑图占主要宽度，第一步仍露脸并保留编号。\n\n可借鉴：把进度主次交给面积变化，仍为相邻步骤留定位线索。\n\n核验：云端实测从首步到第二步；没测键盘触屏。\n\n热度：Framer Marketplace 未见可靠公开互动量。\n\n### 悬停时把照片下方的说明露出来\n\nPentaclay｜2026-11-27\n[查看原作](https://www.framer.com/marketplace/components/hover-caption-card/) · [原作者可操作演示](https://hovercaptioncard.framer.website/)\n\n首态 Electronic Door 标题和描述不可见，悬停后两者在同一张图片卡下方显现。\n\n可借鉴：次要说明可以按需揭开，主信息不要只靠 hover。\n\n核验：核对原演示悬停前后可见状态。\n\n热度：Framer Marketplace 未见可靠公开互动量。\n\n### 图廊自己动，但随时可以停\n\nfelix strobel｜2026-12-09\n[查看原作](https://www.framer.com/marketplace/components/image-marquee-cards/) · [原作者可操作演示](https://foolish-diplodocus-710502.framer.app/)\n\n六张有标题和行动入口的卡片共享横向图廊；点击 Pause gallery 后按钮变成 Play gallery，前后切换仍保留。\n\n可借鉴：自动移动不该抢走控制权，提供停住和手动翻页。\n\n核验：云端实测暂停按钮切换；未计量滚动速度。\n\n热度：Framer Marketplace 未见可靠公开互动量。\n\n### 同张公告卡换内容，不搬动入口\n\nStudio Digital｜2026-11-24\n[查看原作](https://www.framer.com/marketplace/components/image-announcement/) · [原作者可操作演示](https://encouraging-trip-957935.framer.app/)\n\n从 01 Create 切到 02 Design，同一个公告卡编号更新，原有粉橙带图与新抽象图在过渡时同时可见，描述换新。\n\n可借鉴：共享外框，让视线留在可对比的内容区。\n\n核验：云端实测点击、双图过渡和选中状态。\n\n热度：Framer Marketplace 未见可靠公开互动量。\n\n### 悬停切换流程图，主图有交叠\n\nfelix strobel｜2026-11-21\n[查看原作](https://www.framer.com/marketplace/components/motion-smear-cards/) · [原作者可操作演示](https://graceful-yards-020569.framer.app/)\n\n移到 Make it yours 时，预览从 STEP 01 更新为 02；过渡中两张图同处预览区，标题和导航位置不变。\n\n可借鉴：一个步骤只更新大图和步骤提示，不用整屏切换。\n\n核验：云端悬停实测和两张图同时存在的过渡；未量化拖影强度。\n\n热度：Framer Marketplace 未见可靠公开互动量。\n\n### Magnetic Button：光标靠边，按钮被轻轻牵过去\n\nvora-aryan / Prestige UI｜2026-12-11（21st 登记）\n[查看原作](https://prestigeui.com/components/magnetic-button) · [延伸链接](https://dev.21st.dev/@vora-aryan/components/prestige-magnetic-button)\n\n指针靠近按钮右边缘时，按钮整体随它向右移动；移出后回到原位，按钮宽度不跟着变化。\n\n可借鉴：保持外层占位，先确认光标离开时会回位，再调整跟随幅度，避免按钮在指针下滑走。\n\n核验：云浏览器实时核对，x 707.75→733.26→707.66 px，宽约 161.48 px 不变；未测触屏或减少动态效果。\n\n热度：21st 页面计数显示 2（12/15，未确认计数口径，不当播放量）。\n\n### Rive AI 助手：一个摇杆带动头和肩\n\nAlan（@alanomrv）｜2026-12-08（原帖）\n[查看原作](https://x.com/alanomrv/status/2130294575193641092) · [延伸链接](https://memorabl.es/work/ai-assistant-character) · [署名录像备份](https://media.memorabl.es/works/ai-assistant-character-1600.mp4)\n\n浅底上发光半身保持同一构图，头部侧转带着肩线轻微变化；后段近景出现眨眼。作者说明 3D 感头部和 2D 身体由同一摇杆驱动。\n\n可借鉴：让两层共享同一个方向信号，身体幅度小于头部；先检查眼睛是否仍能传达注意方向，再加发光。\n\n核验：作者署名录屏的镜像 12.45 秒，抽 6 帧；没有实际拖动摇杆，也不是量产助手。\n\n热度：公开播放／点赞量未独立核实。\n\n### Scrolling Curtain：滚轮把图库拉出布幔曲线\n\nCorentin Bernadou（@CorentinBerndu）｜2026-12-11（原帖）\n[查看原作](https://x.com/CorentinBerndu/status/2131332460000550926) · [延伸链接](https://memorabl.es/work/scrolling-curtain-explorations) · [署名录像备份](https://media.memorabl.es/works/obj-04a92-scrolling-curtain-explorations-1146.mp4)\n\n左右两列照片像布片起伏，边缘时弯时直；中间数字换到 042、046、050，保持一个不易丢失的阅读区。\n\n可借鉴：把物理变形留在图像层，页序或定位标记继续平直，滚快也看得清。\n\n核验：抽查对应作品 7 秒录屏的 6 帧；未亲测滚轮、设备流畅度或内部参数。是弯曲图墙，不是已收录的同作者折扇图库。\n\n热度：公开播放／点赞量未独立核实。\n\n### Good Air：手指拖时间，天空和温度跟着换\n\nNihal Singh（@nihalnova）｜2026-06-16（原帖 ID；历史回看）\n[查看原作](https://x.com/nihalnova/status/2066729231061844135) · [延伸链接](https://memorabl.es/work/good-air-weather-timeline) · [署名录像备份](https://media.memorabl.es/works/good-air-weather-timeline-1584.mp4)\n\n在实机演示里拖动底部时间轴，同一屏上蓝色日间、昏暗和暖红天空依次变换，温度也随时间改写，底部控制留在原位。\n\n可借鉴：让背景氛围和明确数值由同一个时间值驱动，而不是用独立的装饰动画给出第二时间线。\n\n核验：核对作者署名的实拍镜像 11.60 秒 6 帧（约 3.94 秒 36°，8.12 秒 27°）；未确认天气数据源或 App 发行状态。\n\n热度：公开播放／点赞量未独立核实。\n\n### Shader Trapped in a Box：移动把手，连等高线也跟着变\n\nNico Frey（@nicofrey）｜2026-12-03（原帖）\n[查看原作](https://x.com/nicofrey/status/2128561242818371786) · [延伸链接](https://memorabl.es/work/shader-trapped-in-a-box) · [署名录像备份](https://media.memorabl.es/works/shader-trapped-in-a-box-1380.mp4)\n\n红色线框在旋转后沿一个方向拉伸，轮廓与内部的弧线一起调整；边缘黑色控制点旁数值同时改变。\n\n可借鉴：参数调整让数值、控制点和形态共享反馈；让人能分清是在转视角，还是实际改尺寸。\n\n核验：核对署名原片镜像 13.24 秒 6 帧；数值和变形可见，没实拖或验证 shader 算法。\n\n热度：公开播放／点赞量未独立核实。\n\n## 趣味交互\n\n### Garden Shift: Seed Tray｜一整排绕回外框另一侧\n\nzoeluo0613｜2026-12-14\n[查看原作](https://zoeluo0613.itch.io/garden-shift-seed-tray) · [作者发布说明](https://itch.io/t/7736998/garden-shift-seed-tray-three-free-wrap-puzzles-in-your-browser)\n\n不是钻空格，而是整排或整列移位，末端块从对侧回到同一矩形棋盘。\n\n可借鉴：可借用不改变外围占位的循环序列，但本例是点击步进，不是连续顺时针动画。\n\n核验：实测首行 3/1/4→4/3/1，Moves 0→1，Undo 回到 0。作者披露 AI 辅助代码、图形及文字。\n\n热度：作者发布帖 7 次浏览，非实际试玩\n\n### Clockwork Republic｜规则和结果摆在同一时间轴\n\nPAY｜2026-12-14（作者发布帖）\n[查看原作](https://pay-k.itch.io/clockwork-republic) · [作者发布说明](https://itch.io/t/7739960/clockwork-republic-a-deduction-puzzle-where-you-write-the-law-and-the-thief-reads-it)\n\n把 IF/THEN 法条编辑器和居民轨迹放在同一画布旁，让用户可以核对规则与即时后果。\n\n可借鉴：适合参考规则编辑器的分屏，轨迹和结果不用跳转到另一页。\n\n核验：实测从入口打开 First Law 首案，初始法规为空、时间轴和各居民结果可见；未独立完成法条判定。\n\n热度：作者发布帖 3 次浏览，非实际试玩\n\n### swing city｜让下坠和摆荡有真实空间参照\n\nJake Fitzgerald｜2026-12-13\n[查看原作](https://swing.earthtojake.com/) · [Codrops 原作品预览录像](https://tympanus.net/codrops/wp-content/uploads/2026/12/SwingCity_800x600.mp4)\n\n摆荡角色始终位于画面的相对稳定位置，桥梁和楼群快速掠过承担速度感。\n\n可借鉴：把速度交给环境和视差，保留主角及计时作为稳定锚点。\n\n核验：实看 Codrops 6 秒预览，约 2 秒可见角色与河桥、计时和检查点提示。未实测原作输入。\n\n热度：未核实公开观看／试玩数\n\n### Cloud Lab｜把云切开再看里面的光\n\nLovis Odin｜2026-12-12\n[查看原作](https://cloud-lab-lovis.vercel.app/) · [Codrops 原作品预览录像](https://tympanus.net/codrops/wp-content/uploads/2026/12/CloudLab_800x600.mp4)\n\n作者演示将云作为可移动视点与光照的体积对象；原片可见云层迎光边缘与受光层次。\n\n可借鉴：光效调校可以把主体、视角和光向拆开，只变动一个维度来对照。\n\n核验：核过 800px 录像，未实测作者说明的切面、移太阳或飞行。作者公开注明 GPT-6.3 Astra。\n\n热度：未核实公开观看／试玩数\n\n### Hive｜用发光泡囊带出空间纵深\n\nYuri Artiukh｜2026-12-11（Codrops 收录）\n[查看原作](https://akella.github.io/codevember-2026/28/) · [Codrops 原作品预览录像](https://tympanus.net/codrops/wp-content/uploads/2026/12/CodevemberHiveAkella_800x600.mp4)\n\n发光囊体和弧形丝状结构分层出现，前景近光与洞壁暗部拉出深度。\n\n可借鉴：同一种发光形可以重复，但改变前后距离与明暗，让循环场景不像平贴图。\n\n核验：核过 Codrops 6 秒录像及约 2 秒画面，未实测原站交互。\n\n热度：未核实公开观看／试玩数\n\n## AI产品宣传\n\n### Ageospatial｜同一座桥，从实景切到风险模型\n\nAgeospatial｜2026-12（12/14 前公开）\n[查看原作](https://www.youtube.com/watch?v=9Sq_PFzAVcw) · [原片播放备份](https://cdn.launchscene.app/ageospatial-physical-world-intelligence/source.mp4)\n\n0:07 建筑点云；0:12 切到俯视底图；0:25 在绿色地块上标出风险点；0:33 同一座桥出现实景与点云分界；0:52 HUD 读出桥梁数据。\n\n可借鉴：用同一对象做视觉锚点，在建筑实景、点云、数据面板之间切换。\n\n核验：公开品牌原片多帧核验；封面为 43 秒；未实际操作产品。\n\n热度：12/14 Launchscene：YouTube 2 次观看；只作画面参考\n\n### Dola｜把并行 Agent 进度接到一份汇报\n\nBytePlus｜2026-12-14（品牌发布日）\n[查看原作](https://www.youtube.com/watch?v=0DN-vbBgjkY) · [原片播放备份](https://cdn.launchscene.app/byteplus-dola-your-ai-for-work/source.mp4)\n\n0:02 紫色角色打开笔记本；0:12 请求条给出任务；0:25 显示多个 Agent 的并行状态；0:33 切到季度汇报；0:52 至 1:05 从香水素材接到 Seedance 成品画面。\n\n可借鉴：不做一个泛用的加载条，先给每个任务独立状态，再用最终可交付物收尾。\n\n核验：公开品牌原片多帧核验；封面为 25 秒；未实际操作产品。\n\n热度：12/14 Launchscene：YouTube 约6200观看\n\n### Boreal-H3｜从平铺商品图匹配到广告镜头\n\nCreatify AI｜2026-12（12/14 前公开）\n[查看原作](https://www.youtube.com/watch?v=L5wAiGUrLdY) · [原片播放备份](https://cdn.launchscene.app/creatify-ai-boreal-h3-a-video-model-built-for-ads/source.mp4)\n\n0:02 开阔水面；0:07 红车跟拍带出型号；0:12 左右并放平铺商品图和同色服装镜头；0:18 与 0:25 以标题框配成品场景。\n\n可借鉴：模型参数不抢镜，靠参考物颜色和轮廓做匹配剪辑，一眼看出成品沿用了什么。\n\n核验：公开品牌原片多帧核验；封面为 12 秒；未实际操作产品。为宣传演绎，未验证任务真实性或性能。\n\n热度：12/14 Launchscene：YouTube 26 次观看\n\n### Gemini Agent｜状态胶囊不动，任务图标换上来\n\nGoogle Gemini｜2026-12-14（原帖 UTC；北京时间 12/15）\n[查看原作](https://x.com/GeminiApp/status/2132521556450701476) · [原片播放备份](https://proxy.whatships.com/?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2132512545579884544%2Fvid%2Favc1%2F1080x1080%2FO9AZat-M9Y40jFYn.mp4)\n\n0:02 发光星标和 起步提示；0:05 换飞机和查机票；0:08 换彩色地图图钉；0:11 回到 Done!；后段用绿色图标、日历、Gmail 延续处理状态。\n\n可借鉴：把状态胶囊固定在同一视觉位置，上方只切换和任务对应的符号。\n\n核验：公开品牌原片多帧核验；封面为 08 秒；未实际操作产品。为宣传演绎，未验证任务真实性或性能。\n\n热度：12/14 What Ships：X 约103.8万观看\n\n### Krea API｜像在编辑器里切换不同模型\n\nKrea｜2026-12-14（原帖 UTC；北京时间 12/15）\n[查看原作](https://x.com/krea_ai/status/2132517238812844488) · [原片播放备份](https://proxy.whatships.com/?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2132515651281420288%2Fvid%2Favc1%2F2560x1440%2FuOAv0aqIeebCU4wY.mp4)\n\n0:02 多个模型样片在白底分层；0:08 Seedance 2.5 样片贴价格牌；0:11 Nano Banana 3 样片倾斜换位；0:14 Krea 3 样片保留蓝色选框，0:18 转入提示词。\n\n可借鉴：用同一种选框和卡片反复定位当前样片；切片可以活跃，信息锚点不要跟着乱跑。\n\n核验：公开品牌原片多帧核验；封面为 11 秒；未实际操作产品。\n\n热度：12/14 What Ships：X 约13.4万观看\n\n### Timon Mail｜权限卡之后，才让角色被邮件唤醒\n\nTimon｜2026-12-14（北京时间）\n[查看原作](https://x.com/ai_timon/status/2132455242205663317) · [原片播放备份](https://proxy.whatships.com/?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2132449899643879424%2Fvid%2Favc1%2F1920x1080%2FjGixxzFXc52fmXc2.mp4)\n\n0:05 邮件卡浮上舞台；0:11 角色旁加入笔记本收件箱；0:14 逐邮箱权限矩阵；0:18 信封发光；0:23 新邮件状态横过角色，0:27 信封遮罩成为草稿提示。\n\n可借鉴：先交代权限再演出自动动作；让同一只信封串起收到、唤醒、起草三步。\n\n核验：公开品牌原片多帧核验；封面为 23 秒；未实际操作产品。为宣传演绎，未验证任务真实性或性能。\n\n热度：12/14 What Ships：X 约5192观看\n\n## AI制作动画\n\n### The Keeper｜手摇与灯转卡不上，就把同一个动作拆成补镜\n\nRavi Parikh / Voyager｜2026-12-10（作者制作记录）\n[查看原作](https://voyager.so/blog/how-to-make-an-ai-short-film) · [作者正片](https://cdn.moda.app/voyager/blog/how-to-make-an-ai-short-film/the-keeper-80b9c1947d7ec3a6.mp4)\n\n灯塔短片从阴冷的海岸、旋梯和室内检查进入玻璃透镜点亮的暖色画面。作者先排镜头与角色，Nano Banana Pro / 2 做分镜及参考；Kling 4 Flash 做无声镜头，Seedance 2.5 生成 Mara 的带声片段，Eleven v3 与 sync-3 用于 Elias，最后手动挑选剪辑并用 FFmpeg 合成。\n\n可借鉴：手摇镜头只保留满意的 2.5 秒，再单独补手部转动和透镜运转。不必让同一个生成镜头解决所有动作衔接。\n\n核验：核对作者的镜头表及官方约 63 秒视频的多处抽帧；未验证完整对白节奏或复现项目。\n\n热度：12/15 未见公开播放量；作者披露的生成费用不是总制作成本。\n\n### LOLLIPOP｜先锁住机器人的磨损和灯眼，再做 70 个镜头\n\nSerhii Dovhyi｜2026-12-12（制作拆解）；正片首发日未核\n[查看原作](https://www.youtube.com/watch?v=P5E1Y7U6Uq0) · [作者制作拆解](https://contra.com/p/LvqNLY2U-lollipop-ai-short-film-art-direction-and-production-pipeline) · [26.8 秒预告](https://media.contra.com/video/upload/fl_progressive/q_auto:best,w_1500/mcacwdudvtsow8dueahn.mp4)\n\n预告从带蓝色机械光圈的人眼切到磨损的黄色机器人，再到孩子和巨型机器人同框。作者先锁 12 组参考，Nano Banana Pro 出静帧，Seedance 2.0 出视频，ElevenLabs 参与声音；人做故事、美术、逐镜提示和剪辑，从 82 次生成选编成 70 个镜头。\n\n可借鉴：把角色的轮廓、材质磨损、灯眼这几个识别点固定成多角度参考，再把动作及镜头变化留给单镜头生成。\n\n核验：核对作者拆解及 26.8 秒原预告多帧；未看完约 15:45 的正片。\n\n热度：12/15 Contra 拆解观察 9 浏览，非正片播放量。\n\n### Good Luck, Son｜门外的人太大，就把前景和远景分开做\n\nSawyer Croft｜2026-12-13（作者拆解）；正片首发日未核\n[查看原作](https://www.youtube.com/watch?v=vx_Oh8pUHj4) · [作者讲门框合成](https://www.reddit.com/r/comfyui/comments/1yjkhc9/comfyui_cut_how_we_made_two_people_look_farther/)\n\n作者在约 2:30 的推门镜头遇到远处人物被生得像在门口的问题。他在本机 ComfyUI 以 MiniMax H3 生成带绿幕的开门前景和独立的巷道远景，灰底角色参考用来保持外观；人工用 OpenCV 抠门、跟位移和移焦，FFmpeg 做后期，歌曲用 Suno。\n\n可借鉴：先画出门槛线、远处人物的占画面比例和显焦时刻；由合成锁定这些关系，不靠重抽一条镜头碰运气。\n\n核验：目视作者 MV 封面，核对作者文字拆解；正片未连续播放，未独立确认约 2:30 的画面。\n\n热度：12/15 未核验可靠播放量。\n\n### The Dancing Plague｜让踩踏动作在贴地机位里讲故事\n\nDavid Gidali｜2026-08-19（Vimeo 原片上传；旧作）\n[查看原作](https://vimeo.com/1219462031)\n\n概念片封面把脚和泥地放在近处，围观者留在更远的模糊层；人物状态不靠脸部特写传达。作者说明该片在 Spielboard 制作，列出 Seedance 2.0、Kling 3.0、Nano Banana、GPT-2，没有公开各镜用哪个工具。\n\n可借鉴：给脚步密集的段落安排一张低机位板，先锁落脚点、前后景和地面反光，再决定是否需要切回表情。\n\n核验：核对原作 oEmbed 与封面静帧；115 秒动态未核验，归为成片构图参考，不写逐镜流程。\n\n热度：12/15 未见可靠公开播放量。\n\n### Lume Media｜长片的一致性问题，先在角色表里解决\n\nLume Media｜2026-11-24（制作拆解）\n[查看原作](https://www.youtube.com/watch?v=KqRQEx8jbq4) · [跳到角色表章节](https://www.youtube.com/watch?v=KqRQEx8jbq4&t=225s) · [工作室作品索引](https://lume-studio.ai/)\n\n作者在章节里把故事、角色表、Claude 协作、Seedance 2.5 视频、对白及 Premiere 编辑分开。作者称一部长片用上百张角色表，Google Flow / Nano Banana 帮助做参考，团队仍逐镜审核与退回重做。\n\n可借鉴：长片交付先用角色表覆盖不同视角、服装和表情；不要把同一个角色写成一段描述后，让每个镜头自行重新生成。\n\n核验：核对原视频章节、工具原列和封面，未连续播放制作视频或重做项目。制作周期、返工率及大标题播放数字均为作者披露。\n\n热度：12/15 查见 YouTube 检索快照约 8.5 万播放、2 千赞（拆解视频，非两部正片合计）。\n\n## 延伸阅读（不计入案例）\n\n### 进度条的后半段，会改变人对等待时间的判断\n\nQihan Wang、Xinyue Kang、Pei-Luen Patrick Rau｜*Perception*，2026-11-10 在线发表。\n[期刊原文](https://journals.sagepub.com/doi/10.1177/03010066261503476) · [公开摘要](https://pubmed.ncbi.nlm.nih.gov/43006669/)\n\n研究用相同的 5 秒变速进度条，与时长按参与者回答自适应调整的匀速条比较，每人完成 40 次判断。公开摘要报告，匀速和加速形式被感知为较短；作者提出，人的判断可能受到末段视觉变化影响。可借鉴：同样总时长做两版，分别测“感觉等了多久”和“有没有在动”；真实进度条不要为了节奏谎报进度。仅核验期刊公开摘要和实验概述，不把结果等同于无进度呼吸卡片，也不能据此推出最佳缓动或更短的真实耗时。\n\n### 座舱助手可以主动提议，不替用户决定\n\nAstrid Marieke Rosenthal-von der Pütten、Nikolai Bock、Dimitra Theofanou-Fülbier、Sebastian Zepf｜CHI 2026。\n[会议论文](https://doi.org/10.1145/3772318.3790435) · [公开摘要](https://hcirxiv.org/2026.chi.166/)\n\n作者用温度和座椅调整的在线视频，让 1,238 人评价不同主动程度、助手外观和说话方式，共 32 种条件。摘要报告，参与者整体偏好主动但不越权、拟人程度更低的助手；先自动操作再解释，并不总能改善评价。可借鉴：保持同一张卡片外观，单独比较「建议调温 → 用户确认 → 状态变化」和「自动调温 → 告知」，区别待确认与已生效的反馈。核验范围是论文公开摘要；不是实车实验，也没有验证动画时长、驾驶安全或操作效果。\n\n### 动效交付不只给一条曲线：也要写清触发和编排\n\nBaixi Xing、Lei Shi、Mengyue Tang、Siyu Pang、Lisha Jin、Yan Shi｜*Design and Artificial Intelligence*，2026-09-24 在线发表。\n[开放原文](https://doi.org/10.1016/j.daai.2026.100086) · [图 8 和正文](https://www.sciencedirect.com/science/article/pii/S305074132600025X)\n\n综述的交付章节把“可直接播放的素材”和“需要运行时按操作重建的动画”分开。后者除了视频，还需要说明触发手势、属性起止值、时长和曲线、顺序或并发关系。应用到卡片避让时，可以在同一条规范里写清「插入后同排先让位，折行卡走单独轨迹」，并单独补一次中途再插入的验收；这一例是设计推导，不是论文测试过的效果。核对开放原文交付段落与图 8 的说明；这是综述与交付建议，不是对某种曲线或导出器的性能测量。",
+      "cases": [
+        {
+          "id": "2026-12-15-design-f328fe4c78",
+          "date": "2026-12-15",
+          "title": "See Italy｜让山地照片接住旅行入口",
+          "author": "NOOO Agency",
+          "originalDateNote": "2026-12-14 CSS Winner Star",
+          "module": "UI设计",
+          "fullText": "左下角用白色衬线大字叠在较暗山体，右上预订留在亮色胶囊，细边框不切断风景。\n\n可借鉴：摄影与点击入口分层，让按钮落在可读的背景上。\n\n核验：静图目视；未实测行程或预订。\n\n热度：12/15 核查 CSS Winner 7.5/10；系评审记录，不是观看量。",
+          "verification": "静图目视；未实测行程或预订。",
+          "limitations": "静图目视；未实测行程或预订。",
+          "heat": "12/15 核查 CSS Winner 7.5/10；系评审记录，不是观看量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://seeitalytravel.com/"
+            },
+            {
+              "label": "评审页",
+              "url": "https://www.csswinner.com/details/see-italy/19606"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-design-da2a2a38c5",
+          "date": "2026-12-15",
+          "title": "The Fold｜印刷术词汇用报纸交代来历",
+          "author": "OFF+BRAND.",
+          "originalDateNote": "2026-12-14 CSSDA WOTD；11/18 已有公开记录",
+          "module": "UI设计",
+          "fullText": "官网预览以滚筒上的纸张和大衬线刊名建立报纸语境；原作围绕 fold、leading 等来自印刷的网页用词。\n\n可借鉴：先让视觉材料说明隐喻，再用正文提供可检索的术语定义。\n\n核验：官方 OG 目视，不是页面截图，未核滚动。\n\n热度：12/15 核查 CSSDA WOTD 8.28/10；系评审记录，不是观看量。",
+          "verification": "官方 OG 目视，不是页面截图，未核滚动。",
+          "limitations": "官方 OG 目视，不是页面截图，未核滚动。",
+          "heat": "12/15 核查 CSSDA WOTD 8.28/10；系评审记录，不是观看量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://thefold.news/"
+            },
+            {
+              "label": "评审页",
+              "url": "https://www.cssdesignawards.com/sites/the-fold/50839/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-design-9d1abd4bb2",
+          "date": "2026-12-15",
+          "title": "GroundAI｜建筑摄影占舞台，工具只有一个入口",
+          "author": "Ronald Olsen / Awsmd",
+          "originalDateNote": "首发未核；2026-12-15 观察",
+          "module": "UI设计",
+          "fullText": "暖灰混凝土柱与水平顶板框住中央三行文案，白色行动按钮不与边缘导航混淆。\n\n可借鉴：用有方向性的场景框住文案；按钮保留稳定底色，避免背景变化降低辨读。\n\n核验：作者原帧目视，未核为正式产品或播放。\n\n热度：Dribbble 产品周榜可见；数量未核",
+          "verification": "作者原帧目视，未核为正式产品或播放。",
+          "limitations": "作者原帧目视，未核为正式产品或播放。",
+          "heat": "Dribbble 产品周榜可见；数量未核",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27954976-AI-SaaS-Web-Platform"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-design-dc998df3f6",
+          "date": "2026-12-15",
+          "title": "Untitled UI Account Menu｜用户菜单区分换账号和账户操作",
+          "author": "Jordan Hughes",
+          "originalDateNote": "首发未核；2026-12-15 观察（历史补录）",
+          "module": "UI设计",
+          "fullText": "悬浮菜单的上半是头像名单和选中账号，下半是资料、设置、设备管理等动作；已选账号所在行把齿轮留在右侧。\n\n可借鉴：多账号菜单把身份选择与身份操作分组，留一个明确的当前账户提示。\n\n核验：作者原图目视；导航行为未实测。\n\n热度：Dribbble 产品周榜可见；数量未核",
+          "verification": "作者原图目视；导航行为未实测。",
+          "limitations": "作者原图目视；导航行为未实测。",
+          "heat": "Dribbble 产品周榜可见；数量未核",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27412118-Account-menu-Untitled-UI"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-design-e64b8a4d43",
+          "date": "2026-12-15",
+          "title": "Frantz Lamothe Round Gallery｜把空间分区当作两组作品的导航",
+          "author": "Vanced Media / Frantz Lamothe",
+          "originalDateNote": "2026-12-14 CSS Winner SOTD；首发未核",
+          "module": "UI设计",
+          "fullText": "作者资料说明环形画廊用曲墙陈列画作，另开一道门切换到手绘夹克。\n\n可借鉴：用房间区分不同类别，进入门前应让下一空间的内容可发现。\n\n核验：作者参赛原图；未实际走完房间。\n\n热度：12/15 核查 CSS Winner 7.7/10；系评审记录，不是观看量。",
+          "verification": "作者参赛原图；未实际走完房间。",
+          "limitations": "作者参赛原图；未实际走完房间。",
+          "heat": "12/15 核查 CSS Winner 7.7/10；系评审记录，不是观看量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://frantz-lamothe.com/"
+            },
+            {
+              "label": "评审页",
+              "url": "https://www.csswinner.com/details/frantz-lamothe-the-round-gallery/19627"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-motion-b9a9ec15a9",
+          "date": "2026-12-15",
+          "title": "CMS 项目卡：照片让位给介绍",
+          "author": "Gustavio Gusto",
+          "originalDateNote": "2026-12-08",
+          "module": "UI动效",
+          "fullText": "悬停时 Brandt Kitchen 照片底边缩回，黑底说明和 Antwerp, 2025 在原卡内部显现，其他卡片不重新排布。\n\n可借鉴：上下文留在原卡，不用弹窗打断浏览。\n\n核验：云端实测悬停并查看原演示截图；未测试触屏。\n\n热度：Framer Marketplace 未见可靠公开互动量。",
+          "verification": "云端实测悬停并查看原演示截图；未测试触屏。",
+          "limitations": "云端实测悬停并查看原演示截图；未测试触屏。",
+          "heat": "Framer Marketplace 未见可靠公开互动量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/cms-hover-card/"
+            },
+            {
+              "label": "原作者可操作演示",
+              "url": "https://cms-hover-card.framer.website/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-motion-d481212837",
+          "date": "2026-12-15",
+          "title": "四张流程卡伸缩让位",
+          "author": "Studio Digital",
+          "originalDateNote": "2026-11-26",
+          "module": "UI动效",
+          "fullText": "指针移到第二步 Design 后，蓝色建筑图占主要宽度，第一步仍露脸并保留编号。\n\n可借鉴：把进度主次交给面积变化，仍为相邻步骤留定位线索。\n\n核验：云端实测从首步到第二步；没测键盘触屏。\n\n热度：Framer Marketplace 未见可靠公开互动量。",
+          "verification": "云端实测从首步到第二步；没测键盘触屏。",
+          "limitations": "云端实测从首步到第二步；没测键盘触屏。",
+          "heat": "Framer Marketplace 未见可靠公开互动量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/interactive-process/"
+            },
+            {
+              "label": "原作者可操作演示",
+              "url": "https://receptive-tetragon-845106.framer.app/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-motion-21f749cc0b",
+          "date": "2026-12-15",
+          "title": "悬停时把照片下方的说明露出来",
+          "author": "Pentaclay",
+          "originalDateNote": "2026-11-27",
+          "module": "UI动效",
+          "fullText": "首态 Electronic Door 标题和描述不可见，悬停后两者在同一张图片卡下方显现。\n\n可借鉴：次要说明可以按需揭开，主信息不要只靠 hover。\n\n核验：核对原演示悬停前后可见状态。\n\n热度：Framer Marketplace 未见可靠公开互动量。",
+          "verification": "核对原演示悬停前后可见状态。",
+          "limitations": "核对原演示悬停前后可见状态。",
+          "heat": "Framer Marketplace 未见可靠公开互动量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/hover-caption-card/"
+            },
+            {
+              "label": "原作者可操作演示",
+              "url": "https://hovercaptioncard.framer.website/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-motion-7a7ff3889c",
+          "date": "2026-12-15",
+          "title": "图廊自己动，但随时可以停",
+          "author": "felix strobel",
+          "originalDateNote": "2026-12-09",
+          "module": "UI动效",
+          "fullText": "六张有标题和行动入口的卡片共享横向图廊；点击 Pause gallery 后按钮变成 Play gallery，前后切换仍保留。\n\n可借鉴：自动移动不该抢走控制权，提供停住和手动翻页。\n\n核验：云端实测暂停按钮切换；未计量滚动速度。\n\n热度：Framer Marketplace 未见可靠公开互动量。",
+          "verification": "云端实测暂停按钮切换；未计量滚动速度。",
+          "limitations": "云端实测暂停按钮切换；未计量滚动速度。",
+          "heat": "Framer Marketplace 未见可靠公开互动量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/image-marquee-cards/"
+            },
+            {
+              "label": "原作者可操作演示",
+              "url": "https://foolish-diplodocus-710502.framer.app/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-motion-bcfa9d3b6f",
+          "date": "2026-12-15",
+          "title": "同张公告卡换内容，不搬动入口",
+          "author": "Studio Digital",
+          "originalDateNote": "2026-11-24",
+          "module": "UI动效",
+          "fullText": "从 01 Create 切到 02 Design，同一个公告卡编号更新，原有粉橙带图与新抽象图在过渡时同时可见，描述换新。\n\n可借鉴：共享外框，让视线留在可对比的内容区。\n\n核验：云端实测点击、双图过渡和选中状态。\n\n热度：Framer Marketplace 未见可靠公开互动量。",
+          "verification": "云端实测点击、双图过渡和选中状态。",
+          "limitations": "云端实测点击、双图过渡和选中状态。",
+          "heat": "Framer Marketplace 未见可靠公开互动量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/image-announcement/"
+            },
+            {
+              "label": "原作者可操作演示",
+              "url": "https://encouraging-trip-957935.framer.app/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-motion-b31e426321",
+          "date": "2026-12-15",
+          "title": "悬停切换流程图，主图有交叠",
+          "author": "felix strobel",
+          "originalDateNote": "2026-11-21",
+          "module": "UI动效",
+          "fullText": "移到 Make it yours 时，预览从 STEP 01 更新为 02；过渡中两张图同处预览区，标题和导航位置不变。\n\n可借鉴：一个步骤只更新大图和步骤提示，不用整屏切换。\n\n核验：云端悬停实测和两张图同时存在的过渡；未量化拖影强度。\n\n热度：Framer Marketplace 未见可靠公开互动量。",
+          "verification": "云端悬停实测和两张图同时存在的过渡；未量化拖影强度。",
+          "limitations": "云端悬停实测和两张图同时存在的过渡；未量化拖影强度。",
+          "heat": "Framer Marketplace 未见可靠公开互动量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/motion-smear-cards/"
+            },
+            {
+              "label": "原作者可操作演示",
+              "url": "https://graceful-yards-020569.framer.app/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-motion-3963932223",
+          "date": "2026-12-15",
+          "title": "Magnetic Button：光标靠边，按钮被轻轻牵过去",
+          "author": "vora-aryan / Prestige UI",
+          "originalDateNote": "2026-12-11（21st 登记）",
+          "module": "UI动效",
+          "fullText": "指针靠近按钮右边缘时，按钮整体随它向右移动；移出后回到原位，按钮宽度不跟着变化。\n\n可借鉴：保持外层占位，先确认光标离开时会回位，再调整跟随幅度，避免按钮在指针下滑走。\n\n核验：云浏览器实时核对，x 707.75→733.26→707.66 px，宽约 161.48 px 不变；未测触屏或减少动态效果。\n\n热度：21st 页面计数显示 2（12/15，未确认计数口径，不当播放量）。",
+          "verification": "云浏览器实时核对，x 707.75→733.26→707.66 px，宽约 161.48 px 不变；未测触屏或减少动态效果。",
+          "limitations": "云浏览器实时核对，x 707.75→733.26→707.66 px，宽约 161.48 px 不变；未测触屏或减少动态效果。",
+          "heat": "21st 页面计数显示 2（12/15，未确认计数口径，不当播放量）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://prestigeui.com/components/magnetic-button"
+            },
+            {
+              "label": "延伸链接",
+              "url": "https://dev.21st.dev/@vora-aryan/components/prestige-magnetic-button"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-motion-a7fee1e7ab",
+          "date": "2026-12-15",
+          "title": "Rive AI 助手：一个摇杆带动头和肩",
+          "author": "Alan（@alanomrv）",
+          "originalDateNote": "2026-12-08（原帖）",
+          "module": "UI动效",
+          "fullText": "浅底上发光半身保持同一构图，头部侧转带着肩线轻微变化；后段近景出现眨眼。作者说明 3D 感头部和 2D 身体由同一摇杆驱动。\n\n可借鉴：让两层共享同一个方向信号，身体幅度小于头部；先检查眼睛是否仍能传达注意方向，再加发光。\n\n核验：作者署名录屏的镜像 12.45 秒，抽 6 帧；没有实际拖动摇杆，也不是量产助手。\n\n热度：公开播放／点赞量未独立核实。",
+          "verification": "作者署名录屏的镜像 12.45 秒，抽 6 帧；没有实际拖动摇杆，也不是量产助手。",
+          "limitations": "作者署名录屏的镜像 12.45 秒，抽 6 帧；没有实际拖动摇杆，也不是量产助手。",
+          "heat": "公开播放／点赞量未独立核实。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/alanomrv/status/2130294575193641092"
+            },
+            {
+              "label": "延伸链接",
+              "url": "https://memorabl.es/work/ai-assistant-character"
+            },
+            {
+              "label": "署名录像备份",
+              "url": "https://media.memorabl.es/works/ai-assistant-character-1600.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-motion-97f156f75b",
+          "date": "2026-12-15",
+          "title": "Scrolling Curtain：滚轮把图库拉出布幔曲线",
+          "author": "Corentin Bernadou（@CorentinBerndu）",
+          "originalDateNote": "2026-12-11（原帖）",
+          "module": "UI动效",
+          "fullText": "左右两列照片像布片起伏，边缘时弯时直；中间数字换到 042、046、050，保持一个不易丢失的阅读区。\n\n可借鉴：把物理变形留在图像层，页序或定位标记继续平直，滚快也看得清。\n\n核验：抽查对应作品 7 秒录屏的 6 帧；未亲测滚轮、设备流畅度或内部参数。是弯曲图墙，不是已收录的同作者折扇图库。\n\n热度：公开播放／点赞量未独立核实。",
+          "verification": "抽查对应作品 7 秒录屏的 6 帧；未亲测滚轮、设备流畅度或内部参数。是弯曲图墙，不是已收录的同作者折扇图库。",
+          "limitations": "抽查对应作品 7 秒录屏的 6 帧；未亲测滚轮、设备流畅度或内部参数。是弯曲图墙，不是已收录的同作者折扇图库。",
+          "heat": "公开播放／点赞量未独立核实。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/CorentinBerndu/status/2131332460000550926"
+            },
+            {
+              "label": "延伸链接",
+              "url": "https://memorabl.es/work/scrolling-curtain-explorations"
+            },
+            {
+              "label": "署名录像备份",
+              "url": "https://media.memorabl.es/works/obj-04a92-scrolling-curtain-explorations-1146.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-motion-1e18e5d5ae",
+          "date": "2026-12-15",
+          "title": "Good Air：手指拖时间，天空和温度跟着换",
+          "author": "Nihal Singh（@nihalnova）",
+          "originalDateNote": "2026-06-16（原帖 ID；历史回看）",
+          "module": "UI动效",
+          "fullText": "在实机演示里拖动底部时间轴，同一屏上蓝色日间、昏暗和暖红天空依次变换，温度也随时间改写，底部控制留在原位。\n\n可借鉴：让背景氛围和明确数值由同一个时间值驱动，而不是用独立的装饰动画给出第二时间线。\n\n核验：核对作者署名的实拍镜像 11.60 秒 6 帧（约 3.94 秒 36°，8.12 秒 27°）；未确认天气数据源或 App 发行状态。\n\n热度：公开播放／点赞量未独立核实。",
+          "verification": "核对作者署名的实拍镜像 11.60 秒 6 帧（约 3.94 秒 36°，8.12 秒 27°）；未确认天气数据源或 App 发行状态。",
+          "limitations": "核对作者署名的实拍镜像 11.60 秒 6 帧（约 3.94 秒 36°，8.12 秒 27°）；未确认天气数据源或 App 发行状态。",
+          "heat": "公开播放／点赞量未独立核实。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/nihalnova/status/2066729231061844135"
+            },
+            {
+              "label": "延伸链接",
+              "url": "https://memorabl.es/work/good-air-weather-timeline"
+            },
+            {
+              "label": "署名录像备份",
+              "url": "https://media.memorabl.es/works/good-air-weather-timeline-1584.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-motion-b2532831b6",
+          "date": "2026-12-15",
+          "title": "Shader Trapped in a Box：移动把手，连等高线也跟着变",
+          "author": "Nico Frey（@nicofrey）",
+          "originalDateNote": "2026-12-03（原帖）",
+          "module": "UI动效",
+          "fullText": "红色线框在旋转后沿一个方向拉伸，轮廓与内部的弧线一起调整；边缘黑色控制点旁数值同时改变。\n\n可借鉴：参数调整让数值、控制点和形态共享反馈；让人能分清是在转视角，还是实际改尺寸。\n\n核验：核对署名原片镜像 13.24 秒 6 帧；数值和变形可见，没实拖或验证 shader 算法。\n\n热度：公开播放／点赞量未独立核实。",
+          "verification": "核对署名原片镜像 13.24 秒 6 帧；数值和变形可见，没实拖或验证 shader 算法。",
+          "limitations": "核对署名原片镜像 13.24 秒 6 帧；数值和变形可见，没实拖或验证 shader 算法。",
+          "heat": "公开播放／点赞量未独立核实。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/nicofrey/status/2128561242818371786"
+            },
+            {
+              "label": "延伸链接",
+              "url": "https://memorabl.es/work/shader-trapped-in-a-box"
+            },
+            {
+              "label": "署名录像备份",
+              "url": "https://media.memorabl.es/works/shader-trapped-in-a-box-1380.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-play-869b6224db",
+          "date": "2026-12-15",
+          "title": "Garden Shift: Seed Tray｜一整排绕回外框另一侧",
+          "author": "zoeluo0613",
+          "originalDateNote": "2026-12-14",
+          "module": "趣味交互",
+          "fullText": "不是钻空格，而是整排或整列移位，末端块从对侧回到同一矩形棋盘。\n\n可借鉴：可借用不改变外围占位的循环序列，但本例是点击步进，不是连续顺时针动画。\n\n核验：实测首行 3/1/4→4/3/1，Moves 0→1，Undo 回到 0。作者披露 AI 辅助代码、图形及文字。\n\n热度：作者发布帖 7 次浏览，非实际试玩",
+          "verification": "实测首行 3/1/4→4/3/1，Moves 0→1，Undo 回到 0。作者披露 AI 辅助代码、图形及文字。",
+          "limitations": "实测首行 3/1/4→4/3/1，Moves 0→1，Undo 回到 0。作者披露 AI 辅助代码、图形及文字。",
+          "heat": "作者发布帖 7 次浏览，非实际试玩",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://zoeluo0613.itch.io/garden-shift-seed-tray"
+            },
+            {
+              "label": "作者发布说明",
+              "url": "https://itch.io/t/7736998/garden-shift-seed-tray-three-free-wrap-puzzles-in-your-browser"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-play-732ea0c077",
+          "date": "2026-12-15",
+          "title": "Clockwork Republic｜规则和结果摆在同一时间轴",
+          "author": "PAY",
+          "originalDateNote": "2026-12-14（作者发布帖）",
+          "module": "趣味交互",
+          "fullText": "把 IF/THEN 法条编辑器和居民轨迹放在同一画布旁，让用户可以核对规则与即时后果。\n\n可借鉴：适合参考规则编辑器的分屏，轨迹和结果不用跳转到另一页。\n\n核验：实测从入口打开 First Law 首案，初始法规为空、时间轴和各居民结果可见；未独立完成法条判定。\n\n热度：作者发布帖 3 次浏览，非实际试玩",
+          "verification": "实测从入口打开 First Law 首案，初始法规为空、时间轴和各居民结果可见；未独立完成法条判定。",
+          "limitations": "实测从入口打开 First Law 首案，初始法规为空、时间轴和各居民结果可见；未独立完成法条判定。",
+          "heat": "作者发布帖 3 次浏览，非实际试玩",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://pay-k.itch.io/clockwork-republic"
+            },
+            {
+              "label": "作者发布说明",
+              "url": "https://itch.io/t/7739960/clockwork-republic-a-deduction-puzzle-where-you-write-the-law-and-the-thief-reads-it"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-play-7914969b51",
+          "date": "2026-12-15",
+          "title": "swing city｜让下坠和摆荡有真实空间参照",
+          "author": "Jake Fitzgerald",
+          "originalDateNote": "2026-12-13",
+          "module": "趣味交互",
+          "fullText": "摆荡角色始终位于画面的相对稳定位置，桥梁和楼群快速掠过承担速度感。\n\n可借鉴：把速度交给环境和视差，保留主角及计时作为稳定锚点。\n\n核验：实看 Codrops 6 秒预览，约 2 秒可见角色与河桥、计时和检查点提示。未实测原作输入。\n\n热度：未核实公开观看／试玩数",
+          "verification": "实看 Codrops 6 秒预览，约 2 秒可见角色与河桥、计时和检查点提示。未实测原作输入。",
+          "limitations": "实看 Codrops 6 秒预览，约 2 秒可见角色与河桥、计时和检查点提示。未实测原作输入。",
+          "heat": "未核实公开观看／试玩数",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://swing.earthtojake.com/"
+            },
+            {
+              "label": "Codrops 原作品预览录像",
+              "url": "https://tympanus.net/codrops/wp-content/uploads/2026/12/SwingCity_800x600.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-play-bce55e077a",
+          "date": "2026-12-15",
+          "title": "Cloud Lab｜把云切开再看里面的光",
+          "author": "Lovis Odin",
+          "originalDateNote": "2026-12-12",
+          "module": "趣味交互",
+          "fullText": "作者演示将云作为可移动视点与光照的体积对象；原片可见云层迎光边缘与受光层次。\n\n可借鉴：光效调校可以把主体、视角和光向拆开，只变动一个维度来对照。\n\n核验：核过 800px 录像，未实测作者说明的切面、移太阳或飞行。作者公开注明 GPT-6.3 Astra。\n\n热度：未核实公开观看／试玩数",
+          "verification": "核过 800px 录像，未实测作者说明的切面、移太阳或飞行。作者公开注明 GPT-6.3 Astra。",
+          "limitations": "核过 800px 录像，未实测作者说明的切面、移太阳或飞行。作者公开注明 GPT-6.3 Astra。",
+          "heat": "未核实公开观看／试玩数",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://cloud-lab-lovis.vercel.app/"
+            },
+            {
+              "label": "Codrops 原作品预览录像",
+              "url": "https://tympanus.net/codrops/wp-content/uploads/2026/12/CloudLab_800x600.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-play-8682876677",
+          "date": "2026-12-15",
+          "title": "Hive｜用发光泡囊带出空间纵深",
+          "author": "Yuri Artiukh",
+          "originalDateNote": "2026-12-11（Codrops 收录）",
+          "module": "趣味交互",
+          "fullText": "发光囊体和弧形丝状结构分层出现，前景近光与洞壁暗部拉出深度。\n\n可借鉴：同一种发光形可以重复，但改变前后距离与明暗，让循环场景不像平贴图。\n\n核验：核过 Codrops 6 秒录像及约 2 秒画面，未实测原站交互。\n\n热度：未核实公开观看／试玩数",
+          "verification": "核过 Codrops 6 秒录像及约 2 秒画面，未实测原站交互。",
+          "limitations": "核过 Codrops 6 秒录像及约 2 秒画面，未实测原站交互。",
+          "heat": "未核实公开观看／试玩数",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://akella.github.io/codevember-2026/28/"
+            },
+            {
+              "label": "Codrops 原作品预览录像",
+              "url": "https://tympanus.net/codrops/wp-content/uploads/2026/12/CodevemberHiveAkella_800x600.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-promo-5a035f219c",
+          "date": "2026-12-15",
+          "title": "Ageospatial｜同一座桥，从实景切到风险模型",
+          "author": "Ageospatial",
+          "originalDateNote": "2026-12（12/14 前公开）",
+          "module": "AI产品宣传",
+          "fullText": "0:07 建筑点云；0:12 切到俯视底图；0:25 在绿色地块上标出风险点；0:33 同一座桥出现实景与点云分界；0:52 HUD 读出桥梁数据。\n\n可借鉴：用同一对象做视觉锚点，在建筑实景、点云、数据面板之间切换。\n\n核验：公开品牌原片多帧核验；封面为 43 秒；未实际操作产品。\n\n热度：12/14 Launchscene：YouTube 2 次观看；只作画面参考",
+          "verification": "公开品牌原片多帧核验；封面为 43 秒；未实际操作产品。",
+          "limitations": "公开品牌原片多帧核验；封面为 43 秒；未实际操作产品。",
+          "heat": "12/14 Launchscene：YouTube 2 次观看；只作画面参考",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=9Sq_PFzAVcw"
+            },
+            {
+              "label": "原片播放备份",
+              "url": "https://cdn.launchscene.app/ageospatial-physical-world-intelligence/source.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-promo-bed6fce100",
+          "date": "2026-12-15",
+          "title": "Dola｜把并行 Agent 进度接到一份汇报",
+          "author": "BytePlus",
+          "originalDateNote": "2026-12-14（品牌发布日）",
+          "module": "AI产品宣传",
+          "fullText": "0:02 紫色角色打开笔记本；0:12 请求条给出任务；0:25 显示多个 Agent 的并行状态；0:33 切到季度汇报；0:52 至 1:05 从香水素材接到 Seedance 成品画面。\n\n可借鉴：不做一个泛用的加载条，先给每个任务独立状态，再用最终可交付物收尾。\n\n核验：公开品牌原片多帧核验；封面为 25 秒；未实际操作产品。\n\n热度：12/14 Launchscene：YouTube 约6200观看",
+          "verification": "公开品牌原片多帧核验；封面为 25 秒；未实际操作产品。",
+          "limitations": "公开品牌原片多帧核验；封面为 25 秒；未实际操作产品。",
+          "heat": "12/14 Launchscene：YouTube 约6200观看",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=0DN-vbBgjkY"
+            },
+            {
+              "label": "原片播放备份",
+              "url": "https://cdn.launchscene.app/byteplus-dola-your-ai-for-work/source.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-promo-dcbda3cba5",
+          "date": "2026-12-15",
+          "title": "Boreal-H3｜从平铺商品图匹配到广告镜头",
+          "author": "Creatify AI",
+          "originalDateNote": "2026-12（12/14 前公开）",
+          "module": "AI产品宣传",
+          "fullText": "0:02 开阔水面；0:07 红车跟拍带出型号；0:12 左右并放平铺商品图和同色服装镜头；0:18 与 0:25 以标题框配成品场景。\n\n可借鉴：模型参数不抢镜，靠参考物颜色和轮廓做匹配剪辑，一眼看出成品沿用了什么。\n\n核验：公开品牌原片多帧核验；封面为 12 秒；未实际操作产品。为宣传演绎，未验证任务真实性或性能。\n\n热度：12/14 Launchscene：YouTube 26 次观看",
+          "verification": "公开品牌原片多帧核验；封面为 12 秒；未实际操作产品。为宣传演绎，未验证任务真实性或性能。",
+          "limitations": "公开品牌原片多帧核验；封面为 12 秒；未实际操作产品。为宣传演绎，未验证任务真实性或性能。",
+          "heat": "12/14 Launchscene：YouTube 26 次观看",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=L5wAiGUrLdY"
+            },
+            {
+              "label": "原片播放备份",
+              "url": "https://cdn.launchscene.app/creatify-ai-boreal-h3-a-video-model-built-for-ads/source.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-promo-fe16bdc3b8",
+          "date": "2026-12-15",
+          "title": "Gemini Agent｜状态胶囊不动，任务图标换上来",
+          "author": "Google Gemini",
+          "originalDateNote": "2026-12-14（原帖 UTC；北京时间 12/15）",
+          "module": "AI产品宣传",
+          "fullText": "0:02 发光星标和 起步提示；0:05 换飞机和查机票；0:08 换彩色地图图钉；0:11 回到 Done!；后段用绿色图标、日历、Gmail 延续处理状态。\n\n可借鉴：把状态胶囊固定在同一视觉位置，上方只切换和任务对应的符号。\n\n核验：公开品牌原片多帧核验；封面为 08 秒；未实际操作产品。为宣传演绎，未验证任务真实性或性能。\n\n热度：12/14 What Ships：X 约103.8万观看",
+          "verification": "公开品牌原片多帧核验；封面为 08 秒；未实际操作产品。为宣传演绎，未验证任务真实性或性能。",
+          "limitations": "公开品牌原片多帧核验；封面为 08 秒；未实际操作产品。为宣传演绎，未验证任务真实性或性能。",
+          "heat": "12/14 What Ships：X 约103.8万观看",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/GeminiApp/status/2132521556450701476"
+            },
+            {
+              "label": "原片播放备份",
+              "url": "https://proxy.whatships.com/?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2132512545579884544%2Fvid%2Favc1%2F1080x1080%2FO9AZat-M9Y40jFYn.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-promo-c908a64c86",
+          "date": "2026-12-15",
+          "title": "Krea API｜像在编辑器里切换不同模型",
+          "author": "Krea",
+          "originalDateNote": "2026-12-14（原帖 UTC；北京时间 12/15）",
+          "module": "AI产品宣传",
+          "fullText": "0:02 多个模型样片在白底分层；0:08 Seedance 2.5 样片贴价格牌；0:11 Nano Banana 3 样片倾斜换位；0:14 Krea 3 样片保留蓝色选框，0:18 转入提示词。\n\n可借鉴：用同一种选框和卡片反复定位当前样片；切片可以活跃，信息锚点不要跟着乱跑。\n\n核验：公开品牌原片多帧核验；封面为 11 秒；未实际操作产品。\n\n热度：12/14 What Ships：X 约13.4万观看",
+          "verification": "公开品牌原片多帧核验；封面为 11 秒；未实际操作产品。",
+          "limitations": "公开品牌原片多帧核验；封面为 11 秒；未实际操作产品。",
+          "heat": "12/14 What Ships：X 约13.4万观看",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/krea_ai/status/2132517238812844488"
+            },
+            {
+              "label": "原片播放备份",
+              "url": "https://proxy.whatships.com/?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2132515651281420288%2Fvid%2Favc1%2F2560x1440%2FuOAv0aqIeebCU4wY.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-promo-52528391b1",
+          "date": "2026-12-15",
+          "title": "Timon Mail｜权限卡之后，才让角色被邮件唤醒",
+          "author": "Timon",
+          "originalDateNote": "2026-12-14（北京时间）",
+          "module": "AI产品宣传",
+          "fullText": "0:05 邮件卡浮上舞台；0:11 角色旁加入笔记本收件箱；0:14 逐邮箱权限矩阵；0:18 信封发光；0:23 新邮件状态横过角色，0:27 信封遮罩成为草稿提示。\n\n可借鉴：先交代权限再演出自动动作；让同一只信封串起收到、唤醒、起草三步。\n\n核验：公开品牌原片多帧核验；封面为 23 秒；未实际操作产品。为宣传演绎，未验证任务真实性或性能。\n\n热度：12/14 What Ships：X 约5192观看",
+          "verification": "公开品牌原片多帧核验；封面为 23 秒；未实际操作产品。为宣传演绎，未验证任务真实性或性能。",
+          "limitations": "公开品牌原片多帧核验；封面为 23 秒；未实际操作产品。为宣传演绎，未验证任务真实性或性能。",
+          "heat": "12/14 What Ships：X 约5192观看",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/ai_timon/status/2132455242205663317"
+            },
+            {
+              "label": "原片播放备份",
+              "url": "https://proxy.whatships.com/?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2132449899643879424%2Fvid%2Favc1%2F1920x1080%2FjGixxzFXc52fmXc2.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-produce-da3f12a86e",
+          "date": "2026-12-15",
+          "title": "The Keeper｜手摇与灯转卡不上，就把同一个动作拆成补镜",
+          "author": "Ravi Parikh / Voyager",
+          "originalDateNote": "2026-12-10（作者制作记录）",
+          "module": "AI制作动画",
+          "fullText": "灯塔短片从阴冷的海岸、旋梯和室内检查进入玻璃透镜点亮的暖色画面。作者先排镜头与角色，Nano Banana Pro / 2 做分镜及参考；Kling 4 Flash 做无声镜头，Seedance 2.5 生成 Mara 的带声片段，Eleven v3 与 sync-3 用于 Elias，最后手动挑选剪辑并用 FFmpeg 合成。\n\n可借鉴：手摇镜头只保留满意的 2.5 秒，再单独补手部转动和透镜运转。不必让同一个生成镜头解决所有动作衔接。\n\n核验：核对作者的镜头表及官方约 63 秒视频的多处抽帧；未验证完整对白节奏或复现项目。\n\n热度：12/15 未见公开播放量；作者披露的生成费用不是总制作成本。",
+          "verification": "核对作者的镜头表及官方约 63 秒视频的多处抽帧；未验证完整对白节奏或复现项目。",
+          "limitations": "核对作者的镜头表及官方约 63 秒视频的多处抽帧；未验证完整对白节奏或复现项目。",
+          "heat": "12/15 未见公开播放量；作者披露的生成费用不是总制作成本。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://voyager.so/blog/how-to-make-an-ai-short-film"
+            },
+            {
+              "label": "作者正片",
+              "url": "https://cdn.moda.app/voyager/blog/how-to-make-an-ai-short-film/the-keeper-80b9c1947d7ec3a6.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-produce-1b95cfcea8",
+          "date": "2026-12-15",
+          "title": "LOLLIPOP｜先锁住机器人的磨损和灯眼，再做 70 个镜头",
+          "author": "Serhii Dovhyi",
+          "originalDateNote": "2026-12-12（制作拆解）；正片首发日未核",
+          "module": "AI制作动画",
+          "fullText": "预告从带蓝色机械光圈的人眼切到磨损的黄色机器人，再到孩子和巨型机器人同框。作者先锁 12 组参考，Nano Banana Pro 出静帧，Seedance 2.0 出视频，ElevenLabs 参与声音；人做故事、美术、逐镜提示和剪辑，从 82 次生成选编成 70 个镜头。\n\n可借鉴：把角色的轮廓、材质磨损、灯眼这几个识别点固定成多角度参考，再把动作及镜头变化留给单镜头生成。\n\n核验：核对作者拆解及 26.8 秒原预告多帧；未看完约 15:45 的正片。\n\n热度：12/15 Contra 拆解观察 9 浏览，非正片播放量。",
+          "verification": "核对作者拆解及 26.8 秒原预告多帧；未看完约 15:45 的正片。",
+          "limitations": "核对作者拆解及 26.8 秒原预告多帧；未看完约 15:45 的正片。",
+          "heat": "12/15 Contra 拆解观察 9 浏览，非正片播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=P5E1Y7U6Uq0"
+            },
+            {
+              "label": "作者制作拆解",
+              "url": "https://contra.com/p/LvqNLY2U-lollipop-ai-short-film-art-direction-and-production-pipeline"
+            },
+            {
+              "label": "26.8 秒预告",
+              "url": "https://media.contra.com/video/upload/fl_progressive/q_auto:best,w_1500/mcacwdudvtsow8dueahn.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-produce-bc49c667c3",
+          "date": "2026-12-15",
+          "title": "Good Luck, Son｜门外的人太大，就把前景和远景分开做",
+          "author": "Sawyer Croft",
+          "originalDateNote": "2026-12-13（作者拆解）；正片首发日未核",
+          "module": "AI制作动画",
+          "fullText": "作者在约 2:30 的推门镜头遇到远处人物被生得像在门口的问题。他在本机 ComfyUI 以 MiniMax H3 生成带绿幕的开门前景和独立的巷道远景，灰底角色参考用来保持外观；人工用 OpenCV 抠门、跟位移和移焦，FFmpeg 做后期，歌曲用 Suno。\n\n可借鉴：先画出门槛线、远处人物的占画面比例和显焦时刻；由合成锁定这些关系，不靠重抽一条镜头碰运气。\n\n核验：目视作者 MV 封面，核对作者文字拆解；正片未连续播放，未独立确认约 2:30 的画面。\n\n热度：12/15 未核验可靠播放量。",
+          "verification": "目视作者 MV 封面，核对作者文字拆解；正片未连续播放，未独立确认约 2:30 的画面。",
+          "limitations": "目视作者 MV 封面，核对作者文字拆解；正片未连续播放，未独立确认约 2:30 的画面。",
+          "heat": "12/15 未核验可靠播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=vx_Oh8pUHj4"
+            },
+            {
+              "label": "作者讲门框合成",
+              "url": "https://www.reddit.com/r/comfyui/comments/1yjkhc9/comfyui_cut_how_we_made_two_people_look_farther/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-produce-24cea73141",
+          "date": "2026-12-15",
+          "title": "The Dancing Plague｜让踩踏动作在贴地机位里讲故事",
+          "author": "David Gidali",
+          "originalDateNote": "2026-08-19（Vimeo 原片上传；旧作）",
+          "module": "AI制作动画",
+          "fullText": "概念片封面把脚和泥地放在近处，围观者留在更远的模糊层；人物状态不靠脸部特写传达。作者说明该片在 Spielboard 制作，列出 Seedance 2.0、Kling 3.0、Nano Banana、GPT-2，没有公开各镜用哪个工具。\n\n可借鉴：给脚步密集的段落安排一张低机位板，先锁落脚点、前后景和地面反光，再决定是否需要切回表情。\n\n核验：核对原作 oEmbed 与封面静帧；115 秒动态未核验，归为成片构图参考，不写逐镜流程。\n\n热度：12/15 未见可靠公开播放量。",
+          "verification": "核对原作 oEmbed 与封面静帧；115 秒动态未核验，归为成片构图参考，不写逐镜流程。",
+          "limitations": "核对原作 oEmbed 与封面静帧；115 秒动态未核验，归为成片构图参考，不写逐镜流程。",
+          "heat": "12/15 未见可靠公开播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://vimeo.com/1219462031"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-produce-3cd4e3fcda",
+          "date": "2026-12-15",
+          "title": "Lume Media｜长片的一致性问题，先在角色表里解决",
+          "author": "Lume Media",
+          "originalDateNote": "2026-11-24（制作拆解）",
+          "module": "AI制作动画",
+          "fullText": "作者在章节里把故事、角色表、Claude 协作、Seedance 2.5 视频、对白及 Premiere 编辑分开。作者称一部长片用上百张角色表，Google Flow / Nano Banana 帮助做参考，团队仍逐镜审核与退回重做。\n\n可借鉴：长片交付先用角色表覆盖不同视角、服装和表情；不要把同一个角色写成一段描述后，让每个镜头自行重新生成。\n\n核验：核对原视频章节、工具原列和封面，未连续播放制作视频或重做项目。制作周期、返工率及大标题播放数字均为作者披露。\n\n热度：12/15 查见 YouTube 检索快照约 8.5 万播放、2 千赞（拆解视频，非两部正片合计）。",
+          "verification": "核对原视频章节、工具原列和封面，未连续播放制作视频或重做项目。制作周期、返工率及大标题播放数字均为作者披露。",
+          "limitations": "核对原视频章节、工具原列和封面，未连续播放制作视频或重做项目。制作周期、返工率及大标题播放数字均为作者披露。",
+          "heat": "12/15 查见 YouTube 检索快照约 8.5 万播放、2 千赞（拆解视频，非两部正片合计）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=KqRQEx8jbq4"
+            },
+            {
+              "label": "跳到角色表章节",
+              "url": "https://www.youtube.com/watch?v=KqRQEx8jbq4&t=225s"
+            },
+            {
+              "label": "工作室作品索引",
+              "url": "https://lume-studio.ai/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "title": "12月14日｜动效设计精选",
