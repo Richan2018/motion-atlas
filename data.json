@@ -1,6 +1,6 @@
 {
   "title": "UI 与动效设计精选",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "modules": [
     "UI设计",
     "UI动效",
@@ -10,6 +10,549 @@
   ],
   "archiveNote": "按原交付日期保存；原作发布日与热度观察日见各案例。历史收录保留当时数量，不用重复案例补足新配额。",
   "days": [
+    {
+      "date": "2026-12-16",
+      "title": "12月16日｜动效设计精选",
+      "fullText": "# 12月16日｜动效设计精选\n\n共 26 个案例；UI设计 5、UI动效 8、趣味交互 4、AI产品宣传 5、AI制作动画 4。另有 3 篇延伸阅读。未达目标的栏目按实际核验数量列出。\n\n## UI设计\n\n### Shah Studios：大字锚定空间导航\n\nPriyam Shah｜12/15 CSS Winner 当日站点\n[查看原作](https://shahstudios.xyz/) · [演示／来源](https://www.csswinner.com/details/shah-studios/19630)\n\n大字作为 WebGL 场景中的稳定坐标，让空间探索不至于丢失品牌入口。\n\n核验：原站和作者提报已核；未实测导航手势。\n\n热度：CSS Winner 7.8，3 票（12/16），非播放量。\n\n### Stratejinji：业务卡片正反面分工\n\nALL-IN CO. LTD.｜12/15 CSS Winner 提名\n[查看原作](https://allhero.co.jp/consulting-lp/) · [演示／来源](https://www.csswinner.com/details/stratejinji/19655)\n\n正面用三个英文分类给浏览者位置感，详情面再解释服务。卡片翻转没有必要改变分类的视觉层级。\n\n核验：已核原站两套卡片文案，翻面来自作者提报，未实测。\n\n热度：CSS Winner 1 票（12/16）。\n\n### 库存管理：先指出今天要补哪些货\n\nU1CORE｜首发未核；12/16 Dribbble 榜单观察\n[查看原作](https://dribbble.com/shots/27980339-Inventory-Management-Platform-Stock-Restock-Suppliers)\n\n库存和需求同轴，缺货单独标红；补货建议和在途单放在同一任务视野里。\n\n核验：作者原作及封面来源已核，未实测软件。\n\n热度：Dribbble 约 13.9k 浏览（12/16）。\n\n### 卫星任务面板：用统一空间线索切换观察尺度\n\nGeorge Railean｜首发未核；12/16 Dribbble 榜单观察\n[查看原作](https://dribbble.com/shots/27977066-Satellite-Tasking-and-Earth-Observation-Dashboard-Design)\n\n用地图中的共同对象串起单星任务和星座总览，概览与详情不用各造一套位置语义。\n\n核验：作者标为概念；未完整播放动效。\n\n热度：Dribbble 约 11.5k 浏览（12/16）。\n\n### Nexus Securities：把交易入口和资讯分开\n\nBlackform Digital｜12/15 CSS Winner 提名\n[查看原作](https://nslbd.com/) · [演示／来源](https://www.csswinner.com/details/nexus-securities-ltd/19653)\n\n让券商服务入口有固定层级，资讯内容自己延伸；首屏不用堆满金融操作，先让访客分得清去哪。\n\n核验：原站文本及提报已核，未登入实测。\n\n热度：CSS Winner 29 票（12/16）。\n\n## UI动效\n\n### Cloth Flex：滚动越快，相纸边越弯\n\nKen Studio｜12/15 Framer 发布\n[查看原作](https://www.framer.com/marketplace/components/cloth-flex/) · [演示／来源](https://clothflex.framer.website/)\n\n滚动速度控制边缘卷曲，按压则是局部下陷。只想要内容形变时，可把 Hover Edge Flex 设为 0 固定边缘。\n\n核验：云浏览器实际点击放大按钮，确认显示关闭控件；卷曲、材料参数来自作者演示说明，未定量测试。\n\n热度：未见可靠公开热度。\n\n### Dot Matrix Tabs：控件不挪，点阵转态\n\nStudio Digital｜12/15 Framer 发布\n[查看原作](https://www.framer.com/marketplace/components/dot-matrix-tabs/) · [演示／来源](https://fun-products-410683.framer.app/)\n\n标签位置不变，点阵、颜色和同一槽位的说明一起更新。可借来做不依赖大位移的状态反馈。\n\n核验：作者公开演示和封面来源；未实测键盘及 Reduced Motion。\n\n热度：未见可靠公开热度。\n\n### Terra Globe Hero：接管自动巡游\n\nMamuka Tchiladze / OrbitX｜12/15 Framer 发布\n[查看原作](https://www.framer.com/marketplace/components/terra-globe-hero/) · [演示／来源](https://globehero.framer.website/)\n\n地球既可自动巡游，也可拖拽；区域数据贴着热点出现。人接管时暂停自动镜头，比两个运动输入互相抢夺更清楚。\n\n核验：机制来自作者示例与说明，未实测惯性。\n\n热度：未见可靠公开热度。\n\n### Exploading Card：盒子吐出的卡片继续可操作\n\n8AM｜12/15 Framer 发布\n[查看原作](https://www.framer.com/marketplace/components/exploading-card/) · [演示／来源](https://exploading-card.framer.website/)\n\n盒盖开启后，人物卡错峰出现并进入弧线轨道；入场用的卡片就是后来可拖、可聚焦的卡片。\n\n核验：公开作者预览与说明，未实测拖拽。\n\n热度：未见可靠公开热度。\n\n### Glass Pixel Mosaic：玻璃格不挪，光在内部走\n\nAmeva｜12/15 Framer 发布\n[查看原作](https://www.framer.com/marketplace/components/glass-pixel-mosaic/) · [演示／来源](https://quick-types-848390.framer.app/)\n\n固定格阵里，指针速度联动折射、色散和光尾。适合保留方块负形，又让互动有连续的速度感。\n\n核验：作者演示及说明，未实测触屏和轨迹延迟。\n\n热度：未见可靠公开热度。\n\n### Parallax Diorama：一个相框，滑动穿过景深\n\nFrame Native｜12/15 Framer 发布\n[查看原作](https://www.framer.com/marketplace/components/parallax-diorama/) · [演示／来源](https://parallax-diorama.framer.website/)\n\n不同景片装进固定相框，毛玻璃滑块控制观看进度。让场景在容器里变，不用整张图换页。\n\n核验：作者页面和预览帧链接已核，未实测滑块。\n\n热度：未见可靠公开热度。\n\n### Glide Form：让步骤变了，但方向不乱\n\nReveera Studio｜12/15 Framer 发布\n[查看原作](https://www.framer.com/marketplace/components/glide-form/) · [演示／来源](https://shy-assumptions-658869.framer.app/)\n\n表单内容分步滑动，进度留在固定区；条件步骤为空时跳过，审阅页可逐项回到答案。借鉴其稳定的进度锚，不让页面位移承担逻辑。\n\n核验：作者说明和原预览帧已核；未提交表单。\n\n热度：未见可靠公开热度。\n\n### BlurWords：每个词单独从虚到实\n\nHalfmark｜12/15 Framer 发布\n[查看原作](https://www.framer.com/marketplace/components/blurwords/) · [演示／来源](https://alert-guests-863146.framer.app/)\n\n文字版面先稳定，逐词清晰而不是全句位移；作者的简化动效模式直接显示清晰句子，可借来控制长标题的登场噪音。\n\n核验：作者说明与原作画面已核；未测系统简化动效。\n\n热度：未见可靠公开热度。\n\n## 趣味交互\n\n### Dissolve：粒子变化围绕固定的圆\n\nYuri Artiukh｜12/15 Codrops Hub 收录\n[查看原作](https://akella.github.io/codevember-2026/30/)\n\n琥珀暖光的空间里，圆形舱门框住人形，粒子再复杂也有一个不变的空间锚。\n\n核验：云浏览器目视对应作品封面；未试玩。\n\n热度：未见可靠公开热度。\n\n### Monster Band：点哪里，哪里演起来\n\nMatt Greenberg｜12/14 Codrops Hub 收录\n[查看原作](https://monster-band.vercel.app/)\n\n五个毛绒角色靠轮廓和配饰区分。把互动反馈留在触碰的乐器和人物上，而不是任意点都弹同一种特效。\n\n核验：目视作品封面；触碰、扫琴键等行为来自作者页面，未试玩。\n\n热度：未见可靠公开热度。\n\n### Portal：让门先成为空间目标\n\nYuri Artiukh｜12/13 Codrops Hub 收录\n[查看原作](https://akella.github.io/codevember-2026/29/)\n\n低亮度蓝色植被把照亮的竖门托出来；红斗篷指明角色位置，不靠箭头也能呈现可探索方向。\n\n核验：目视作品封面，未实测穿门转场。\n\n热度：未见可靠公开热度。\n\n### Meraia Advent Calendar：用建筑的窗做二十四个入口\n\nMeraia｜12/15 CSS Winner 提名\n[查看原作](https://xmas2026.meraia.it/) · [演示／来源](https://www.csswinner.com/details/meraia-advent-calendar-2026/19654)\n\n二十四个日期不是均摊按钮，而是建筑上可定位的窗；掀开当日内容可以保留所在位置，读者回来仍知道开的是哪一扇。\n\n核验：原站、作者提报和封面已核；未逐窗实测。\n\n热度：CSS Winner 2 票（12/16）。\n\n## AI产品宣传\n\n### Canva Dream Lab：换媒介不丢原始创意\n\nCanva｜12/16 官方消息\n[查看原作](https://www.youtube.com/watch?v=_ef7EFUN0x8) · [演示／来源](https://www.canva.com/newsroom/news/dream-lab-video-generation/)\n\n蓝紫提示条与时间轴贯穿图、音、视频结果。跨媒介预览可以共用同一视觉锚。\n\n核验：核对官方说明和署名影片对应帧来源；不是产品实测。\n\n热度：Launchscene 索引约 998 次 YouTube 观看（12/15）。\n\n### 45 Seconds of Us：小窗和满屏切换叙事视角\n\nKling AI｜12 月预告\n[查看原作](https://www.youtube.com/watch?v=6G0bhpXgOaE)\n\n通话小窗放大，绿计时分段，再回到桌面语音条。窗口尺寸本身用来交代当下是谁的视角。\n\n核验：对应影片帧和索引，预告非生成能力实测。\n\n热度：Launchscene 索引 233 次 YouTube 观看（12/15）。\n\n### PixVerse V7：输出蒙太奇，参数留给片头\n\nPixVerse｜12/15 官方发布\n[查看原作](https://www.youtube.com/watch?v=JystIrD6kIU) · [演示／来源](https://pixverse.ai/en/blog/pixverse-unveils-v7)\n\n快速切换题材和画风，让观众看能力范围，不把每个输出片段塞成教程。\n\n核验：官方发布和对应影片帧来源；2K／60 秒是品牌主张，不是本片时长或实测。\n\n热度：Launchscene 索引 53 次 YouTube 观看（12/15）。\n\n### Amex Offers in ChatGPT：固定手机位置，让确认动作接力\n\nAmerican Express｜12/11 官方消息；12 月影片\n[查看原作](https://www.youtube.com/watch?v=-kwc1mlcgwY) · [演示／来源](https://www.americanexpress.com/en-us/newsroom/technology-innovation/amex-offers-chatgpt-integration/)\n\n手机和标题保持锚定，黄光标点选后按钮转绿，片尾才用大号手写勾强化确认。\n\n核验：官方消息和对应品牌影片帧来源；未实测集成。\n\n热度：Launchscene 索引 8 次 YouTube 观看（12/15）。\n\n### Upsun Dispatch：让成本解释按数字接力\n\nUpsun｜12 月影片；功能早有说明\n[查看原作](https://www.youtube.com/watch?v=SxNtb0xqZz4)\n\n黑底下滚字、紫柱和荧光边框交替出现，一次只让一项数值抢眼。\n\n核验：对应影片帧与索引，未完整播放。\n\n热度：Launchscene 索引 4 次 YouTube 观看（12/15）。\n\n## AI制作动画\n\n### MUTE：把微表演分成三段给模型\n\nSoungyun Park 与 Woojin Park｜作品早于 10/29；12/11 访谈\n[查看原作](https://higgsfield.ai/@4700/projects/mute) · [演示／来源](https://higgsfield.ai/blog/soungyun-park-woojin-park-mute)\n\n先用 Seedance 2.5 产角色与场景参考。五秒里先眼神移开又回来、再半步、最后捏紧袋子；人工选片、Premiere／AE 剪辑，不让生成模型把细动作演成大反应。\n\n核验：核对作者访谈与比较画面，未完整播放。\n\n热度：电影节精选不是播放量。\n\n### Crowning Vision：让生成影像待在戏内屏幕里\n\nJordan Clarke / Jordan Klassen｜12/3 MV；12/10 制作访谈\n[查看原作](https://www.youtube.com/watch?v=4AEgFoNtya4) · [演示／来源](https://www.promonews.tv/videos/2026/12/10/jordan-klassen-crowning-vision-jordan-clarke/97230)\n\n实拍布景和演员保留真实；粉色黏土形角色由人工动作捕捉及 C4D／Resolve 制作，AI 只做部分 CRT 插画和特效。用屏幕边界保护角色表演的可控性。\n\n核验：核对导演访谈与封面来源，未核验原片全程，未公开生成模型。\n\n热度：未见可靠公开热度。\n\n### Five More Minutes：重复同一个 7 点闹钟\n\nAttila Buday / Wexify Studio｜9/16 旧作补录\n[查看原作](https://www.youtube.com/watch?v=6V3VCMw3-ec)\n\n作者用 Higgsfield 生成画面与视频，Suno v6 做音乐；没有对白，让闹钟仪式接起不同年龄的生活。可借鉴同构图、同动作点之间换年龄，不用旁白解释。\n\n核验：核对作者简介与首图，未完整播放；影像模型版本未披露。\n\n热度：YouTube 索引约 6,454 次观看、276 赞（12/14）。\n\n### 《太阳照常升起》：锁机位后再补动作密度\n\nRobert Torres / Voyager｜10/19 旧作制作流程\n[查看原作](https://voyager.so/blog/script-scene-to-storyboard-animatic)\n\n人工先确认每个机位的基准图；Nano Banana 2 从固定基准编辑各拍，FFmpeg 做清理和混音。23 个镜头、86 张图；踢击和行走段增加绘图密度，机位不稳时先修连续性。\n\n核验：核对创作者分镜对照与流程；未完整播放 84 秒分镜片。\n\n热度：未见可靠公开热度。\n\n## 延伸阅读（不计入案例）\n\n### 座舱里的“移交控制”和“只读镜像”是两件事\n\nAlaa Eddine Anis Sahraoui｜2026-10，ICUSI\n[阅读原文](https://research.dial.uclouvain.be/server/api/core/bitstreams/e97b02ac-df50-4d43-b234-f97d6a28260d/content)\n\nDriveAdapt-DUI 原型中，关键导航摘要留在驾驶侧，媒体和路线详情交给副驾，可撤销。只读镜像则不移交操作权。做双屏原型时，可分别检查目标屏未显示、交接前撤销两种情况；不要拿滑动到位当作已能操作。作者使用脚本／模拟输入，尚无实证或道路结果。\n\n### 三维角色第一遍能走，还要看肩部怎么变形\n\nJ Jeffrey Wang｜2026-12-12 更新\n[阅读原文](https://www.tripo3d.ai/blog/ai-concept-to-3d-character-animation)\n\n作者使用 GPT-6 Astra 协助 Blender，把 Tripo 分件生成的头部、头发和身体组装起来。分件容易独立调比例，也需要修接缝。第一遍走路暴露肩部权重问题；应检查抬臂、半眨眼和侧前方中间姿势，不只看 A/T Pose。作者公开文章和对照图，未核验可下载骨骼或播放。\n\n### 稳定截图不能证明动画中途输入没有被吞\n\nVarun Vachhar｜2026-12-14，Codrops\n[阅读原文](https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/)\n\n作者展示多主题、多视口下如何发现对比度、分页和裁切问题。动效交付另需测过程：Playwright 的稳定截图默认会快速完成有限过渡，可触发 transitionend。两次插入应先连续执行，再截静态图，并另开 Reduced Motion 检查。后两条是根据工具文档提出的验收建议，不是文章的实验结论。 [Playwright 文档](https://playwright.dev/docs/api/class-pageassertions#page-assertions-to-have-screenshot-1)\n",
+      "cases": [
+        {
+          "id": "2026-12-16-design-5ebc1eb244",
+          "date": "2026-12-16",
+          "title": "Shah Studios：大字锚定空间导航",
+          "author": "Priyam Shah",
+          "originalDateNote": "12/15 CSS Winner 当日站点",
+          "module": "UI设计",
+          "fullText": "大字作为 WebGL 场景中的稳定坐标，让空间探索不至于丢失品牌入口。\n\n核验：原站和作者提报已核；未实测导航手势。\n\n热度：CSS Winner 7.8，3 票（12/16），非播放量。",
+          "verification": "原站和作者提报已核；未实测导航手势。",
+          "limitations": "原站和作者提报已核；未实测导航手势。",
+          "heat": "CSS Winner 7.8，3 票（12/16），非播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://shahstudios.xyz/"
+            },
+            {
+              "label": "演示／来源",
+              "url": "https://www.csswinner.com/details/shah-studios/19630"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-design-37125908c5",
+          "date": "2026-12-16",
+          "title": "Stratejinji：业务卡片正反面分工",
+          "author": "ALL-IN CO. LTD.",
+          "originalDateNote": "12/15 CSS Winner 提名",
+          "module": "UI设计",
+          "fullText": "正面用三个英文分类给浏览者位置感，详情面再解释服务。卡片翻转没有必要改变分类的视觉层级。\n\n核验：已核原站两套卡片文案，翻面来自作者提报，未实测。\n\n热度：CSS Winner 1 票（12/16）。",
+          "verification": "已核原站两套卡片文案，翻面来自作者提报，未实测。",
+          "limitations": "已核原站两套卡片文案，翻面来自作者提报，未实测。",
+          "heat": "CSS Winner 1 票（12/16）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://allhero.co.jp/consulting-lp/"
+            },
+            {
+              "label": "演示／来源",
+              "url": "https://www.csswinner.com/details/stratejinji/19655"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-design-c036718a8e",
+          "date": "2026-12-16",
+          "title": "库存管理：先指出今天要补哪些货",
+          "author": "U1CORE",
+          "originalDateNote": "首发未核；12/16 Dribbble 榜单观察",
+          "module": "UI设计",
+          "fullText": "库存和需求同轴，缺货单独标红；补货建议和在途单放在同一任务视野里。\n\n核验：作者原作及封面来源已核，未实测软件。\n\n热度：Dribbble 约 13.9k 浏览（12/16）。",
+          "verification": "作者原作及封面来源已核，未实测软件。",
+          "limitations": "作者原作及封面来源已核，未实测软件。",
+          "heat": "Dribbble 约 13.9k 浏览（12/16）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27980339-Inventory-Management-Platform-Stock-Restock-Suppliers"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-design-e4b30cac83",
+          "date": "2026-12-16",
+          "title": "卫星任务面板：用统一空间线索切换观察尺度",
+          "author": "George Railean",
+          "originalDateNote": "首发未核；12/16 Dribbble 榜单观察",
+          "module": "UI设计",
+          "fullText": "用地图中的共同对象串起单星任务和星座总览，概览与详情不用各造一套位置语义。\n\n核验：作者标为概念；未完整播放动效。\n\n热度：Dribbble 约 11.5k 浏览（12/16）。",
+          "verification": "作者标为概念；未完整播放动效。",
+          "limitations": "作者标为概念；未完整播放动效。",
+          "heat": "Dribbble 约 11.5k 浏览（12/16）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27977066-Satellite-Tasking-and-Earth-Observation-Dashboard-Design"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-motion-9ec0e1aded",
+          "date": "2026-12-16",
+          "title": "Cloth Flex：滚动越快，相纸边越弯",
+          "author": "Ken Studio",
+          "originalDateNote": "12/15 Framer 发布",
+          "module": "UI动效",
+          "fullText": "滚动速度控制边缘卷曲，按压则是局部下陷。只想要内容形变时，可把 Hover Edge Flex 设为 0 固定边缘。\n\n核验：云浏览器实际点击放大按钮，确认显示关闭控件；卷曲、材料参数来自作者演示说明，未定量测试。\n\n热度：未见可靠公开热度。",
+          "verification": "云浏览器实际点击放大按钮，确认显示关闭控件；卷曲、材料参数来自作者演示说明，未定量测试。",
+          "limitations": "云浏览器实际点击放大按钮，确认显示关闭控件；卷曲、材料参数来自作者演示说明，未定量测试。",
+          "heat": "未见可靠公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/cloth-flex/"
+            },
+            {
+              "label": "演示／来源",
+              "url": "https://clothflex.framer.website/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-motion-b77075f98d",
+          "date": "2026-12-16",
+          "title": "Dot Matrix Tabs：控件不挪，点阵转态",
+          "author": "Studio Digital",
+          "originalDateNote": "12/15 Framer 发布",
+          "module": "UI动效",
+          "fullText": "标签位置不变，点阵、颜色和同一槽位的说明一起更新。可借来做不依赖大位移的状态反馈。\n\n核验：作者公开演示和封面来源；未实测键盘及 Reduced Motion。\n\n热度：未见可靠公开热度。",
+          "verification": "作者公开演示和封面来源；未实测键盘及 Reduced Motion。",
+          "limitations": "作者公开演示和封面来源；未实测键盘及 Reduced Motion。",
+          "heat": "未见可靠公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/dot-matrix-tabs/"
+            },
+            {
+              "label": "演示／来源",
+              "url": "https://fun-products-410683.framer.app/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-motion-94ab979825",
+          "date": "2026-12-16",
+          "title": "Terra Globe Hero：接管自动巡游",
+          "author": "Mamuka Tchiladze / OrbitX",
+          "originalDateNote": "12/15 Framer 发布",
+          "module": "UI动效",
+          "fullText": "地球既可自动巡游，也可拖拽；区域数据贴着热点出现。人接管时暂停自动镜头，比两个运动输入互相抢夺更清楚。\n\n核验：机制来自作者示例与说明，未实测惯性。\n\n热度：未见可靠公开热度。",
+          "verification": "机制来自作者示例与说明，未实测惯性。",
+          "limitations": "机制来自作者示例与说明，未实测惯性。",
+          "heat": "未见可靠公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/terra-globe-hero/"
+            },
+            {
+              "label": "演示／来源",
+              "url": "https://globehero.framer.website/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-motion-438f5126e4",
+          "date": "2026-12-16",
+          "title": "Exploading Card：盒子吐出的卡片继续可操作",
+          "author": "8AM",
+          "originalDateNote": "12/15 Framer 发布",
+          "module": "UI动效",
+          "fullText": "盒盖开启后，人物卡错峰出现并进入弧线轨道；入场用的卡片就是后来可拖、可聚焦的卡片。\n\n核验：公开作者预览与说明，未实测拖拽。\n\n热度：未见可靠公开热度。",
+          "verification": "公开作者预览与说明，未实测拖拽。",
+          "limitations": "公开作者预览与说明，未实测拖拽。",
+          "heat": "未见可靠公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/exploading-card/"
+            },
+            {
+              "label": "演示／来源",
+              "url": "https://exploading-card.framer.website/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-motion-86965a05c8",
+          "date": "2026-12-16",
+          "title": "Glass Pixel Mosaic：玻璃格不挪，光在内部走",
+          "author": "Ameva",
+          "originalDateNote": "12/15 Framer 发布",
+          "module": "UI动效",
+          "fullText": "固定格阵里，指针速度联动折射、色散和光尾。适合保留方块负形，又让互动有连续的速度感。\n\n核验：作者演示及说明，未实测触屏和轨迹延迟。\n\n热度：未见可靠公开热度。",
+          "verification": "作者演示及说明，未实测触屏和轨迹延迟。",
+          "limitations": "作者演示及说明，未实测触屏和轨迹延迟。",
+          "heat": "未见可靠公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/glass-pixel-mosaic/"
+            },
+            {
+              "label": "演示／来源",
+              "url": "https://quick-types-848390.framer.app/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-motion-59e43b1362",
+          "date": "2026-12-16",
+          "title": "Parallax Diorama：一个相框，滑动穿过景深",
+          "author": "Frame Native",
+          "originalDateNote": "12/15 Framer 发布",
+          "module": "UI动效",
+          "fullText": "不同景片装进固定相框，毛玻璃滑块控制观看进度。让场景在容器里变，不用整张图换页。\n\n核验：作者页面和预览帧链接已核，未实测滑块。\n\n热度：未见可靠公开热度。",
+          "verification": "作者页面和预览帧链接已核，未实测滑块。",
+          "limitations": "作者页面和预览帧链接已核，未实测滑块。",
+          "heat": "未见可靠公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/parallax-diorama/"
+            },
+            {
+              "label": "演示／来源",
+              "url": "https://parallax-diorama.framer.website/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-play-083d000079",
+          "date": "2026-12-16",
+          "title": "Dissolve：粒子变化围绕固定的圆",
+          "author": "Yuri Artiukh",
+          "originalDateNote": "12/15 Codrops Hub 收录",
+          "module": "趣味交互",
+          "fullText": "琥珀暖光的空间里，圆形舱门框住人形，粒子再复杂也有一个不变的空间锚。\n\n核验：云浏览器目视对应作品封面；未试玩。\n\n热度：未见可靠公开热度。",
+          "verification": "云浏览器目视对应作品封面；未试玩。",
+          "limitations": "云浏览器目视对应作品封面；未试玩。",
+          "heat": "未见可靠公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://akella.github.io/codevember-2026/30/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-play-0e18268d7c",
+          "date": "2026-12-16",
+          "title": "Monster Band：点哪里，哪里演起来",
+          "author": "Matt Greenberg",
+          "originalDateNote": "12/14 Codrops Hub 收录",
+          "module": "趣味交互",
+          "fullText": "五个毛绒角色靠轮廓和配饰区分。把互动反馈留在触碰的乐器和人物上，而不是任意点都弹同一种特效。\n\n核验：目视作品封面；触碰、扫琴键等行为来自作者页面，未试玩。\n\n热度：未见可靠公开热度。",
+          "verification": "目视作品封面；触碰、扫琴键等行为来自作者页面，未试玩。",
+          "limitations": "目视作品封面；触碰、扫琴键等行为来自作者页面，未试玩。",
+          "heat": "未见可靠公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://monster-band.vercel.app/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-play-cc6ab014d0",
+          "date": "2026-12-16",
+          "title": "Portal：让门先成为空间目标",
+          "author": "Yuri Artiukh",
+          "originalDateNote": "12/13 Codrops Hub 收录",
+          "module": "趣味交互",
+          "fullText": "低亮度蓝色植被把照亮的竖门托出来；红斗篷指明角色位置，不靠箭头也能呈现可探索方向。\n\n核验：目视作品封面，未实测穿门转场。\n\n热度：未见可靠公开热度。",
+          "verification": "目视作品封面，未实测穿门转场。",
+          "limitations": "目视作品封面，未实测穿门转场。",
+          "heat": "未见可靠公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://akella.github.io/codevember-2026/29/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-promo-cb41d30f0c",
+          "date": "2026-12-16",
+          "title": "Canva Dream Lab：换媒介不丢原始创意",
+          "author": "Canva",
+          "originalDateNote": "12/16 官方消息",
+          "module": "AI产品宣传",
+          "fullText": "蓝紫提示条与时间轴贯穿图、音、视频结果。跨媒介预览可以共用同一视觉锚。\n\n核验：核对官方说明和署名影片对应帧来源；不是产品实测。\n\n热度：Launchscene 索引约 998 次 YouTube 观看（12/15）。",
+          "verification": "核对官方说明和署名影片对应帧来源；不是产品实测。",
+          "limitations": "核对官方说明和署名影片对应帧来源；不是产品实测。",
+          "heat": "Launchscene 索引约 998 次 YouTube 观看（12/15）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=_ef7EFUN0x8"
+            },
+            {
+              "label": "演示／来源",
+              "url": "https://www.canva.com/newsroom/news/dream-lab-video-generation/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-promo-7d5aa854f7",
+          "date": "2026-12-16",
+          "title": "45 Seconds of Us：小窗和满屏切换叙事视角",
+          "author": "Kling AI",
+          "originalDateNote": "12 月预告",
+          "module": "AI产品宣传",
+          "fullText": "通话小窗放大，绿计时分段，再回到桌面语音条。窗口尺寸本身用来交代当下是谁的视角。\n\n核验：对应影片帧和索引，预告非生成能力实测。\n\n热度：Launchscene 索引 233 次 YouTube 观看（12/15）。",
+          "verification": "对应影片帧和索引，预告非生成能力实测。",
+          "limitations": "对应影片帧和索引，预告非生成能力实测。",
+          "heat": "Launchscene 索引 233 次 YouTube 观看（12/15）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=6G0bhpXgOaE"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-promo-5e013486ac",
+          "date": "2026-12-16",
+          "title": "PixVerse V7：输出蒙太奇，参数留给片头",
+          "author": "PixVerse",
+          "originalDateNote": "12/15 官方发布",
+          "module": "AI产品宣传",
+          "fullText": "快速切换题材和画风，让观众看能力范围，不把每个输出片段塞成教程。\n\n核验：官方发布和对应影片帧来源；2K／60 秒是品牌主张，不是本片时长或实测。\n\n热度：Launchscene 索引 53 次 YouTube 观看（12/15）。",
+          "verification": "官方发布和对应影片帧来源；2K／60 秒是品牌主张，不是本片时长或实测。",
+          "limitations": "官方发布和对应影片帧来源；2K／60 秒是品牌主张，不是本片时长或实测。",
+          "heat": "Launchscene 索引 53 次 YouTube 观看（12/15）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=JystIrD6kIU"
+            },
+            {
+              "label": "演示／来源",
+              "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-promo-8c70ef3159",
+          "date": "2026-12-16",
+          "title": "Amex Offers in ChatGPT：固定手机位置，让确认动作接力",
+          "author": "American Express",
+          "originalDateNote": "12/11 官方消息；12 月影片",
+          "module": "AI产品宣传",
+          "fullText": "手机和标题保持锚定，黄光标点选后按钮转绿，片尾才用大号手写勾强化确认。\n\n核验：官方消息和对应品牌影片帧来源；未实测集成。\n\n热度：Launchscene 索引 8 次 YouTube 观看（12/15）。",
+          "verification": "官方消息和对应品牌影片帧来源；未实测集成。",
+          "limitations": "官方消息和对应品牌影片帧来源；未实测集成。",
+          "heat": "Launchscene 索引 8 次 YouTube 观看（12/15）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=-kwc1mlcgwY"
+            },
+            {
+              "label": "演示／来源",
+              "url": "https://www.americanexpress.com/en-us/newsroom/technology-innovation/amex-offers-chatgpt-integration/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-promo-1ff1e2adf3",
+          "date": "2026-12-16",
+          "title": "Upsun Dispatch：让成本解释按数字接力",
+          "author": "Upsun",
+          "originalDateNote": "12 月影片；功能早有说明",
+          "module": "AI产品宣传",
+          "fullText": "黑底下滚字、紫柱和荧光边框交替出现，一次只让一项数值抢眼。\n\n核验：对应影片帧与索引，未完整播放。\n\n热度：Launchscene 索引 4 次 YouTube 观看（12/15）。",
+          "verification": "对应影片帧与索引，未完整播放。",
+          "limitations": "对应影片帧与索引，未完整播放。",
+          "heat": "Launchscene 索引 4 次 YouTube 观看（12/15）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=SxNtb0xqZz4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-make-eb4d92e26d",
+          "date": "2026-12-16",
+          "title": "MUTE：把微表演分成三段给模型",
+          "author": "Soungyun Park 与 Woojin Park",
+          "originalDateNote": "作品早于 10/29；12/11 访谈",
+          "module": "AI制作动画",
+          "fullText": "先用 Seedance 2.5 产角色与场景参考。五秒里先眼神移开又回来、再半步、最后捏紧袋子；人工选片、Premiere／AE 剪辑，不让生成模型把细动作演成大反应。\n\n核验：核对作者访谈与比较画面，未完整播放。\n\n热度：电影节精选不是播放量。",
+          "verification": "核对作者访谈与比较画面，未完整播放。",
+          "limitations": "核对作者访谈与比较画面，未完整播放。",
+          "heat": "电影节精选不是播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://higgsfield.ai/@4700/projects/mute"
+            },
+            {
+              "label": "演示／来源",
+              "url": "https://higgsfield.ai/blog/soungyun-park-woojin-park-mute"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-make-5a1c33459d",
+          "date": "2026-12-16",
+          "title": "Crowning Vision：让生成影像待在戏内屏幕里",
+          "author": "Jordan Clarke / Jordan Klassen",
+          "originalDateNote": "12/3 MV；12/10 制作访谈",
+          "module": "AI制作动画",
+          "fullText": "实拍布景和演员保留真实；粉色黏土形角色由人工动作捕捉及 C4D／Resolve 制作，AI 只做部分 CRT 插画和特效。用屏幕边界保护角色表演的可控性。\n\n核验：核对导演访谈与封面来源，未核验原片全程，未公开生成模型。\n\n热度：未见可靠公开热度。",
+          "verification": "核对导演访谈与封面来源，未核验原片全程，未公开生成模型。",
+          "limitations": "核对导演访谈与封面来源，未核验原片全程，未公开生成模型。",
+          "heat": "未见可靠公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=4AEgFoNtya4"
+            },
+            {
+              "label": "演示／来源",
+              "url": "https://www.promonews.tv/videos/2026/12/10/jordan-klassen-crowning-vision-jordan-clarke/97230"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-make-163c2252aa",
+          "date": "2026-12-16",
+          "title": "Five More Minutes：重复同一个 7 点闹钟",
+          "author": "Attila Buday / Wexify Studio",
+          "originalDateNote": "9/16 旧作补录",
+          "module": "AI制作动画",
+          "fullText": "作者用 Higgsfield 生成画面与视频，Suno v6 做音乐；没有对白，让闹钟仪式接起不同年龄的生活。可借鉴同构图、同动作点之间换年龄，不用旁白解释。\n\n核验：核对作者简介与首图，未完整播放；影像模型版本未披露。\n\n热度：YouTube 索引约 6,454 次观看、276 赞（12/14）。",
+          "verification": "核对作者简介与首图，未完整播放；影像模型版本未披露。",
+          "limitations": "核对作者简介与首图，未完整播放；影像模型版本未披露。",
+          "heat": "YouTube 索引约 6,454 次观看、276 赞（12/14）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=6V3VCMw3-ec"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-make-015824eddb",
+          "date": "2026-12-16",
+          "title": "《太阳照常升起》：锁机位后再补动作密度",
+          "author": "Robert Torres / Voyager",
+          "originalDateNote": "10/19 旧作制作流程",
+          "module": "AI制作动画",
+          "fullText": "人工先确认每个机位的基准图；Nano Banana 2 从固定基准编辑各拍，FFmpeg 做清理和混音。23 个镜头、86 张图；踢击和行走段增加绘图密度，机位不稳时先修连续性。\n\n核验：核对创作者分镜对照与流程；未完整播放 84 秒分镜片。\n\n热度：未见可靠公开热度。",
+          "verification": "核对创作者分镜对照与流程；未完整播放 84 秒分镜片。",
+          "limitations": "核对创作者分镜对照与流程；未完整播放 84 秒分镜片。",
+          "heat": "未见可靠公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://voyager.so/blog/script-scene-to-storyboard-animatic"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-design-0f8d1aca14",
+          "date": "2026-12-16",
+          "title": "Nexus Securities：把交易入口和资讯分开",
+          "author": "Blackform Digital",
+          "originalDateNote": "12/15 CSS Winner 提名",
+          "module": "UI设计",
+          "fullText": "让券商服务入口有固定层级，资讯内容自己延伸；首屏不用堆满金融操作，先让访客分得清去哪。\n\n核验：原站文本及提报已核，未登入实测。\n\n热度：CSS Winner 29 票（12/16）。",
+          "verification": "原站文本及提报已核，未登入实测。",
+          "limitations": "原站文本及提报已核，未登入实测。",
+          "heat": "CSS Winner 29 票（12/16）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://nslbd.com/"
+            },
+            {
+              "label": "演示／来源",
+              "url": "https://www.csswinner.com/details/nexus-securities-ltd/19653"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-motion-a6c185ca10",
+          "date": "2026-12-16",
+          "title": "Glide Form：让步骤变了，但方向不乱",
+          "author": "Reveera Studio",
+          "originalDateNote": "12/15 Framer 发布",
+          "module": "UI动效",
+          "fullText": "表单内容分步滑动，进度留在固定区；条件步骤为空时跳过，审阅页可逐项回到答案。借鉴其稳定的进度锚，不让页面位移承担逻辑。\n\n核验：作者说明和原预览帧已核；未提交表单。\n\n热度：未见可靠公开热度。",
+          "verification": "作者说明和原预览帧已核；未提交表单。",
+          "limitations": "作者说明和原预览帧已核；未提交表单。",
+          "heat": "未见可靠公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/glide-form/"
+            },
+            {
+              "label": "演示／来源",
+              "url": "https://shy-assumptions-658869.framer.app/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-motion-20f7ad235f",
+          "date": "2026-12-16",
+          "title": "BlurWords：每个词单独从虚到实",
+          "author": "Halfmark",
+          "originalDateNote": "12/15 Framer 发布",
+          "module": "UI动效",
+          "fullText": "文字版面先稳定，逐词清晰而不是全句位移；作者的简化动效模式直接显示清晰句子，可借来控制长标题的登场噪音。\n\n核验：作者说明与原作画面已核；未测系统简化动效。\n\n热度：未见可靠公开热度。",
+          "verification": "作者说明与原作画面已核；未测系统简化动效。",
+          "limitations": "作者说明与原作画面已核；未测系统简化动效。",
+          "heat": "未见可靠公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/blurwords/"
+            },
+            {
+              "label": "演示／来源",
+              "url": "https://alert-guests-863146.framer.app/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-play-9ce348e5d2",
+          "date": "2026-12-16",
+          "title": "Meraia Advent Calendar：用建筑的窗做二十四个入口",
+          "author": "Meraia",
+          "originalDateNote": "12/15 CSS Winner 提名",
+          "module": "趣味交互",
+          "fullText": "二十四个日期不是均摊按钮，而是建筑上可定位的窗；掀开当日内容可以保留所在位置，读者回来仍知道开的是哪一扇。\n\n核验：原站、作者提报和封面已核；未逐窗实测。\n\n热度：CSS Winner 2 票（12/16）。",
+          "verification": "原站、作者提报和封面已核；未逐窗实测。",
+          "limitations": "原站、作者提报和封面已核；未逐窗实测。",
+          "heat": "CSS Winner 2 票（12/16）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://xmas2026.meraia.it/"
+            },
+            {
+              "label": "演示／来源",
+              "url": "https://www.csswinner.com/details/meraia-advent-calendar-2026/19654"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "title": "12月15日｜动效设计精选",
