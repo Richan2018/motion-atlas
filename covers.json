@@ -8767,5 +8767,197 @@
     "alt": "Meraia Advent Calendar：用建筑的窗做二十四个入口",
     "sourceUrl": "https://cdn.csswinner.com/images/websites/2026/dec/28864000.jpg",
     "credit": "Meraia · 作品公开原图／对应帧"
+  },
+  "2026-12-17-design-5d3a182825": {
+    "src": "covers/2026-12-17-design-5d3a182825.jpg",
+    "alt": "Dayeon Choi：把作品入口放到桌面的四周",
+    "sourceUrl": "https://dayeon.design/images/og.jpg",
+    "credit": "原作页面配图；Dayeon Choi"
+  },
+  "2026-12-17-design-18350dca4c": {
+    "src": "covers/2026-12-17-design-18350dca4c.jpg",
+    "alt": "Kalazis：用错位阴影给大字照出方向",
+    "sourceUrl": "https://image.mux.com/8OwhNRWWK7NSJuSKb37odZK1EFu6rBzhKGP00QDMg02vo/thumbnail.webp?time=14.3",
+    "credit": "原作页面配图；Noel Dario Andres"
+  },
+  "2026-12-17-design-1ce4b2a437": {
+    "src": "covers/2026-12-17-design-1ce4b2a437.jpg",
+    "alt": "Arboresens：大字标识之外，为导航留一条细线",
+    "sourceUrl": "https://images.prismic.io/arboresens/iIxw5Gw-xVK4s30P_HP_cover-showreel.jpg?fm=webp&q=60&w=1920",
+    "credit": "原作页面配图；Elisa Dubois / Magnetism / Valentin Mor"
+  },
+  "2026-12-17-design-d85f867785": {
+    "src": "covers/2026-12-17-design-d85f867785.jpg",
+    "alt": "bbf：满版场景只留一个醒目动作",
+    "sourceUrl": "https://media.bbf.com/uploads/projet_slider1_all_578768a7af.jpg",
+    "credit": "原作页面配图；Immersive Garden（Codrops 标注）"
+  },
+  "2026-12-17-design-83385b8e90": {
+    "src": "covers/2026-12-17-design-83385b8e90.jpg",
+    "alt": "Panko：标签不做按钮墙，嵌进一句话",
+    "sourceUrl": "https://www.panko.dk/og/default.jpg?v=8f37ce64",
+    "credit": "原作页面配图；Panko Studio"
+  },
+  "2026-12-17-motion-eeddbf4972": {
+    "src": "covers/2026-12-17-motion-eeddbf4972.jpg",
+    "alt": "Plasma：切卡时让顶部选项留在原位",
+    "sourceUrl": "https://video.gumlet.io/66b49d08225b7b88f78b7b44/6b005ebec442db95b94578eb/thumbnail-1-0.png?width=800",
+    "credit": "原作页面配图；Plasma（产品）；60fps（录屏）"
+  },
+  "2026-12-17-motion-88e1d637fb": {
+    "src": "covers/2026-12-17-motion-88e1d637fb.jpg",
+    "alt": "Magnified Ruler Picker：刻度变形，数字单独滚动",
+    "sourceUrl": "https://html-in-canvas.page/ruler-picker/social.jpg",
+    "credit": "原作页面配图；Paul Kinlan，参考 Nitish Khagwal"
+  },
+  "2026-12-17-motion-ee9f3faed7": {
+    "src": "covers/2026-12-17-motion-ee9f3faed7.jpg",
+    "alt": "Don’t Scroll：先拆字，再把手势变成奖励",
+    "sourceUrl": "https://contra.com/p/oeRgBeLF-dont-scroll-kinetic-type-onboarding-or-swift-ui-animation",
+    "credit": "公开原作视频取帧；Vishal Paliwal"
+  },
+  "2026-12-17-motion-63cb775163": {
+    "src": "covers/2026-12-17-motion-63cb775163.jpg",
+    "alt": "Sui：把发起聊天和照片分享串成一条轨迹",
+    "sourceUrl": "https://contra.com/p/X76Oo7q3-sui-messaging-app",
+    "credit": "公开原作视频取帧；Andrej Leventic"
+  },
+  "2026-12-17-motion-498f5a805e": {
+    "src": "covers/2026-12-17-motion-498f5a805e.jpg",
+    "alt": "Chess：滑动换卡时只让徽章做大动作",
+    "sourceUrl": "https://60fps.design/shots/chess-premium-swipe-icon-animation",
+    "credit": "公开原作视频取帧；Chess.com（产品）；60fps（录屏）"
+  },
+  "2026-12-17-motion-9e91df2791": {
+    "src": "covers/2026-12-17-motion-9e91df2791.jpg",
+    "alt": "Interactive UI Bento：小组件各动各的，不抢同一个焦点",
+    "sourceUrl": "https://dribbble.com/shots/27878593-Interactive-UI-Bento-Micro-interactions-Cursor-Choreography",
+    "credit": "公开原作视频取帧；uixNinja"
+  },
+  "2026-12-17-motion-89ce1ea021": {
+    "src": "covers/2026-12-17-motion-89ce1ea021.jpg",
+    "alt": "Folder Hover：让文件预览只从文件夹里探出来",
+    "sourceUrl": "https://dribbble.com/shots/27084853-Folder-Hover-Interaction-UI-Micro-Animation",
+    "credit": "公开原作视频取帧；Dilan Gunasekara"
+  },
+  "2026-12-17-motion-5ce15d6621": {
+    "src": "covers/2026-12-17-motion-5ce15d6621.jpg",
+    "alt": "Threads：让花朵反馈只发生在反应图标周围",
+    "sourceUrl": "https://60fps.design/shots/threads-custom-reactions-preview-animation",
+    "credit": "公开原作视频取帧；Threads（产品）；60fps（录屏）"
+  },
+  "2026-12-17-motion-bef63ac257": {
+    "src": "covers/2026-12-17-motion-bef63ac257.jpg",
+    "alt": "CMRA：只翻转徽标，不翻整个底部面板",
+    "sourceUrl": "https://60fps.design/shots/cmra-bottom-sheet-logo-variant-flip-interaction",
+    "credit": "公开原作视频取帧；CMRA（产品）；60fps（录屏）"
+  },
+  "2026-12-17-motion-b875058c0e": {
+    "src": "covers/2026-12-17-motion-b875058c0e.jpg",
+    "alt": "Swiggy Gourmet：让旋转菜品只活跃在头部",
+    "sourceUrl": "https://60fps.design/shots/swiggy-gourmet-header-dish-carousel-animation",
+    "credit": "公开原作视频取帧；Swiggy（产品）；60fps（录屏）"
+  },
+  "2026-12-17-motion-767e8653b8": {
+    "src": "covers/2026-12-17-motion-767e8653b8.jpg",
+    "alt": "Okuri：标题不动，贴纸分批落下示范用法",
+    "sourceUrl": "https://60fps.design/shots/okuri-how-to-use-stickers-drop-animation",
+    "credit": "公开原作视频取帧；Okuri（产品）；60fps（录屏）"
+  },
+  "2026-12-17-motion-3e798da150": {
+    "src": "covers/2026-12-17-motion-3e798da150.jpg",
+    "alt": "Dynamic Island Cards：收起一张，其余卡片就地补位",
+    "sourceUrl": "https://y4pdgnepgswqffpt.public.blob.vercel-storage.com/media/38425120-6213-4b66-8b3c-e3e66d07ec64/01a25998-2fc3-75b5-9f2d-0c40369bc2b0.png",
+    "credit": "原作页面配图；Interface Studio"
+  },
+  "2026-12-17-play-9489727b70": {
+    "src": "covers/2026-12-17-play-9489727b70.jpg",
+    "alt": "One More Window：亮起的灯记录已经走过的格子",
+    "sourceUrl": "https://img.itch.zone/aW1nLzMzNzg1NDAxLnBuZw==/original/hoskzt.png",
+    "credit": "原作页面配图；PPiriPPong"
+  },
+  "2026-12-17-play-8f4575f95c": {
+    "src": "covers/2026-12-17-play-8f4575f95c.jpg",
+    "alt": "Tomoshibi：选对一杯饮品，数值和来客反应同时反馈",
+    "sourceUrl": "https://img.itch.zone/aW1nLzMzNjcwNTIxLnBuZw==/original/OqgVdU.png",
+    "credit": "原作页面配图；Satellite Office"
+  },
+  "2026-12-17-play-61d011ed76": {
+    "src": "covers/2026-12-17-play-61d011ed76.jpg",
+    "alt": "Don’t Blink：同一窗口里不停换肖像",
+    "sourceUrl": "https://tympanus.net/codrops/wp-content/uploads/2026/12/ui-toys-dont-blink.jpg?x77991=",
+    "credit": "原作页面配图；Luis Bizarro"
+  },
+  "2026-12-17-play-119e1e7c61": {
+    "src": "covers/2026-12-17-play-119e1e7c61.jpg",
+    "alt": "Present Panic!：用礼物目标和波次给忙乱操作定位",
+    "sourceUrl": "https://img.itch.zone/aW1nLzMzOTc1MzkwLnBuZw==/original/U5aoYr.png",
+    "credit": "原作页面配图；Lumenloft Assets"
+  },
+  "2026-12-17-play-95077e0021": {
+    "src": "covers/2026-12-17-play-95077e0021.jpg",
+    "alt": "Little Kingdom Chess：吃子给特写，决策回到棋盘全景",
+    "sourceUrl": "https://tympanus.net/codrops/wp-content/uploads/2026/12/cover-4x3-1.jpg",
+    "credit": "原作页面配图；Qinghe Ban"
+  },
+  "2026-12-17-promo-ece70437d6": {
+    "src": "covers/2026-12-17-promo-ece70437d6.jpg",
+    "alt": "Ideogram 4.6 Dev：同一个脸部锚点，看出模型改了哪里",
+    "sourceUrl": "https://ideogram.ai/models/4.6-dev/",
+    "credit": "公开原作视频取帧；Ideogram"
+  },
+  "2026-12-17-promo-a3e56ad4ab": {
+    "src": "covers/2026-12-17-promo-a3e56ad4ab.jpg",
+    "alt": "Eleven Dubbing v2.5：画面不变，让语言本身成为主角",
+    "sourceUrl": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+    "credit": "公开原作视频取帧；ElevenLabs"
+  },
+  "2026-12-17-promo-42061d596f": {
+    "src": "covers/2026-12-17-promo-42061d596f.jpg",
+    "alt": "Muse Image 2 / Muse Video 2：在水面两侧切换质感",
+    "sourceUrl": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+    "credit": "公开原作视频取帧；Meta"
+  },
+  "2026-12-17-promo-156936711f": {
+    "src": "covers/2026-12-17-promo-156936711f.jpg",
+    "alt": "Kling 4.5：让镜头跟着材质爬升",
+    "sourceUrl": "https://higgsfield.ai/blog/kling-4-5-on-higgsfield",
+    "credit": "公开原作视频取帧；Higgsfield / Kling AI"
+  },
+  "2026-12-17-promo-cfa097ca47": {
+    "src": "covers/2026-12-17-promo-cfa097ca47.jpg",
+    "alt": "Google Flow：先展示分镜单，再把镜头装进对话",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "credit": "公开原作视频取帧；Google Labs"
+  },
+  "2026-12-17-making-ae82e75ef1": {
+    "src": "covers/2026-12-17-making-ae82e75ef1.jpg",
+    "alt": "《China》：用同一道弧把 36 镜剪成一口气",
+    "sourceUrl": "https://github.com/zahT3/china/releases/tag/v1.0",
+    "credit": "《China》© 2026 zahT3，CC BY-NC 4.0；原片取帧、缩放"
+  },
+  "2026-12-17-making-a5fd2b7791": {
+    "src": "covers/2026-12-17-making-a5fd2b7791.jpg",
+    "alt": "The Mayflower：拿走年轻面孔的细节，只把表演传给模型",
+    "sourceUrl": "https://www.krea.ai/blog/cream-productions-mayflower",
+    "credit": "公开原作视频取帧；Cream Productions / Dark Half；Sara Jaime 撰文"
+  },
+  "2026-12-17-making-63b5a08e3f": {
+    "src": "covers/2026-12-17-making-63b5a08e3f.jpg",
+    "alt": "Swissquote 橙牛：先定场景宽镜头，再挑模型做动作",
+    "sourceUrl": "https://www.krea.ai/blog/made-by-humans-swissquote",
+    "credit": "公开原作视频取帧；MADE BY HUMANS / James Lovick；Sara Jaime 撰文"
+  },
+  "2026-12-17-making-c080b8be25": {
+    "src": "covers/2026-12-17-making-c080b8be25.jpg",
+    "alt": "《Lifetime》：一张年龄表串起 13 个黏土关键帧",
+    "sourceUrl": "https://contra.com/p/rNlcgFPq-ai-clay-animation-workflow-from-one-ball-to-a-70-second-film",
+    "credit": "公开原作视频取帧；Omnia Abdoun"
+  },
+  "2026-12-17-making-5b3569a613": {
+    "src": "covers/2026-12-17-making-5b3569a613.jpg",
+    "alt": "HUSH：把同一段表演变成另一种叙事视角",
+    "sourceUrl": "https://i.vimeocdn.com/video/2235021097-f7587a5ae9f93955daa396c3c7dded43615cdac0585ae683dd13fe48fd283122-d?f=webp&region=us",
+    "credit": "原作页面配图；Nurullokh Nigmanov"
   }
 }
