@@ -1,6 +1,6 @@
 {
   "title": "UI 与动效设计精选",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "modules": [
     "UI设计",
     "UI动效",
@@ -10,6 +10,725 @@
   ],
   "archiveNote": "按原交付日期保存；原作发布日与热度观察日见各案例。历史收录保留当时数量，不用重复案例补足新配额。",
   "days": [
+    {
+      "date": "2026-12-18",
+      "title": "12月18日｜动效设计精选",
+      "fullText": "# 12月18日｜动效设计精选\n\n共 34 个案例：UI设计 6 个、UI动效 12 个、趣味交互 6 个、AI产品宣传 5 个、AI制作动画 5 个。另有 3 篇延伸阅读，不计入案例。\n\n先看 RefractGL：镜片扫过时，山脊真正在镜内错位，而不是只多了一圈高光。再看 OpenPiano：一次按键既带动琴键，也让琴槌与声音对应起来。\n\n## UI设计\n\n### 月冈温泉 いま井：用一个字串起网站的构图\n\nSEESAW｜2026-12-16 CSS Winner Star；官网首发未核  \n[查看原作](https://imai-tsukioka.com/) · [演示／流程](https://seesaw-design.co.jp/works/website/tsukioka-onsen-imai-creative-direction/)\n\n把书法「井」拆成括号，让客房、会席、汤泉各自有一块留白。\n\n可借鉴：开合方向可以延用标识的构图，不用再叠一套装饰。\n\n核验：核验官网和作者图文；未实测动效。\n\n热度：12月18日 CSS Winner 页计数 15，非播放量。\n\n### Skyline AI：地图与维修时序并列\n\nImran Hossen｜2026-12-18 榜单观察；首发日未核  \n[查看原作](https://dribbble.com/shots/27986587-AI-SaaS-Dashboard-Power-Grid-Inspection-App)\n\n左侧地图负责定位，严重等级和事件时间轴负责维修决策。\n\n可借鉴：空间信息与执行信息同屏，但不挤在同一张图上。\n\n核验：作者概念和原静帧；未验证产品运行。\n\n热度：12月18日榜单显示 10k 浏览、146 喜欢。\n\n### DataPilot：让 AI 把修改的影响讲清楚\n\nPhenomenon Product｜2026-12-18 榜单观察；首发日未核  \n[查看原作](https://dribbble.com/shots/27984494-AI-Data-Engineering-Web-App-Design-DataPilot)\n\n数据管道界面让 AI 给出故障原因、修改的影响，再由工程师确认。\n\n可借鉴：把确认动作放到证据旁，不让关键决策藏进聊天记录。\n\n核验：作者图文和原静帧；未操作实际产品。\n\n热度：12月18日榜单显示 19.2k 浏览、177 喜欢。\n\n### Lumière：珠宝后台也保留品牌语气\n\nVlad Bahatskyi / VALMAX｜2026-12-18 榜单观察；首发日未核  \n[查看原作](https://dribbble.com/shots/27983904-Dashboard-for-Jewelry-E-Commerce-Lumi-re)\n\n用衬线字和珠宝图片点到为止，经营数据仍在稳定网格。\n\n可借鉴：品牌感留给标题与细节，不牺牲数字对齐。\n\n核验：作者图文和原静帧；未验证上线。\n\n热度：12月18日榜单显示 18.3k 浏览、139 喜欢。\n\n### Flysight：把离机和开伞变成复盘锚点\n\nJack R. / RonDesignLab｜2026-12-18 榜单观察；首发日未核  \n[查看原作](https://dribbble.com/shots/27985637-Flysight-Skydiving-Jump-Tracker-App-UI-UX-Design)\n\n高度曲线上标记离机和开伞，地图和笔记都可回到同一事件。\n\n可借鉴：把多视图同步建立在事件上，不只是同步拖动时间轴。\n\n核验：核验作者页面和原静帧，未测硬件。\n\n热度：12月18日榜单显示 6.6k 浏览、67 喜欢。\n\n### Suno：让发电量和投资收益各有视觉通道\n\nNea Studio｜2026-06-01 Behance 发布，旧作  \n[查看原作](https://www.behance.net/gallery/250116953/Suno-Brand-Product-Design) · [演示／流程](https://welovedaily.net/projects/suno-brand-product-design)\n\n太阳能投资平台用白色数据卡和青柠色主动作区分发电状态、投资组合收益和操作。\n\n可借鉴：高频指标保持稳定，品牌色留给下一步动作。\n\n核验：核验作者案例和转载的原作界面拼图；未操作真实平台；与音乐工具同名但无关。\n\n热度：12月18日查得较旧 Behance 索引 37,081 浏览、2,745 赞赏，不是实时值。\n\n## UI动效\n\n### RefractGL：镜片改变的不只是亮度\n\ncadmium228｜2026-12-06 作者展示，首发未单独核验  \n[查看原作](https://sellset.cyou/demo.html) · [演示／流程](https://github.com/cadmium228/RefractGL/blob/main/docs/lens.gif)\n\n镜片移过山脊时，镜内轮廓实际错位，镜外轮廓和底部工具栏不动。\n\n可借鉴：单独切换折射强度，区分笔画移动和高光扫过。\n\n核验：已检查作者原始 GIF 的多个时间点和着色器；实录中的镜片在移动，固定轮廓是后续试验；未实测 GPU。\n\n热度：公开作品热度未核。\n\n### CMS Spiral Vortex：把惯性施加到照片轨道\n\nAxis Supply｜2026-12-16 Framer 上架  \n[查看原作](https://www.framer.com/marketplace/components/cms-spiral-vortex/) · [演示／流程](https://cmsspiralvortex.framer.website/)\n\n分段照片绕同一个旋涡排布，拖拽有惯性，滚动可以推动轨道。\n\n可借鉴：让两种输入共享一条可追踪轨迹，不要各自改变摆放规则。\n\n核验：作者说明和原图；未实测交互。\n\n热度：未核公开热度。\n\n### Cursor Team Carousel：光标像人一样把照片递进来\n\n8AM｜2026-12-09 Framer 上架  \n[查看原作](https://www.framer.com/marketplace/components/cursor-team-carousel/) · [演示／流程](https://cursor-team-carousel.framer.website/)\n\n画出框线、带着照片过来、最后才打出个人留言。\n\n可借鉴：先让观众看到谁在布置内容，再给最终信息。\n\n核验：作者说明和原图；未实测交互。\n\n热度：未核公开热度。\n\n### Cart Drop Button：点击后，用落袋告诉你已加购\n\nBhavin Hirpara｜2026-12-14 Framer 上架  \n[查看原作](https://www.framer.com/marketplace/components/cart-drop-button/) · [演示／流程](https://cartdropbutton.framer.website/)\n\n点击后文字收起，购物袋落入车内，依次出现紫色勾、Added 和数量角标，再恢复。\n\n可借鉴：短动画告诉用户结果发生在哪，不必另跳确认弹窗。\n\n核验：核验作者说明和组件原图；未实际点击。\n\n热度：未核公开热度。\n\n### Retro UI Slider：同一滑块穿过三种视觉年代\n\nLouis Studios｜2026-12-10 Framer 上架  \n[查看原作](https://www.framer.com/marketplace/components/retro-ui-slider/) · [演示／流程](https://wandering-shower-882536.framer.app/)\n\n拖动时手柄从像素环变成果冻感，再变成扁平蓝色。\n\n可借鉴：让手指锚点不变，仅让材质和界面语言换年代。\n\n核验：核验作者说明与 4.767 秒原演示帧；未实拖。\n\n热度：未核公开热度。\n\n### iPhone Swipe Button：没划完和划完，反馈不同\n\nKartikey J｜2026-12-16 Framer 上架  \n[查看原作](https://www.framer.com/marketplace/components/iphone-swipe-button/) · [演示／流程](https://internal-shortbread-371662.framer.app/)\n\n拉丝滑块未完成就回弹并轻微挤压，完成则把箭头换成勾，再淡出。\n\n可借鉴：把退回和确认分开，手未离开时不提前报成功。\n\n核验：作者原图和交互说明；阻尼和拖动手感未实测。\n\n热度：未核公开热度。\n\n### Black Hole Menu：把入口展开成环形目标\n\nMenu Only｜2026-12-14 Framer 上架  \n[查看原作](https://www.framer.com/marketplace/components/black-hole-menu/) · [演示／流程](https://black-hole-menu.framer.website/)\n\n胶囊打开时以星空轨道组织选项，不是垂直下拉。\n\n可借鉴：让每个目的地落到一个可识别的轨道位置。\n\n核验：核验原演示 5.083 秒索引帧和作者说明；未操作导航。\n\n热度：未核公开热度。\n\n### Small Talk：在原位替换上下文提示\n\nSTUDIO EO｜2026-12-14 Framer 上架  \n[查看原作](https://www.framer.com/marketplace/components/small-talk/) · [演示／流程](https://studioeo-small-talk.framer.website/)\n\n悬停时原位改写提示，而不是弹出另一个区域。\n\n可借鉴：布局空间有限时，让提示文本接力，外层控件留在原位。\n\n核验：核验原演示 5.367 秒索引帧及作者说明；未实际触发。\n\n热度：未核公开热度。\n\n### 液态按钮组：圆点与选中胶囊融成一个形状\n\nSamrat Chowdhury｜2026-12-02 Contra 发布  \n[查看原作](https://contra.com/p/oZZoL7WW-button-group-liquid-morphing) · [演示／流程](https://media.contra.com/video/upload/fl_progressive/q_auto:best,w_800/t8fgjxxby9qwcdg3heva.mp4)\n\n切换设备时，蓝色胶囊在 Watch、Mobile、Tablet、Desktop 之间移动；原本独立的圆点会与高亮胶囊融合。\n\n可借鉴：让形变只影响选中态，四个选项的顺序和排列不跟着变。\n\n核验：核验作者 8.78 秒原片多个时间点；WebGL2 来自作者说明，键盘和辅助功能未实测。\n\n热度：作者项目页索引列 0 浏览、0 喜欢，非影片播放。\n\n### 外卖 AI 助手：不离开推荐流就能改配菜\n\nSafayet Hossain｜2026-12-18 索引核验；作者首发日未核  \n[查看原作](https://dribbble.com/shots/27946104-Smart-Food-Delivery-AI-Assistant-Mobile-App-UI-Animation)\n\n从底栏输入到菜品卡推荐，作者设计了滑动微调口味／配菜，再用路线抽屉跟单。\n\n可借鉴：把低成本修改留在已经生成的卡片旁，不让用户重开请求。\n\n核验：核对作者动效概念说明及原始视频海报；未完整播放，也不是上线或业务转化证明。\n\n热度：12月18日 Dribbble 约 4k 浏览、82 喜欢。\n\n### VAULTIQ：让环境呼吸与按下反馈分开\n\nMurad Hossain｜2026-12-18 索引核验；作者首发日未核  \n[查看原作](https://dribbble.com/shots/27938102-VAULTIQ-AI-Personal-Finance-App-Mobile-UI-Motion)\n\n虹彩 AI 球承担导览氛围，净资产、预算仪表的主动点击用另一种短弹簧反馈。\n\n可借鉴：把等待的慢节奏和用户动作的快反馈区分开。\n\n核验：作者 Figma Motion 概念说明及原始视频海报；未全片播放或实操。\n\n热度：12月18日 Dribbble 约 1.7k 浏览、26 喜欢。\n\n### Sticky：让吸顶接入和离开都不变速突跳\n\nJesper Landberg｜2026-12-17 Codrops 推荐；首发未核  \n[查看原作](https://sticky.jesperlandberg.com/) · [演示／流程](https://tympanus.net/codrops/discover/sticky/)\n\n同页对比普通 CSS sticky 和柔化版。柔化版提前进入吸附并渐出；容器变短时同时压缩进出段。\n\n可借鉴：只处理吸附边界的速度，不给整页套一层平滑滚动；留普通模式给减少动态效果的用户。\n\n核验：核验作者说明、原案例图和时序曲线；未实拖。\n\n热度：未核公开作品热度。\n\n## 趣味交互\n\n### OpenPiano：琴键、琴槌和声音一起动\n\nXueqiao (Joe) Xu｜2026-12-15 作者展示  \n[查看原作](https://openpiano.net) · [演示／流程](https://github.com/qiao/openpiano)\n\n同一个 MIDI 音符驱动键盘、琴槌／手腕动作和声音，可切换固定机位。\n\n可借鉴：把同一个输入同时交给多个有因果关系的反馈，而不是一条装饰时间轴。\n\n核验：核验作者说明和实际画面；未实弹回放。\n\n热度：12月18日 GitHub 139 stars、20 forks，非播放量。\n\n### Low Sun：接管正在巡游的赛车\n\nLovis Odin｜2026-12-15 Codrops 收录，首发未核  \n[查看原作](https://low-sun-five.vercel.app/) · [演示／流程](https://tympanus.net/codrops/discover/low-sun/)\n\n演示模式让车自动巡游；玩家输入后直接接管同一辆车。\n\n可借鉴：自动展示无需另做一套场景；接管应保留当前视角和位置。\n\n核验：播放并抽看 31 秒原预告：18 秒码头翻车有火花，21 秒峡谷撞击有离散零件。未实玩。\n\n热度：公开作品热度未核。\n\n### No Flat Ground：把坡度交给车把表达\n\nJan Ilavsky｜2026-12-16 itch 上线报道；12-17 Codrops 收录  \n[查看原作](https://split82.itch.io/no-flat-ground) · [演示／流程](https://tympanus.net/codrops/discover/no-flat-ground/)\n\n第一人称车把随坡度变化；按住踏板出发，并有手动和辅助模式。\n\n可借鉴：先用载具姿态表达地形，再补充文字提示。\n\n核验：核验作者项目画面及玩法说明；本次未能打开 itch 试玩。\n\n热度：公开作品热度未核。\n\n### Wishcraft：在脚下的世界里实现愿望\n\nHakim El Hattab｜2026-12-16 收录，12-17 推荐；首发未核  \n[查看原作](https://wishcraft.world/) · [演示／流程](https://tympanus.net/codrops/discover/wishcraft/)\n\n文字或语音许愿后，同一片草地上出现广场或小屋，而不是弹出一张生成图。\n\n可借鉴：保留用户位置，让 AI 的结果出现在原有空间里。\n\n核验：核验起始界面、控制说明和变化前后原画面；未提交愿望或测试共享。\n\n热度：公开作品热度未核。\n\n### HyperSelect：文字选区长出闪电\n\nAli Sepahvand｜2026-12-17 推荐；首发未核  \n[查看原作](https://alixsep.github.io/hyperselect/) · [演示／流程](https://github.com/alixsep/hyperselect)\n\n拖选段落时，原生选区的矩形成为闪电或火焰的边界；取消后粒子自然消散。\n\n可借鉴：保留原生选区行为，只把特效挂到真实几何；无 WebGL 时仍可选择。\n\n核验：看原作 Volt 封面及作者说明。云端实测能跨行选中，但只出现原生高亮，未在此设备复现着色器。\n\n热度：12月18日 GitHub 12 stars，非游玩量。\n\n### Tailfin：照片能回到拍摄那一刻\n\nFelix Yang｜2026-12-17 推荐；首发未核  \n[查看原作](https://github.com/felixpy/tailfin)\n\n飞行时按 K 捕捉视角，分享可重新加载飞机、镜头、位置和天气。\n\n可借鉴：把截图当作可恢复的场景锚点，而不是只分享一张图。\n\n核验：核验作者说明和飞行画面；未跑本地 WebGPU 构建，未核到公开即玩链接。\n\n热度：12月18日 GitHub 351 stars、55 forks，非游玩量。\n\n## AI产品宣传\n\n### Gem：让彗星先把助手带入画面\n\nKitze｜2026-12-14 作者发布  \n[查看原作](https://x.com/thekitze/status/2132507048164446322) · [演示／流程](https://launchscene.app/v/gem-the-best-personal-assistant-based-on-gemini-4)\n\n紫色星空过渡到彩虹彗星，吉祥物进入浅色云层，随后切到手机和手表实演镜头。\n\n可借鉴：用一段短开场建立视觉母题，把较长镜头留给界面。\n\n核验：核验原片静帧和第三方分镜索引；未试产品。Gem 是 Kitze 的独立产品。\n\n热度：索引列 12月15日 X 约 19 万观看，未独立复核。\n\n### 腾讯 Hy Image3.5：从画面到可重打光的场景\n\n腾讯混元｜2026-12-17 官方展示  \n[查看原作](https://x.com/TencentHunyuan/status/2133550234609561866) · [演示／流程](https://aistudio.tencent.com/visual)\n\n宇航员猫插画拆成场景、角色和灯光层，宣传演示中拖动灯或猫就会改写阴影。\n\n可借鉴：最后一步给用户一个可操作的素材，不在生成完毕的静帧收尾。\n\n核验：核验原片对应静帧和官方说明；未独立完整播放或操作片中网页。\n\n热度：公开作品热度未核。\n\n### Muse 印度发布片：用吉祥物入场讲本地发布\n\nMeta / Alexandr Wang｜2026-12-16 区域发布影片  \n[查看原作](https://twitter.com/alexandr_wang/status/2133057298092486758) · [演示／流程](https://launchgallery.video/video/meta-muse-lands-in-india-a-bollywood-style-homecoming-launch-film/)\n\n戴墨镜的吉祥物冲向欢迎仪式，迎宾灯盘和群舞引出门口红色额饰。\n\n可借鉴：品牌角色可以靠实际参与仪式完成转场，不必只用地区符号做背景。\n\n核验：核验原视频封面和镜头索引；这是品牌短片，不是模型流程演示。\n\n热度：12月18日第三方索引列原帖约 230 万浏览、2.4 万喜欢，未独立复核。\n\n### Eleven Lipsync：同一张脸上切三种状态\n\nElevenLabs｜2026-12-17 官方发布  \n[查看原作](https://elevenlabs.io/blog/eleven-lipsync)\n\n粉发主持人的机位和画面不变，底下依次切 Original、Dub only 和 Dub + LipSync，黑色下划线标出当前模式。\n\n可借鉴：对比效果时固定演员和构图，让用户只比嘴型。\n\n核验：云浏览器播放官方 27.05 秒演示并检查开场和 11.73 秒；未独立执行生成。\n\n热度：未核可比公开热度。\n\n### Skydive：让每次语音指令都在画面中有回声\n\nOpenAI｜2026-12-14 官方发布  \n[查看原作](https://x.com/OpenAI/status/2132557293476823050) · [演示／流程](https://openai.com/index/meet-skydive/)\n\n从厨房腾不出手，切到桌面创作；手写布朗尼配方转成文字，发光着色器紧接口头指令变化。\n\n可借鉴：语音交互的展示不只拍说话，也给指令对应的界面反馈。\n\n核验：核验官方影片封面、产品原页及分镜索引；未独立完整观看 140 秒影片或试功能。\n\n热度：12月18日第三方索引列 X 原帖 3840 万浏览、12.46 万喜欢，非直播流指标。\n\n## AI制作动画\n\n### 《此刻》：神话科幻短片里的龙\n\n许宏宇 / 热血动物联盟｜2026-12-16 官方发布  \n[查看原作](https://m.weibo.cn/2/detail/5376731441792844) · [演示／流程](https://www.sina.cn/news/detail/5376851054955321.html)\n\n团队发布 3:17 神话科幻先导片，另放出龙相关制作片；官方署名使用 Seedance 2.6。\n\n可借鉴：把制作最难的镜头单独拆出来展示，让观众看到模型使用的具体场景。\n\n核验：核验原片条目、署名、追加制作片的说明和原封面；原播放器未成功启动，逐镜头分工不明。\n\n热度：12月18日索引显示原片 516 播放。\n\n### CONTACT：用统一地景参考保持伪档案感\n\nMichael Allingag / Diffract Studio｜2026-12-11 发布  \n[查看原作](https://www.youtube.com/watch?v=Xt0iIDwA6ZA) · [演示／流程](https://joinwonder.film/projects/contact-wonder-community-x-openart)\n\n九分钟月球恐怖短片用 4:3 伪 1970 年代档案质感；导演称用 Seedream 5.5 做地点参考，片方列 OpenArt、Seedance 2.5、ElevenLabs v4、Suno v6。\n\n可借鉴：先出一组地点参考再做镜头；生成工具为画面和声音供素材，片方仍署名真人导演。\n\n核验：核验成片入口、原海报和作者工具说明；未独立确认逐镜头工具分工。\n\n热度：12月18日 Wonder 条目 60 浏览、10 喜欢，非 YouTube 指标。\n\n### A Little World of Love：先定一家三口的形象，再拍短片\n\nParul Sharma｜2026-12-15 Contra 发布；作者标注项目 12月1–7日  \n[查看原作](https://contra.com/p/QNrB6MoZ-a-little-world-of-love-or-cinematic-3-d-animated-short-film) · [演示／流程](https://media.contra.com/video/upload/fl_progressive/q_auto%3Abest%2Cw_3900/mte0y6vssprbsirfse1n.mp4)\n\n先定义女人和两只狗的 3D 角色参考，再编排自然动作和镜头衔接。\n\n可借鉴：把同一组角色参考用于不同景别，最后人工检查连接处的表演。\n\n核验：核验作者 31.15 秒成片抽样、分镜图和项目说明；作者只列 Google Flow、Kling AI、Adobe Suite 标签，未公开精确模型及逐镜头分工。\n\n热度：12月18日 Contra 公开索引 2 次浏览、0 喜欢。\n\n### four：呼吸同步，镜中人却慢半拍\n\nApoorv Darshan｜2026-12-13 作者发布  \n[查看原作](https://compilm.com/films/four/) · [演示／流程](https://youtu.be/KDLIlA7cDzg)\n\n作者导演，Claude Fable 5.2 写 Python，在 Blender 5.3.1 / Cycles 渲染 1,440 帧；ElevenLabs v4 做声音，FFmpeg 合成。镜像先与本体共用呼吸，头部晚 0.55 秒，后来单独停住。\n\n可借鉴：维持两者共用的呼吸节拍，只给头部单独的时间偏移；反常会更清楚。\n\n核验：核验作者成片入口、原剧照和源代码；未独立完整观看。AI 辅助写代码，不是视频模型生成，也不提供手工关键帧工程。\n\n热度：12月18日 Contra 作品页索引 5 次浏览，非影片播放。\n\n### Between the Lines：用主镜头固定二维短片的场景\n\nSimay Ezer Pekcan / Flick｜2026-11-30 作者发布拆解  \n[查看原作](https://www.youtube.com/watch?v=JOYoetswdQY)\n\n制作方先搭主镜头，在 Flick 3D Stage 固定机位框架、灯光和色彩，再用 Seedance 生成；远景简化小角色动作以保留手绘感。\n\n可借鉴：先统一空间和灯光，再按景别改提示词，而不是给所有镜头同一段动作描述。\n\n核验：核验作者视频说明和原缩略图；未完整播放，不确定 Seedance 版本。\n\n热度：12月18日查得 YouTube 公开索引 23,798 浏览、699 喜欢；索引约两天前抓取。\n\n## 延伸阅读（不计入案例）\n\n### Safari 27.3：为什么超冲曲线不必再掉回主线程\n\nAntoine Quint｜WebKit 官方工程说明｜2026-12-17｜[读原文](https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/)\n\nWebKit 将可加速动画的计算放到 UI 进程中的线程，Core Animation 继续合成；作者列出路径动画、非 1 倍速、叠加/累积组合以及输出越界的 cubic-bezier，并说明同一元素能混合滚动驱动与时间驱动。\n\n可借鉴：卡片弹性超冲和滚动一起卡时，先确认运行路径再改曲线。width 等布局属性并不因此免开销；文中 linear()/steps() 的加速是 Technology Preview 范围。核验官方正文，未做设备性能测量。\n\n### PortalGL：加载前后共用同一个空间位置\n\nJOYCO Studio｜原文未标首发；作者展示于 2026-12-07，Codrops 2026-12-17 推荐｜[读原文](https://joyco.studio/blog/portalgl-behind-the-scenes) · [布局边界](https://github.com/joyco-studio/portalgl/blob/main/docs/reference.md#supported-layouts)\n\n同位置先画可动线框；完整反射材质和模型就绪后再替换。团队给出的火箭线稿和完整资产分别为 144 KB、3.9 MB。滚动和渲染置于同一帧循环，不同资产独立降质。\n\n可借鉴：让资源就绪触发占位切换，并维持空间锚点。作者实现不支持任意变换宿主、嵌套滚动或圆角裁切，不能当作卡片折行的即插方案。已读作者正文及限制，未实测性能。\n\n### 车外提示不只发信号：怎样让行人知道车辆收到了反馈\n\nHadi Rahmati、Raiful Hasan｜Design Science｜2026-11-24 在线发表｜[读开放全文](https://doi.org/10.1017/dsj.2026.10094)\n\n文章用理论归纳、20 项既有设计的分析和 6 个场景，讨论提示的可见性、持续时间、可更改性及其与车辆的对应关系，包括用短而明确的回执代替额外叠提示。\n\n可借鉴：做交互验收时分别问谁收到了反馈、何时确认、提示留多久。范围是车外 HMI，不是车内动效，也没有做道路或 VR 验证。\n",
+      "cases": [
+        {
+          "id": "2026-12-18-design-878af63b07",
+          "date": "2026-12-18",
+          "title": "月冈温泉 いま井：用一个字串起网站的构图",
+          "author": "SEESAW",
+          "originalDateNote": "2026-12-16 CSS Winner Star；官网首发未核",
+          "module": "UI设计",
+          "fullText": "把书法「井」拆成括号，让客房、会席、汤泉各自有一块留白。\n\n可借鉴：开合方向可以延用标识的构图，不用再叠一套装饰。\n\n核验：核验官网和作者图文；未实测动效。\n\n热度：12月18日 CSS Winner 页计数 15，非播放量。",
+          "verification": "核验官网和作者图文；未实测动效。",
+          "limitations": "核验官网和作者图文；未实测动效。",
+          "heat": "12月18日 CSS Winner 页计数 15，非播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://imai-tsukioka.com/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://seesaw-design.co.jp/works/website/tsukioka-onsen-imai-creative-direction/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-design-fce04db670",
+          "date": "2026-12-18",
+          "title": "Skyline AI：地图与维修时序并列",
+          "author": "Imran Hossen",
+          "originalDateNote": "2026-12-18 榜单观察；首发日未核",
+          "module": "UI设计",
+          "fullText": "左侧地图负责定位，严重等级和事件时间轴负责维修决策。\n\n可借鉴：空间信息与执行信息同屏，但不挤在同一张图上。\n\n核验：作者概念和原静帧；未验证产品运行。\n\n热度：12月18日榜单显示 10k 浏览、146 喜欢。",
+          "verification": "作者概念和原静帧；未验证产品运行。",
+          "limitations": "作者概念和原静帧；未验证产品运行。",
+          "heat": "12月18日榜单显示 10k 浏览、146 喜欢。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27986587-AI-SaaS-Dashboard-Power-Grid-Inspection-App"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-design-3ea6f77d5c",
+          "date": "2026-12-18",
+          "title": "DataPilot：让 AI 把修改的影响讲清楚",
+          "author": "Phenomenon Product",
+          "originalDateNote": "2026-12-18 榜单观察；首发日未核",
+          "module": "UI设计",
+          "fullText": "数据管道界面让 AI 给出故障原因、修改的影响，再由工程师确认。\n\n可借鉴：把确认动作放到证据旁，不让关键决策藏进聊天记录。\n\n核验：作者图文和原静帧；未操作实际产品。\n\n热度：12月18日榜单显示 19.2k 浏览、177 喜欢。",
+          "verification": "作者图文和原静帧；未操作实际产品。",
+          "limitations": "作者图文和原静帧；未操作实际产品。",
+          "heat": "12月18日榜单显示 19.2k 浏览、177 喜欢。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27984494-AI-Data-Engineering-Web-App-Design-DataPilot"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-design-15e0b438cb",
+          "date": "2026-12-18",
+          "title": "Lumière：珠宝后台也保留品牌语气",
+          "author": "Vlad Bahatskyi / VALMAX",
+          "originalDateNote": "2026-12-18 榜单观察；首发日未核",
+          "module": "UI设计",
+          "fullText": "用衬线字和珠宝图片点到为止，经营数据仍在稳定网格。\n\n可借鉴：品牌感留给标题与细节，不牺牲数字对齐。\n\n核验：作者图文和原静帧；未验证上线。\n\n热度：12月18日榜单显示 18.3k 浏览、139 喜欢。",
+          "verification": "作者图文和原静帧；未验证上线。",
+          "limitations": "作者图文和原静帧；未验证上线。",
+          "heat": "12月18日榜单显示 18.3k 浏览、139 喜欢。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27983904-Dashboard-for-Jewelry-E-Commerce-Lumi-re"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-design-9cdc9ec019",
+          "date": "2026-12-18",
+          "title": "Flysight：把离机和开伞变成复盘锚点",
+          "author": "Jack R. / RonDesignLab",
+          "originalDateNote": "2026-12-18 榜单观察；首发日未核",
+          "module": "UI设计",
+          "fullText": "高度曲线上标记离机和开伞，地图和笔记都可回到同一事件。\n\n可借鉴：把多视图同步建立在事件上，不只是同步拖动时间轴。\n\n核验：核验作者页面和原静帧，未测硬件。\n\n热度：12月18日榜单显示 6.6k 浏览、67 喜欢。",
+          "verification": "核验作者页面和原静帧，未测硬件。",
+          "limitations": "核验作者页面和原静帧，未测硬件。",
+          "heat": "12月18日榜单显示 6.6k 浏览、67 喜欢。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27985637-Flysight-Skydiving-Jump-Tracker-App-UI-UX-Design"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-design-24b5207e74",
+          "date": "2026-12-18",
+          "title": "Suno：让发电量和投资收益各有视觉通道",
+          "author": "Nea Studio",
+          "originalDateNote": "2026-06-01 Behance 发布，旧作",
+          "module": "UI设计",
+          "fullText": "太阳能投资平台用白色数据卡和青柠色主动作区分发电状态、投资组合收益和操作。\n\n可借鉴：高频指标保持稳定，品牌色留给下一步动作。\n\n核验：核验作者案例和转载的原作界面拼图；未操作真实平台；与音乐工具同名但无关。\n\n热度：12月18日查得较旧 Behance 索引 37,081 浏览、2,745 赞赏，不是实时值。",
+          "verification": "核验作者案例和转载的原作界面拼图；未操作真实平台；与音乐工具同名但无关。",
+          "limitations": "核验作者案例和转载的原作界面拼图；未操作真实平台；与音乐工具同名但无关。",
+          "heat": "12月18日查得较旧 Behance 索引 37,081 浏览、2,745 赞赏，不是实时值。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.behance.net/gallery/250116953/Suno-Brand-Product-Design"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://welovedaily.net/projects/suno-brand-product-design"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-motion-90cf65bcab",
+          "date": "2026-12-18",
+          "title": "RefractGL：镜片改变的不只是亮度",
+          "author": "cadmium228",
+          "originalDateNote": "2026-12-06 作者展示，首发未单独核验",
+          "module": "UI动效",
+          "fullText": "镜片移过山脊时，镜内轮廓实际错位，镜外轮廓和底部工具栏不动。\n\n可借鉴：单独切换折射强度，区分笔画移动和高光扫过。\n\n核验：已检查作者原始 GIF 的多个时间点和着色器；实录中的镜片在移动，固定轮廓是后续试验；未实测 GPU。\n\n热度：公开作品热度未核。",
+          "verification": "已检查作者原始 GIF 的多个时间点和着色器；实录中的镜片在移动，固定轮廓是后续试验；未实测 GPU。",
+          "limitations": "已检查作者原始 GIF 的多个时间点和着色器；实录中的镜片在移动，固定轮廓是后续试验；未实测 GPU。",
+          "heat": "公开作品热度未核。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://sellset.cyou/demo.html"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://github.com/cadmium228/RefractGL/blob/main/docs/lens.gif"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-motion-959a78b75f",
+          "date": "2026-12-18",
+          "title": "CMS Spiral Vortex：把惯性施加到照片轨道",
+          "author": "Axis Supply",
+          "originalDateNote": "2026-12-16 Framer 上架",
+          "module": "UI动效",
+          "fullText": "分段照片绕同一个旋涡排布，拖拽有惯性，滚动可以推动轨道。\n\n可借鉴：让两种输入共享一条可追踪轨迹，不要各自改变摆放规则。\n\n核验：作者说明和原图；未实测交互。\n\n热度：未核公开热度。",
+          "verification": "作者说明和原图；未实测交互。",
+          "limitations": "作者说明和原图；未实测交互。",
+          "heat": "未核公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/cms-spiral-vortex/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://cmsspiralvortex.framer.website/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-motion-6b712b959e",
+          "date": "2026-12-18",
+          "title": "Cursor Team Carousel：光标像人一样把照片递进来",
+          "author": "8AM",
+          "originalDateNote": "2026-12-09 Framer 上架",
+          "module": "UI动效",
+          "fullText": "画出框线、带着照片过来、最后才打出个人留言。\n\n可借鉴：先让观众看到谁在布置内容，再给最终信息。\n\n核验：作者说明和原图；未实测交互。\n\n热度：未核公开热度。",
+          "verification": "作者说明和原图；未实测交互。",
+          "limitations": "作者说明和原图；未实测交互。",
+          "heat": "未核公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/cursor-team-carousel/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://cursor-team-carousel.framer.website/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-motion-ade9c84bb1",
+          "date": "2026-12-18",
+          "title": "Cart Drop Button：点击后，用落袋告诉你已加购",
+          "author": "Bhavin Hirpara",
+          "originalDateNote": "2026-12-14 Framer 上架",
+          "module": "UI动效",
+          "fullText": "点击后文字收起，购物袋落入车内，依次出现紫色勾、Added 和数量角标，再恢复。\n\n可借鉴：短动画告诉用户结果发生在哪，不必另跳确认弹窗。\n\n核验：核验作者说明和组件原图；未实际点击。\n\n热度：未核公开热度。",
+          "verification": "核验作者说明和组件原图；未实际点击。",
+          "limitations": "核验作者说明和组件原图；未实际点击。",
+          "heat": "未核公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/cart-drop-button/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://cartdropbutton.framer.website/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-motion-63566fb727",
+          "date": "2026-12-18",
+          "title": "Retro UI Slider：同一滑块穿过三种视觉年代",
+          "author": "Louis Studios",
+          "originalDateNote": "2026-12-10 Framer 上架",
+          "module": "UI动效",
+          "fullText": "拖动时手柄从像素环变成果冻感，再变成扁平蓝色。\n\n可借鉴：让手指锚点不变，仅让材质和界面语言换年代。\n\n核验：核验作者说明与 4.767 秒原演示帧；未实拖。\n\n热度：未核公开热度。",
+          "verification": "核验作者说明与 4.767 秒原演示帧；未实拖。",
+          "limitations": "核验作者说明与 4.767 秒原演示帧；未实拖。",
+          "heat": "未核公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/retro-ui-slider/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://wandering-shower-882536.framer.app/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-motion-6f2e8b5b89",
+          "date": "2026-12-18",
+          "title": "iPhone Swipe Button：没划完和划完，反馈不同",
+          "author": "Kartikey J",
+          "originalDateNote": "2026-12-16 Framer 上架",
+          "module": "UI动效",
+          "fullText": "拉丝滑块未完成就回弹并轻微挤压，完成则把箭头换成勾，再淡出。\n\n可借鉴：把退回和确认分开，手未离开时不提前报成功。\n\n核验：作者原图和交互说明；阻尼和拖动手感未实测。\n\n热度：未核公开热度。",
+          "verification": "作者原图和交互说明；阻尼和拖动手感未实测。",
+          "limitations": "作者原图和交互说明；阻尼和拖动手感未实测。",
+          "heat": "未核公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/iphone-swipe-button/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://internal-shortbread-371662.framer.app/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-motion-2b261ddd5a",
+          "date": "2026-12-18",
+          "title": "Black Hole Menu：把入口展开成环形目标",
+          "author": "Menu Only",
+          "originalDateNote": "2026-12-14 Framer 上架",
+          "module": "UI动效",
+          "fullText": "胶囊打开时以星空轨道组织选项，不是垂直下拉。\n\n可借鉴：让每个目的地落到一个可识别的轨道位置。\n\n核验：核验原演示 5.083 秒索引帧和作者说明；未操作导航。\n\n热度：未核公开热度。",
+          "verification": "核验原演示 5.083 秒索引帧和作者说明；未操作导航。",
+          "limitations": "核验原演示 5.083 秒索引帧和作者说明；未操作导航。",
+          "heat": "未核公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/black-hole-menu/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://black-hole-menu.framer.website/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-motion-729db8c9b9",
+          "date": "2026-12-18",
+          "title": "Small Talk：在原位替换上下文提示",
+          "author": "STUDIO EO",
+          "originalDateNote": "2026-12-14 Framer 上架",
+          "module": "UI动效",
+          "fullText": "悬停时原位改写提示，而不是弹出另一个区域。\n\n可借鉴：布局空间有限时，让提示文本接力，外层控件留在原位。\n\n核验：核验原演示 5.367 秒索引帧及作者说明；未实际触发。\n\n热度：未核公开热度。",
+          "verification": "核验原演示 5.367 秒索引帧及作者说明；未实际触发。",
+          "limitations": "核验原演示 5.367 秒索引帧及作者说明；未实际触发。",
+          "heat": "未核公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/components/small-talk/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://studioeo-small-talk.framer.website/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-motion-202d53d680",
+          "date": "2026-12-18",
+          "title": "液态按钮组：圆点与选中胶囊融成一个形状",
+          "author": "Samrat Chowdhury",
+          "originalDateNote": "2026-12-02 Contra 发布",
+          "module": "UI动效",
+          "fullText": "切换设备时，蓝色胶囊在 Watch、Mobile、Tablet、Desktop 之间移动；原本独立的圆点会与高亮胶囊融合。\n\n可借鉴：让形变只影响选中态，四个选项的顺序和排列不跟着变。\n\n核验：核验作者 8.78 秒原片多个时间点；WebGL2 来自作者说明，键盘和辅助功能未实测。\n\n热度：作者项目页索引列 0 浏览、0 喜欢，非影片播放。",
+          "verification": "核验作者 8.78 秒原片多个时间点；WebGL2 来自作者说明，键盘和辅助功能未实测。",
+          "limitations": "核验作者 8.78 秒原片多个时间点；WebGL2 来自作者说明，键盘和辅助功能未实测。",
+          "heat": "作者项目页索引列 0 浏览、0 喜欢，非影片播放。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/oZZoL7WW-button-group-liquid-morphing"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://media.contra.com/video/upload/fl_progressive/q_auto:best,w_800/t8fgjxxby9qwcdg3heva.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-motion-cffa8e0f88",
+          "date": "2026-12-18",
+          "title": "外卖 AI 助手：不离开推荐流就能改配菜",
+          "author": "Safayet Hossain",
+          "originalDateNote": "2026-12-18 索引核验；作者首发日未核",
+          "module": "UI动效",
+          "fullText": "从底栏输入到菜品卡推荐，作者设计了滑动微调口味／配菜，再用路线抽屉跟单。\n\n可借鉴：把低成本修改留在已经生成的卡片旁，不让用户重开请求。\n\n核验：核对作者动效概念说明及原始视频海报；未完整播放，也不是上线或业务转化证明。\n\n热度：12月18日 Dribbble 约 4k 浏览、82 喜欢。",
+          "verification": "核对作者动效概念说明及原始视频海报；未完整播放，也不是上线或业务转化证明。",
+          "limitations": "核对作者动效概念说明及原始视频海报；未完整播放，也不是上线或业务转化证明。",
+          "heat": "12月18日 Dribbble 约 4k 浏览、82 喜欢。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27946104-Smart-Food-Delivery-AI-Assistant-Mobile-App-UI-Animation"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-motion-dd12f22d52",
+          "date": "2026-12-18",
+          "title": "VAULTIQ：让环境呼吸与按下反馈分开",
+          "author": "Murad Hossain",
+          "originalDateNote": "2026-12-18 索引核验；作者首发日未核",
+          "module": "UI动效",
+          "fullText": "虹彩 AI 球承担导览氛围，净资产、预算仪表的主动点击用另一种短弹簧反馈。\n\n可借鉴：把等待的慢节奏和用户动作的快反馈区分开。\n\n核验：作者 Figma Motion 概念说明及原始视频海报；未全片播放或实操。\n\n热度：12月18日 Dribbble 约 1.7k 浏览、26 喜欢。",
+          "verification": "作者 Figma Motion 概念说明及原始视频海报；未全片播放或实操。",
+          "limitations": "作者 Figma Motion 概念说明及原始视频海报；未全片播放或实操。",
+          "heat": "12月18日 Dribbble 约 1.7k 浏览、26 喜欢。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27938102-VAULTIQ-AI-Personal-Finance-App-Mobile-UI-Motion"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-motion-415a23f514",
+          "date": "2026-12-18",
+          "title": "Sticky：让吸顶接入和离开都不变速突跳",
+          "author": "Jesper Landberg",
+          "originalDateNote": "2026-12-17 Codrops 推荐；首发未核",
+          "module": "UI动效",
+          "fullText": "同页对比普通 CSS sticky 和柔化版。柔化版提前进入吸附并渐出；容器变短时同时压缩进出段。\n\n可借鉴：只处理吸附边界的速度，不给整页套一层平滑滚动；留普通模式给减少动态效果的用户。\n\n核验：核验作者说明、原案例图和时序曲线；未实拖。\n\n热度：未核公开作品热度。",
+          "verification": "核验作者说明、原案例图和时序曲线；未实拖。",
+          "limitations": "核验作者说明、原案例图和时序曲线；未实拖。",
+          "heat": "未核公开作品热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://sticky.jesperlandberg.com/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://tympanus.net/codrops/discover/sticky/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-play-3143134014",
+          "date": "2026-12-18",
+          "title": "OpenPiano：琴键、琴槌和声音一起动",
+          "author": "Xueqiao (Joe) Xu",
+          "originalDateNote": "2026-12-15 作者展示",
+          "module": "趣味交互",
+          "fullText": "同一个 MIDI 音符驱动键盘、琴槌／手腕动作和声音，可切换固定机位。\n\n可借鉴：把同一个输入同时交给多个有因果关系的反馈，而不是一条装饰时间轴。\n\n核验：核验作者说明和实际画面；未实弹回放。\n\n热度：12月18日 GitHub 139 stars、20 forks，非播放量。",
+          "verification": "核验作者说明和实际画面；未实弹回放。",
+          "limitations": "核验作者说明和实际画面；未实弹回放。",
+          "heat": "12月18日 GitHub 139 stars、20 forks，非播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://openpiano.net"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://github.com/qiao/openpiano"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-play-412b946600",
+          "date": "2026-12-18",
+          "title": "Low Sun：接管正在巡游的赛车",
+          "author": "Lovis Odin",
+          "originalDateNote": "2026-12-15 Codrops 收录，首发未核",
+          "module": "趣味交互",
+          "fullText": "演示模式让车自动巡游；玩家输入后直接接管同一辆车。\n\n可借鉴：自动展示无需另做一套场景；接管应保留当前视角和位置。\n\n核验：播放并抽看 31 秒原预告：18 秒码头翻车有火花，21 秒峡谷撞击有离散零件。未实玩。\n\n热度：公开作品热度未核。",
+          "verification": "播放并抽看 31 秒原预告：18 秒码头翻车有火花，21 秒峡谷撞击有离散零件。未实玩。",
+          "limitations": "播放并抽看 31 秒原预告：18 秒码头翻车有火花，21 秒峡谷撞击有离散零件。未实玩。",
+          "heat": "公开作品热度未核。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://low-sun-five.vercel.app/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://tympanus.net/codrops/discover/low-sun/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-play-1d19c9df3b",
+          "date": "2026-12-18",
+          "title": "No Flat Ground：把坡度交给车把表达",
+          "author": "Jan Ilavsky",
+          "originalDateNote": "2026-12-16 itch 上线报道；12-17 Codrops 收录",
+          "module": "趣味交互",
+          "fullText": "第一人称车把随坡度变化；按住踏板出发，并有手动和辅助模式。\n\n可借鉴：先用载具姿态表达地形，再补充文字提示。\n\n核验：核验作者项目画面及玩法说明；本次未能打开 itch 试玩。\n\n热度：公开作品热度未核。",
+          "verification": "核验作者项目画面及玩法说明；本次未能打开 itch 试玩。",
+          "limitations": "核验作者项目画面及玩法说明；本次未能打开 itch 试玩。",
+          "heat": "公开作品热度未核。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://split82.itch.io/no-flat-ground"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://tympanus.net/codrops/discover/no-flat-ground/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-play-2b2578e0bc",
+          "date": "2026-12-18",
+          "title": "Wishcraft：在脚下的世界里实现愿望",
+          "author": "Hakim El Hattab",
+          "originalDateNote": "2026-12-16 收录，12-17 推荐；首发未核",
+          "module": "趣味交互",
+          "fullText": "文字或语音许愿后，同一片草地上出现广场或小屋，而不是弹出一张生成图。\n\n可借鉴：保留用户位置，让 AI 的结果出现在原有空间里。\n\n核验：核验起始界面、控制说明和变化前后原画面；未提交愿望或测试共享。\n\n热度：公开作品热度未核。",
+          "verification": "核验起始界面、控制说明和变化前后原画面；未提交愿望或测试共享。",
+          "limitations": "核验起始界面、控制说明和变化前后原画面；未提交愿望或测试共享。",
+          "heat": "公开作品热度未核。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://wishcraft.world/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://tympanus.net/codrops/discover/wishcraft/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-play-ea9b1bc12c",
+          "date": "2026-12-18",
+          "title": "HyperSelect：文字选区长出闪电",
+          "author": "Ali Sepahvand",
+          "originalDateNote": "2026-12-17 推荐；首发未核",
+          "module": "趣味交互",
+          "fullText": "拖选段落时，原生选区的矩形成为闪电或火焰的边界；取消后粒子自然消散。\n\n可借鉴：保留原生选区行为，只把特效挂到真实几何；无 WebGL 时仍可选择。\n\n核验：看原作 Volt 封面及作者说明。云端实测能跨行选中，但只出现原生高亮，未在此设备复现着色器。\n\n热度：12月18日 GitHub 12 stars，非游玩量。",
+          "verification": "看原作 Volt 封面及作者说明。云端实测能跨行选中，但只出现原生高亮，未在此设备复现着色器。",
+          "limitations": "看原作 Volt 封面及作者说明。云端实测能跨行选中，但只出现原生高亮，未在此设备复现着色器。",
+          "heat": "12月18日 GitHub 12 stars，非游玩量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://alixsep.github.io/hyperselect/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://github.com/alixsep/hyperselect"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-play-d5d72b8367",
+          "date": "2026-12-18",
+          "title": "Tailfin：照片能回到拍摄那一刻",
+          "author": "Felix Yang",
+          "originalDateNote": "2026-12-17 推荐；首发未核",
+          "module": "趣味交互",
+          "fullText": "飞行时按 K 捕捉视角，分享可重新加载飞机、镜头、位置和天气。\n\n可借鉴：把截图当作可恢复的场景锚点，而不是只分享一张图。\n\n核验：核验作者说明和飞行画面；未跑本地 WebGPU 构建，未核到公开即玩链接。\n\n热度：12月18日 GitHub 351 stars、55 forks，非游玩量。",
+          "verification": "核验作者说明和飞行画面；未跑本地 WebGPU 构建，未核到公开即玩链接。",
+          "limitations": "核验作者说明和飞行画面；未跑本地 WebGPU 构建，未核到公开即玩链接。",
+          "heat": "12月18日 GitHub 351 stars、55 forks，非游玩量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://github.com/felixpy/tailfin"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-promo-d81967cf6c",
+          "date": "2026-12-18",
+          "title": "Gem：让彗星先把助手带入画面",
+          "author": "Kitze",
+          "originalDateNote": "2026-12-14 作者发布",
+          "module": "AI产品宣传",
+          "fullText": "紫色星空过渡到彩虹彗星，吉祥物进入浅色云层，随后切到手机和手表实演镜头。\n\n可借鉴：用一段短开场建立视觉母题，把较长镜头留给界面。\n\n核验：核验原片静帧和第三方分镜索引；未试产品。Gem 是 Kitze 的独立产品。\n\n热度：索引列 12月15日 X 约 19 万观看，未独立复核。",
+          "verification": "核验原片静帧和第三方分镜索引；未试产品。Gem 是 Kitze 的独立产品。",
+          "limitations": "核验原片静帧和第三方分镜索引；未试产品。Gem 是 Kitze 的独立产品。",
+          "heat": "索引列 12月15日 X 约 19 万观看，未独立复核。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/thekitze/status/2132507048164446322"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://launchscene.app/v/gem-the-best-personal-assistant-based-on-gemini-4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-promo-06a134ff9a",
+          "date": "2026-12-18",
+          "title": "腾讯 Hy Image3.5：从画面到可重打光的场景",
+          "author": "腾讯混元",
+          "originalDateNote": "2026-12-17 官方展示",
+          "module": "AI产品宣传",
+          "fullText": "宇航员猫插画拆成场景、角色和灯光层，宣传演示中拖动灯或猫就会改写阴影。\n\n可借鉴：最后一步给用户一个可操作的素材，不在生成完毕的静帧收尾。\n\n核验：核验原片对应静帧和官方说明；未独立完整播放或操作片中网页。\n\n热度：公开作品热度未核。",
+          "verification": "核验原片对应静帧和官方说明；未独立完整播放或操作片中网页。",
+          "limitations": "核验原片对应静帧和官方说明；未独立完整播放或操作片中网页。",
+          "heat": "公开作品热度未核。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/TencentHunyuan/status/2133550234609561866"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://aistudio.tencent.com/visual"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-promo-16e1c2838d",
+          "date": "2026-12-18",
+          "title": "Muse 印度发布片：用吉祥物入场讲本地发布",
+          "author": "Meta / Alexandr Wang",
+          "originalDateNote": "2026-12-16 区域发布影片",
+          "module": "AI产品宣传",
+          "fullText": "戴墨镜的吉祥物冲向欢迎仪式，迎宾灯盘和群舞引出门口红色额饰。\n\n可借鉴：品牌角色可以靠实际参与仪式完成转场，不必只用地区符号做背景。\n\n核验：核验原视频封面和镜头索引；这是品牌短片，不是模型流程演示。\n\n热度：12月18日第三方索引列原帖约 230 万浏览、2.4 万喜欢，未独立复核。",
+          "verification": "核验原视频封面和镜头索引；这是品牌短片，不是模型流程演示。",
+          "limitations": "核验原视频封面和镜头索引；这是品牌短片，不是模型流程演示。",
+          "heat": "12月18日第三方索引列原帖约 230 万浏览、2.4 万喜欢，未独立复核。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://twitter.com/alexandr_wang/status/2133057298092486758"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://launchgallery.video/video/meta-muse-lands-in-india-a-bollywood-style-homecoming-launch-film/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-promo-fd79973635",
+          "date": "2026-12-18",
+          "title": "Eleven Lipsync：同一张脸上切三种状态",
+          "author": "ElevenLabs",
+          "originalDateNote": "2026-12-17 官方发布",
+          "module": "AI产品宣传",
+          "fullText": "粉发主持人的机位和画面不变，底下依次切 Original、Dub only 和 Dub + LipSync，黑色下划线标出当前模式。\n\n可借鉴：对比效果时固定演员和构图，让用户只比嘴型。\n\n核验：云浏览器播放官方 27.05 秒演示并检查开场和 11.73 秒；未独立执行生成。\n\n热度：未核可比公开热度。",
+          "verification": "云浏览器播放官方 27.05 秒演示并检查开场和 11.73 秒；未独立执行生成。",
+          "limitations": "云浏览器播放官方 27.05 秒演示并检查开场和 11.73 秒；未独立执行生成。",
+          "heat": "未核可比公开热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://elevenlabs.io/blog/eleven-lipsync"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-promo-d1811ef20b",
+          "date": "2026-12-18",
+          "title": "Skydive：让每次语音指令都在画面中有回声",
+          "author": "OpenAI",
+          "originalDateNote": "2026-12-14 官方发布",
+          "module": "AI产品宣传",
+          "fullText": "从厨房腾不出手，切到桌面创作；手写布朗尼配方转成文字，发光着色器紧接口头指令变化。\n\n可借鉴：语音交互的展示不只拍说话，也给指令对应的界面反馈。\n\n核验：核验官方影片封面、产品原页及分镜索引；未独立完整观看 140 秒影片或试功能。\n\n热度：12月18日第三方索引列 X 原帖 3840 万浏览、12.46 万喜欢，非直播流指标。",
+          "verification": "核验官方影片封面、产品原页及分镜索引；未独立完整观看 140 秒影片或试功能。",
+          "limitations": "核验官方影片封面、产品原页及分镜索引；未独立完整观看 140 秒影片或试功能。",
+          "heat": "12月18日第三方索引列 X 原帖 3840 万浏览、12.46 万喜欢，非直播流指标。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/OpenAI/status/2132557293476823050"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://openai.com/index/meet-skydive/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-making-5fbd440ddd",
+          "date": "2026-12-18",
+          "title": "《此刻》：神话科幻短片里的龙",
+          "author": "许宏宇 / 热血动物联盟",
+          "originalDateNote": "2026-12-16 官方发布",
+          "module": "AI制作动画",
+          "fullText": "团队发布 3:17 神话科幻先导片，另放出龙相关制作片；官方署名使用 Seedance 2.6。\n\n可借鉴：把制作最难的镜头单独拆出来展示，让观众看到模型使用的具体场景。\n\n核验：核验原片条目、署名、追加制作片的说明和原封面；原播放器未成功启动，逐镜头分工不明。\n\n热度：12月18日索引显示原片 516 播放。",
+          "verification": "核验原片条目、署名、追加制作片的说明和原封面；原播放器未成功启动，逐镜头分工不明。",
+          "limitations": "核验原片条目、署名、追加制作片的说明和原封面；原播放器未成功启动，逐镜头分工不明。",
+          "heat": "12月18日索引显示原片 516 播放。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://m.weibo.cn/2/detail/5376731441792844"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://www.sina.cn/news/detail/5376851054955321.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-making-76f3e47a87",
+          "date": "2026-12-18",
+          "title": "CONTACT：用统一地景参考保持伪档案感",
+          "author": "Michael Allingag / Diffract Studio",
+          "originalDateNote": "2026-12-11 发布",
+          "module": "AI制作动画",
+          "fullText": "九分钟月球恐怖短片用 4:3 伪 1970 年代档案质感；导演称用 Seedream 5.5 做地点参考，片方列 OpenArt、Seedance 2.5、ElevenLabs v4、Suno v6。\n\n可借鉴：先出一组地点参考再做镜头；生成工具为画面和声音供素材，片方仍署名真人导演。\n\n核验：核验成片入口、原海报和作者工具说明；未独立确认逐镜头工具分工。\n\n热度：12月18日 Wonder 条目 60 浏览、10 喜欢，非 YouTube 指标。",
+          "verification": "核验成片入口、原海报和作者工具说明；未独立确认逐镜头工具分工。",
+          "limitations": "核验成片入口、原海报和作者工具说明；未独立确认逐镜头工具分工。",
+          "heat": "12月18日 Wonder 条目 60 浏览、10 喜欢，非 YouTube 指标。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=Xt0iIDwA6ZA"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://joinwonder.film/projects/contact-wonder-community-x-openart"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-making-4e874ffe9f",
+          "date": "2026-12-18",
+          "title": "A Little World of Love：先定一家三口的形象，再拍短片",
+          "author": "Parul Sharma",
+          "originalDateNote": "2026-12-15 Contra 发布；作者标注项目 12月1–7日",
+          "module": "AI制作动画",
+          "fullText": "先定义女人和两只狗的 3D 角色参考，再编排自然动作和镜头衔接。\n\n可借鉴：把同一组角色参考用于不同景别，最后人工检查连接处的表演。\n\n核验：核验作者 31.15 秒成片抽样、分镜图和项目说明；作者只列 Google Flow、Kling AI、Adobe Suite 标签，未公开精确模型及逐镜头分工。\n\n热度：12月18日 Contra 公开索引 2 次浏览、0 喜欢。",
+          "verification": "核验作者 31.15 秒成片抽样、分镜图和项目说明；作者只列 Google Flow、Kling AI、Adobe Suite 标签，未公开精确模型及逐镜头分工。",
+          "limitations": "核验作者 31.15 秒成片抽样、分镜图和项目说明；作者只列 Google Flow、Kling AI、Adobe Suite 标签，未公开精确模型及逐镜头分工。",
+          "heat": "12月18日 Contra 公开索引 2 次浏览、0 喜欢。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/QNrB6MoZ-a-little-world-of-love-or-cinematic-3-d-animated-short-film"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://media.contra.com/video/upload/fl_progressive/q_auto%3Abest%2Cw_3900/mte0y6vssprbsirfse1n.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-making-48cbecba46",
+          "date": "2026-12-18",
+          "title": "four：呼吸同步，镜中人却慢半拍",
+          "author": "Apoorv Darshan",
+          "originalDateNote": "2026-12-13 作者发布",
+          "module": "AI制作动画",
+          "fullText": "作者导演，Claude Fable 5.2 写 Python，在 Blender 5.3.1 / Cycles 渲染 1,440 帧；ElevenLabs v4 做声音，FFmpeg 合成。镜像先与本体共用呼吸，头部晚 0.55 秒，后来单独停住。\n\n可借鉴：维持两者共用的呼吸节拍，只给头部单独的时间偏移；反常会更清楚。\n\n核验：核验作者成片入口、原剧照和源代码；未独立完整观看。AI 辅助写代码，不是视频模型生成，也不提供手工关键帧工程。\n\n热度：12月18日 Contra 作品页索引 5 次浏览，非影片播放。",
+          "verification": "核验作者成片入口、原剧照和源代码；未独立完整观看。AI 辅助写代码，不是视频模型生成，也不提供手工关键帧工程。",
+          "limitations": "核验作者成片入口、原剧照和源代码；未独立完整观看。AI 辅助写代码，不是视频模型生成，也不提供手工关键帧工程。",
+          "heat": "12月18日 Contra 作品页索引 5 次浏览，非影片播放。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://compilm.com/films/four/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://youtu.be/KDLIlA7cDzg"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-making-13097836d0",
+          "date": "2026-12-18",
+          "title": "Between the Lines：用主镜头固定二维短片的场景",
+          "author": "Simay Ezer Pekcan / Flick",
+          "originalDateNote": "2026-11-30 作者发布拆解",
+          "module": "AI制作动画",
+          "fullText": "制作方先搭主镜头，在 Flick 3D Stage 固定机位框架、灯光和色彩，再用 Seedance 生成；远景简化小角色动作以保留手绘感。\n\n可借鉴：先统一空间和灯光，再按景别改提示词，而不是给所有镜头同一段动作描述。\n\n核验：核验作者视频说明和原缩略图；未完整播放，不确定 Seedance 版本。\n\n热度：12月18日查得 YouTube 公开索引 23,798 浏览、699 喜欢；索引约两天前抓取。",
+          "verification": "核验作者视频说明和原缩略图；未完整播放，不确定 Seedance 版本。",
+          "limitations": "核验作者视频说明和原缩略图；未完整播放，不确定 Seedance 版本。",
+          "heat": "12月18日查得 YouTube 公开索引 23,798 浏览、699 喜欢；索引约两天前抓取。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=JOYoetswdQY"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "title": "12月17日｜动效设计精选",
