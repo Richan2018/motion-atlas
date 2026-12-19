@@ -9163,5 +9163,197 @@
     "alt": "Between the Lines：用主镜头固定二维短片的场景",
     "sourceUrl": "https://i.ytimg.com/vi/JOYoetswdQY/hqdefault.jpg",
     "credit": "原作页面配图；Simay Ezer Pekcan / Flick"
+  },
+  "2026-12-19-design-5fb6ace240": {
+    "src": "images/2026-12-19-design-5fb6ace240.jpg",
+    "alt": "失落的记忆：保留照片原比例的档案网格 · 原作画面",
+    "sourceUrl": "https://www.lostmemories.space/",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-design-7dda7a069d": {
+    "src": "images/2026-12-19-design-7dda7a069d.jpg",
+    "alt": "Dazed 100 MENA：把榜单标题拆成模块 · 原作画面",
+    "sourceUrl": "https://dazed100.dazed.me/",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-design-214f7faa38": {
+    "src": "images/2026-12-19-design-214f7faa38.jpg",
+    "alt": "OffBall 25：同一套网格区分封面故事和人物卡 · 原作画面",
+    "sourceUrl": "https://2026.offball.news/",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-design-25522f3418": {
+    "src": "images/2026-12-19-design-25522f3418.jpg",
+    "alt": "Bard Architecture：海报负责扫读，正文负责报名决策 · 原作画面",
+    "sourceUrl": "https://arch.bard.edu/",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-design-9449133775": {
+    "src": "images/2026-12-19-design-9449133775.jpg",
+    "alt": "LogoCurator：让杂色素材在单色界面里保持可比 · 原作画面",
+    "sourceUrl": "https://logocurator.com/",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-design-2bcbe7f505": {
+    "src": "images/2026-12-19-design-2bcbe7f505.jpg",
+    "alt": "Insurance Coverage Dashboard：评分与保费历史不抢同一块面积 · 原作画面",
+    "sourceUrl": "https://dribbble.com/shots/27909874-Insurance-Coverage-Dashboard",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-motion-8c5c75ab18": {
+    "src": "images/2026-12-19-motion-8c5c75ab18.jpg",
+    "alt": "Codevibe：空白手机先有轮廓，再接住日历和内容卡 · 原作画面",
+    "sourceUrl": "https://anshuman-patel-portfolio.vercel.app/work/codevibe-brief-to-live",
+    "credit": "原作视频画面"
+  },
+  "2026-12-19-motion-55d0e6d139": {
+    "src": "images/2026-12-19-motion-55d0e6d139.jpg",
+    "alt": "Uncomn：把下拉刷新的状态留在状态栏边缘 · 原作画面",
+    "sourceUrl": "https://dribbble.com/shots/27875772-Pull-to-Refresh-in-Uncomn-Discipleship-App",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-motion-7752d71ca7": {
+    "src": "images/2026-12-19-motion-7752d71ca7.jpg",
+    "alt": "Chain of Thoughts：任务条展开成可扫读的步骤 · 原作画面",
+    "sourceUrl": "https://dribbble.com/shots/27863222-Chain-of-thoughts-component",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-motion-e5f87290ee": {
+    "src": "images/2026-12-19-motion-e5f87290ee.jpg",
+    "alt": "Age of Dark：同一块导航既能缩成胶囊，也能张开目录 · 原作画面",
+    "sourceUrl": "https://dribbble.com/shots/27969851-It-s-Morphin-Time-A-shape-shifting-animated-navigation-menu",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-motion-5671b389d9": {
+    "src": "images/2026-12-19-motion-5671b389d9.jpg",
+    "alt": "Stardust：发送时散开的粒子在第一行汇成回复 · 原作画面",
+    "sourceUrl": "https://contra.com/p/mEYBml3X-ai-chat-reply-animation",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-motion-d199144121": {
+    "src": "images/2026-12-19-motion-d199144121.jpg",
+    "alt": "Premotio：海报阵列卷成一圈，又回到成排的预设 · 原作画面",
+    "sourceUrl": "https://emotion-agency.com/projects/premotio",
+    "credit": "工作室预设原片截图"
+  },
+  "2026-12-19-motion-9c8991ee6c": {
+    "src": "images/2026-12-19-motion-9c8991ee6c.jpg",
+    "alt": "Blick：从画墙进入单幅作品，再推到真实笔触 · 原作画面",
+    "sourceUrl": "https://x.com/seb__design/status/2133624074773598242",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-motion-670be319e0": {
+    "src": "images/2026-12-19-motion-670be319e0.jpg",
+    "alt": "Emotion Agency：换一个项目，玻璃边缘和地面跟着变色 · 原作画面",
+    "sourceUrl": "https://emotion-agency.com/projects",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-motion-75cac5c79d": {
+    "src": "images/2026-12-19-motion-75cac5c79d.jpg",
+    "alt": "FX: Flare：只让并排商品到窗口边缘才弯折 · 原作画面",
+    "sourceUrl": "https://motion.dev/examples/js-fx-flare",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-motion-3a7c43e62c": {
+    "src": "images/2026-12-19-motion-3a7c43e62c.jpg",
+    "alt": "Ente 节日小动画：会动的是横幅，不是照片入口 · 原作画面",
+    "sourceUrl": "https://layers.to/layers/cmjjuv3ou0002ky0ahf64ixey",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-motion-be67f6c6c6": {
+    "src": "images/2026-12-19-motion-be67f6c6c6.jpg",
+    "alt": "Folder Micro Interaction：文件露出来，粉色磨砂外壳不走位 · 原作画面",
+    "sourceUrl": "https://dribbble.com/shots/27595279-Folder-Micro-Interaction-Exploration",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-play-d1a4487bc9": {
+    "src": "images/2026-12-19-play-d1a4487bc9.jpg",
+    "alt": "Lens Grid：挤动中间的网格，外框一点不动 · 原作画面",
+    "sourceUrl": "https://bookofshapes.com/patterns/lens-grid/",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-play-788f1fc23e": {
+    "src": "images/2026-12-19-play-788f1fc23e.jpg",
+    "alt": "Button Sounds：按下和弹起是两个可分辨的反馈 · 原作画面",
+    "sourceUrl": "https://buttons.joshwcomeau.com/",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-play-a328e42e70": {
+    "src": "images/2026-12-19-play-a328e42e70.jpg",
+    "alt": "Forxé：点窗户换天气，点火炉熄灯火 · 原作画面",
+    "sourceUrl": "https://forxmas-2026.pages.dev/",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-play-d495282ef0": {
+    "src": "images/2026-12-19-play-d495282ef0.jpg",
+    "alt": "Filament Rabbit Balloon：让发光兔耳比主体晚一步 · 原作画面",
+    "sourceUrl": "https://x.com/naso/status/2133375513070858561",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-play-c1b58b951c": {
+    "src": "images/2026-12-19-play-c1b58b951c.jpg",
+    "alt": "Stickerz：下载按键负责选择，贴纸负责玩 · 原作画面",
+    "sourceUrl": "https://x.com/0xcinzano/status/2132526735002628539",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-promo-5f55724dad": {
+    "src": "images/2026-12-19-promo-5f55724dad.jpg",
+    "alt": "One v0.5：从一条代码审批拉开到整面任务墙 · 原作画面",
+    "sourceUrl": "https://x.com/ky__zo/status/2133020285536551214",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-promo-d921a11099": {
+    "src": "images/2026-12-19-promo-d921a11099.jpg",
+    "alt": "Pardx：用同一张小脸串起接单、安排与回执 · 原作画面",
+    "sourceUrl": "https://x.com/Idosarusiil/status/2132415794436776355",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-promo-ad962d3fc0": {
+    "src": "images/2026-12-19-promo-ad962d3fc0.jpg",
+    "alt": "Suno v6.1：让发布字样本身承担音乐产品的动势 · 原作画面",
+    "sourceUrl": "https://suno.com/v6.1",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-promo-add4713cdb": {
+    "src": "images/2026-12-19-promo-add4713cdb.jpg",
+    "alt": "Lovable Mobile Apps：设备格先亮起，几套手机 UI 再从一条弧线翻出 · 原作画面",
+    "sourceUrl": "https://x.com/antonosika/status/2133563301040963760",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-promo-3a5f924b56": {
+    "src": "images/2026-12-19-promo-3a5f924b56.jpg",
+    "alt": "Lumina Canvas Agent：指尖落点把实体桌面切到生成画布 · 原作画面",
+    "sourceUrl": "https://x.com/BytePlusGlobal/status/2133459547226583159",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-make-632aac2bee": {
+    "src": "images/2026-12-19-make-632aac2bee.jpg",
+    "alt": "《我家闹人了》：用鬼的视角把家常恐怖倒过来 · 原作画面",
+    "sourceUrl": "https://www.bilibili.com/video/BV1XAmRz1EQy",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-make-6d3c85d8a9": {
+    "src": "images/2026-12-19-make-6d3c85d8a9.jpg",
+    "alt": "《苏轼×辛弃疾》：让两组诗句分别长成浪与火 · 原作画面",
+    "sourceUrl": "https://www.bilibili.com/video/BV1oxmZz4EPL",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-make-54cad8cf90": {
+    "src": "images/2026-12-19-make-54cad8cf90.jpg",
+    "alt": "Sorry, Your Tininess：先搭一条对小螃蟹够宽的河 · 原作画面",
+    "sourceUrl": "https://contra.com/p/2ZE6Eccg-sorry-your-tininess-or-a-wordless-short-film",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-make-edadcc885b": {
+    "src": "images/2026-12-19-make-edadcc885b.jpg",
+    "alt": "Leftover：桌面不动，让橘色黏土自己变成角色 · 原作画面",
+    "sourceUrl": "https://contra.com/p/gR73FUOW-ai-claymation-short-leftover-stop-motion-style-53-s",
+    "credit": "原作品封面"
+  },
+  "2026-12-19-make-b651d398c1": {
+    "src": "images/2026-12-19-make-b651d398c1.jpg",
+    "alt": "From Clay：用相邻关键帧接起黏土历史 · 原作画面",
+    "sourceUrl": "https://contra.com/p/v2WFANkX-from-clay-ai-short-film-for-the-figma-weave-challenge",
+    "credit": "原作品封面"
   }
 }

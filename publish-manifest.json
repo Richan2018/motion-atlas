@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "archiveDate": "2026-12-18",
-  "totalDays": 54,
-  "totalCases": 1588,
+  "archiveDate": "2026-12-19",
+  "totalDays": 55,
+  "totalCases": 1620,
   "files": {
-    "data.json": "5c80ddf2ceede88c6fc7075fb895798eeae4079686b48af3ba60f9899c8f2c59",
-    "covers.json": "a06ce712be7daa04350704208ba052abfb51b34f6f7659cb0e00b9143926c75c"
+    "data.json": "a9fac60053af8a0e0f3aaebdff21104c70494a2a98c6477886be72284d584e96",
+    "covers.json": "252ee46179398b72d1999750ac44c6acca442cbb4060ab748a93915e09a2708d"
   }
 }
