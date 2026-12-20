@@ -1,6 +1,6 @@
 {
   "title": "UI 与动效设计精选",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "modules": [
     "UI设计",
     "UI动效",
@@ -10,6 +10,671 @@
   ],
   "archiveNote": "按原交付日期保存；原作发布日与热度观察日见各案例。历史收录保留当时数量，不用重复案例补足新配额。",
   "days": [
+    {
+      "date": "2026-12-20",
+      "title": "12 月 20 日｜动效设计精选",
+      "fullText": "# 12 月 20 日｜动效设计精选\n\n共 31 个案例：UI设计 6 个、UI动效 10 个、趣味交互 5 个、AI产品宣传 5 个、AI制作动画 5 个。另有 2 篇延伸阅读，不计入案例。\n\n先玩 Tidecrank 第一关：转轮只让周围四块换位，其他五块不动。再看 Breaking Glass，玻璃负责交接画面，操作按钮仍留在原位。\n\n## UI设计\n\n### Superlogical · Rex 双入口首页\n\nSuperlogical｜2026-12-19（Siteinspire 收录）  \n[查看原作](https://www.superlogical.com/) · [演示／流程](https://www.siteinspire.com/website/13701-superlogical)\n\n左卡约占六成，彩色颗粒托起应用小图标；右侧白卡是关键词尾迹。两个按钮落在同一水平线。\n\n可借鉴：不同主次的两个入口，可以只改变面积和材质，按钮对齐仍把它们读成一组。\n\n核验：实际查看原作公开桌面首屏；未测试完整响应式流程。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。\n\n### Palé Hall · 暗色摄影与常驻订房入口\n\nGP Works｜2026-12-17（Siteinspire 收录）  \n[查看原作](https://www.palehall.co.uk/) · [演示／流程](https://www.siteinspire.com/website/13700-pale-hall)\n\n极薄白栏压在暗调餐台照片上；衬线酒店标与粗无衬线活动标题分担品牌和活动识别。\n\n可借鉴：把最重要的订房动作留在固定位置，不让沉浸摄影吞掉任务。\n\n核验：实际查看原作公开桌面首屏；未测试完整响应式流程。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。\n\n### B.Y.O.B. · 超大字标不挤导航\n\nIvan（策展页设计署名）｜2026-12-09（Siteinspire 收录）  \n[查看原作](https://www.byobmag.com/) · [演示／流程](https://www.siteinspire.com/website/13696-byob)\n\n乳白底上，橙红字标大过常规页宽，Y 与酒杯轮廓融合；小号导航和下方杂志栏自成一层。\n\n可借鉴：用面积和间距拉开品牌和操作层级，不必调成两套颜色。\n\n核验：实际查看原作公开桌面首屏；未测试完整响应式流程。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。\n\n### Berry eReader · 固定内容切换阅读质感\n\nJoshua Kaplan／Generic Applications｜2026-11-23（Siteinspire 收录）  \n[查看原作](https://berryreader.com/) · [演示／流程](https://www.siteinspire.com/website/13688-berry-ereader)\n\n灰绿织物状光影配细衬线，专题用同一阅读器对照 Paper、Dusk、Ink 和不同段宽。\n\n可借鉴：设置对比尽量锁定同一段样本文字，只改一项，结果一眼可对照。\n\n核验：实际查看原作公开桌面首屏；未测试完整响应式流程。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。\n\n### Objects with Attitude · 克制网格托住反常材质\n\nEunjeong Yoo｜2026-12-10（Siteinspire 收录）  \n[查看原作](https://eunjeongyoo.com/) · [演示／流程](https://www.siteinspire.com/website/13693-eunjeong-yoo)\n\n发丝线把窄页眉和放大的西服、珍珠面条等 3D 日常物分开，眼睛优先落到材质。\n\n可借鉴：风格强的图不必加花哨框；用定距并列布局，控件保持中性。\n\n核验：实际查看原作公开桌面首屏；未测试完整响应式流程。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。\n\n### Fellowship · 不等宽作品墙\n\nFellowship／Connor Hubeny（开发）｜2026-12-09（Siteinspire 收录）  \n[查看原作](https://fellowship.tv/) · [演示／流程](https://www.siteinspire.com/website/13691-fellowship)\n\n硬边黑字标钉在左上，大白底让桃红文案卡、片框在右侧形成明显前后层次。\n\n可借鉴：作品尺寸和比例不统一时，保留一个固定品牌锚点，其余可以自由排。\n\n核验：实际查看原作公开桌面首屏；未测试完整响应式流程。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。\n\n## UI动效\n\n### Breaking Glass Transitions · 玻璃断裂做画面交接\n\nManoela Ilic／Codrops｜2026-12-18  \n[查看原作](https://tympanus.net/Demos/BreakingGlassTransitions/) · [演示／流程](https://github.com/codrops/BreakingGlassTransitions)\n\n点下一张，橙色岩面切到青蓝图，旧图不是平移退场，而是碎裂材质先接管画面。前后控制留在原位；四种玻璃材质是一个实验。\n\n可借鉴：改变的是内容间的交接材质，不改变操作位置。适合拿来参考材质破裂，不必照搬整屏效果。\n\n核验：云端浏览器实点验证 Next 及画面变化；未做移动端性能测试。\n\n热度：12 月 20 日无可核验播放量。\n\n### PDA Architecture · 开菜单先给内容让位\n\nThomas Monavon／Grégory Lallé／StudioPaack｜2026-12-05（Awwwards SOTD）  \n[查看原作](https://pda.archi/) · [演示／流程](https://animorio.com/en/journal/pda-architecture-how-its-made/)\n\n滚动到紧凑菜单后打开，深色双栏面板显现：左列联系方式，中部大字号导航，原内容下让。\n\n可借鉴：把展开当作页面腾出空间，不做毫无来由的顶层遮挡。\n\n核验：云端实测菜单从关闭到展开；下推机制另核对作者拆解。\n\n热度：Awwwards SOTD 7.30/10 为评审分，不是浏览量。\n\n### Grid to Full Preview · 格网只在另一侧合成预览\n\nGwen Bogaert（概念来自 Gaetan Ferhah）｜2025-05-27（旧作，新增参考）  \n[查看原作](https://tympanus.net/Tutorials/GridToFullPreview/) · [演示／流程](https://tympanus.net/codrops/2025/05/27/animated-product-grid-preview-with-gsap-clip-path/)\n\n悬停左上烛台，左侧卡仍在，右侧原有四块区域接成一张大商品图，名称和价格出现在大图底部。\n\n可借鉴：让一侧保留当前选中的按钮，另一侧用四块拼到同一张图；作者给两边分别做时间轴，快速跨侧切换不必抢同一个预览层。\n\n核验：实测悬停烛台的起始和落点；未测移动端。封面为演示里的同一烛台原素材。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。\n\n### Morphing Effect with Canvas2D · 五个角色共用一个形变位\n\nJean／Chakib Mazouni（演示／拆解署名）｜2024-12-09（旧作，新增参考）  \n[查看原作](https://tympanus.net/Tutorials/MorphingEffectCanvas2D/) · [演示／流程](https://tympanus.net/codrops/2024/12/09/creating-the-morphing-effect-of-the-luma-dream-machine-website/)\n\n点击色板 2，顶部数值从 1.00 到 1.17，再到 2.00；原地侧脸由短发变盘发，白底和大体人物位置不变。作者用五段 24 帧序列做循环，并把变化索引映射为画面。\n\n可借鉴：既要不同形态又不让容器乱跑，可以给相邻状态提前做变形段，用单一进度贯穿，而不是两张图互相淡化。\n\n核验：实测 1→2 的起、中、落点；未核验原产品现行页面或所有切换。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。\n\n### Seamless Upload Flow · 加载时保留同一个焦点形\n\nNarinder｜2026-05-08（旧作，概念）  \n[查看原作](https://dribbble.com/shots/27345752-Seamless-Upload-Flow-Microinteraction) · [演示／流程](https://cdn.dribbble.com/userupload/47654821/file/72f9c94a9e308e8e57e8e1bc60cb7362.mp4)\n\n白色手机 UI 到深蓝舞台切换时，钴蓝小形状仍是焦点，并有 LOADING 文案提示。\n\n可借鉴：先固定用户已经在看的形，再改变周围明暗表达状态，不必另弹一个全屏进度条。\n\n核验：抽查约 7.94 秒原片首段和后段，不证明真实上传状态。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。\n\n### Fine Acts · 双转盘混搭独立筛选\n\nHolographik｜2026-12-13（Awwwards SOTD）  \n[查看原作](https://fineacts.co/) · [演示／流程](https://assets.awwwards.com/awards/element/2026/10/6ad606d22e157204470313.mp4)\n\n黄底上两只白盘承载不同标签；约 1.17 和 4.64 秒，类别在固定读位下转出不同组合，中间保留一个重选按钮。\n\n可借鉴：两个条件分别保留可读的结果，共用一个触发动作。旋转是组合变化的反馈，不只是装饰。\n\n核验：抽看工作室刊出的原作 7.40 秒演示；实际站点未通过安全检查，不声称实测。\n\n热度：Awwwards SOTD 7.33/10 为评审分，不是浏览量。\n\n### booleanSequence · 换字符不换网格\n\nAntonio Pezzella／niceunderground｜2026-12-18（Awwwards SOTD）  \n[查看原作](https://booleansequence.niceunderground.xyz/)\n\n点 0/1，整面红黑加减号格变成黑白二进制，格子位置和场景构图保持，字和色一起响应；界面还有暂停。\n\n可借鉴：你 AE 里的不规则发光方块和 0/1 字符，可以保留同一块网格，只切换符号与明暗；不必全屏重排。\n\n核验：实测原站 0/1 切换，只证实控制与画面一起变，不代表 AI Loading 或每帧独立随机。\n\n热度：Awwwards 收录与获奖是策展信号，12 月 20 日未核实访问量。\n\n### Dwell · 照片先撑开，再显标题\n\nUncommon Design Group／Surya Aditya／Richie Meldrum｜2026-12-19（Awwwards SOTD）  \n[查看原作](https://dwell.au/) · [演示／流程](https://surya-aditya.com/work/dwell)\n\n黄绿色树林开始嵌在宽奶油色边距里，逐步向屏缘扩；浅蓝衬线题头先露出 a new，随后文字继续进入。滚动到下段变成深色林地，品牌导航仍可辨。\n\n可借鉴：用同一画面的边界增长建立进入感，再让字补语义，避免界面和背景一起闪切。\n\n核验：云端实际查看开场和随后滚动，未测首屏自动播放及滚动贡献的精确时间。\n\n热度：Awwwards SOTD 为获奖记录，非播放量。\n\n### Segue · 圆形从触发位置长成转场\n\nJhey Tompkins｜2026-10-30（作者原帖；旧作新增参考）  \n[查看原作](https://www.jhey.dev/prototypes/2026/segue/)\n\n选 Circle Pop，按底部播放后，亮黄和蓝紫两个圆从控制附近浮出，衔接绿色 01 与下一页 02；控制条一直留在原位。\n\n可借鉴：用反应起点连接操作与页面切换；把同一内容拿去对照不同遮罩，而不是只对照两张静态稿。\n\n核验：云端实际按下 Play 并查看中间帧和下一页标题；46 个可选转场算一组，未逐个测试。\n\n热度：12 月 20 日未核实原演示访问量。\n\n### Signal-A Studio · 只有悬停的项目行在解码\n\nSignal-A Studio／Maciej Żuk｜2026-10-18（Awwwards SOTD），2026-12-05 作者拆解  \n[查看原作](https://signal-a.studio/case-studies) · [演示／流程](https://animorio.com/en/journal/signal-a-studio-how-its-made/)\n\n悬停首个项目后，文字暂时变成符号，固定的图框交替展示页面与鸟图，最后列名重新可读；邻行和列基线不动。\n\n可借鉴：用局部状态变化回答是哪个模块在处理；若不要点线视觉，可以借固定图框及局部填色，不借字符噪声。\n\n核验：云端实测第一行中间与完成状态。作者拆解中的 400ms 未独立计时。\n\n热度：Awwwards 7.22／10 为评审分，不是浏览量。\n\n## 趣味交互\n\n### Tidecrank · 只转动局部四块，外框不变\n\nKeepsakeShuffle｜2026-12-19 03:55 UTC  \n[查看原作](https://keepsakeshuffle.itch.io/tidecrank)\n\n第一关点左上黄铜转轮，周围 4 个木牌循环交换位置，其余 5 块不动。右边两行计数从红变绿。\n\n可借鉴：你的方块循环可以借这个关系：小组轮换，外围位置保留，视线不用跟着整盘重排。\n\n核验：云端实际操作首关，未测全部谜题。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。\n\n### Benthlume · 转动玻璃棱镜点亮接收器\n\nGeoSyntax｜2026-12-18 03:20 UTC  \n[查看原作](https://geosyntax.itch.io/benthlume)\n\n点第 1 关中央棱镜会转四分之一圈，原来向下走的光束拐向上方，两只圆形接收器随即亮成暖琥珀。\n\n可借鉴：把保持不动的网格、移动的冷色路径和暖色反馈分开，目标端一亮就知道这次改动连到了哪里。\n\n核验：云端试玩第 1 关，操作前后和过渡均查看；未通关。\n\n热度：12 月 20 日无核实公开游玩数据。\n\n### 借光一日：人生·天地 · 取景本身即进度\n\nxiaodarcade｜2026-12-19 01:04 UTC  \n[查看原作](https://xiaodarcade.itch.io/borrowed-light-life-world)\n\n雪岭冰源谷关，点右箭头让取景框从冰谷中间横移到右侧，按快门出现符合委托，剩余幅数从 6 到 5，印记从 0 到 1。\n\n可借鉴：同一取景动作能同时给构图和进度反馈，不需要用弹窗或遮罩挡住画面。\n\n核验：云端实际试玩第一站，未测全部关卡；作者披露插画 AI 生成，设计、文字与编程有 AI 辅助。\n\n热度：12 月 20 日未核实公开游玩量。\n\n### TIMEWARD · 拖盾时暂停时间并显示轨迹\n\nnextgencloudpro｜2026-12-17 22:23 UTC  \n[查看原作](https://nextgencloudpro.itch.io/timeward)\n\nFirst Freeze 关中，拖起盾牌后画面变冷蓝，时间状态转为冻结，斜箭轨迹浮出，底部能量随之减少。\n\n可借鉴：同时改变整体色温、显示即将发生的轨迹、暴露操作成本，让用户一眼区分时间流逝和编辑状态。\n\n核验：云端试玩 First Freeze，未测后台恢复及完整关卡。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。\n\n### Owl Line · 分开呈现已铺轨和已到站\n\nVincent Linwx｜2026-12-18 07:43 UTC  \n[查看原作](https://vincent-linwx.itch.io/owl-line) · [演示／流程](https://nightowlpuzzles.com/owl-line/)\n\n关闭教程后选 IN，用 Shift+方向键确认，状态更新为已铺两格轨但尚未到站，Undo 同时解锁。夜蓝网格中金色站点是独立目标。\n\n可借鉴：把局部提交和全局达成拆成两种反馈；让键盘与鼠标沿用同一套视觉结果。\n\n核验：云端操作起始页及铺轨，未完成整局。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。\n\n## AI产品宣传\n\n### Lyria 4 · 从参考录音接到成曲\n\nThe Lyria Team／Google DeepMind｜2026-12-15  \n[查看原作](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/) · [演示／流程](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/lyria_blog_asset_reference-to-audio_16-9.mp4)\n\n约 3.1 秒，磨砂录音卡里的黑色波形逐渐展开；7.4 秒切到歌曲横条，11.75 秒标题和播放条浮在持续缓变的彩雾上。\n\n可借鉴：让录音与成曲沿同一横向主轴接棒，光雾强调状态改变而不改变内容位置。\n\n核验：官方 14.67 秒解释动效抽帧，不是即时生成录屏；音质未评，产品按官方说明逐步开放。\n\n热度：12 月 20 日官方未披露这支演示片的播放量。\n\n### GPT-6.3 Astra · 用同一角色串住多种画风\n\nOpenAI Developers｜2026-12-18  \n[查看原作](https://x.com/OpenAIDevs/status/2134018484606509530) · [演示／流程](https://whatships.com/videos/gpt-6-3-astra-film/)\n\n约 3 秒黄毛绒角色戴着眼镜穿过金色谷地，约 6.7 秒进入纸船和蓝浪，11.8 秒切到金色硬币的像素浮岛。\n\n可借鉴：场景可以大跳，角色轮廓和标志配件稳定就能维持连续性。\n\n核验：29.4 秒宣传片抽帧，不是生成界面实录，72 小时是活动文案。\n\n热度：What Ships 12 月 18 日快照：X 发布帖 51,511 浏览，非影片播放。\n\n### Juice · 背景不动，输入和输出换位\n\nskirano｜2026-12-17  \n[查看原作](https://x.com/skirano/status/2133627385023021456) · [演示／流程](https://whatships.com/videos/juice-chatgpt/)\n\n橙紫背景上的两个圆角应用图标转入白色输入画布；约 16.7 秒在固定橙色环境里出现回复文字。\n\n可借鉴：保留外围背景作为空间锚点，把输入与响应变化集中在白画布里。\n\n核验：56.27 秒宣传片分段抽帧；没有核实最终页面或真实生成时延。\n\n热度：What Ships 12 月 18 日快照：X 发布帖 25,818 浏览。\n\n### Claude Quick Write · 语音胶囊回到会话\n\nAnthropic｜2026-12-17  \n[查看原作](https://x.com/claudeai/status/2133624240683589660) · [演示／流程](https://whatships.com/videos/claude-quick-write/)\n\n约 1.7 秒白胶囊末端浮出蓝波形，10.7 秒出现多层协作窗口，17 秒成品消息落回实际会话。\n\n可借鉴：先放大输入组件演示操作，结果再到真实接收位置，不只停在一个漂亮悬浮卡。\n\n核验：19.67 秒官方宣传片抽帧，未实测功能。\n\n热度：What Ships 12 月 18 日快照：X 发布帖约 448 万浏览。\n\n### Inkling Interaction · 对话者与处理画布同屏\n\nThinking Machines Lab｜2026-12-17  \n[查看原作](https://x.com/thinkymachines/status/2133649998873292857) · [演示／流程](https://whatships.com/videos/inkling-interaction/)\n\n开头是沙发上的人；约 12 秒转到水彩背景的白画布，右下持续留着圆形人物窗口，约 16.7 秒画布中有点阵扩展。\n\n可借鉴：把人的意图与处理结果并排，不在输出阶段丢掉人。原作点阵不适合直接沿用到你的无点线界面。\n\n核验：114.78 秒研究宣传片抽帧；非独立时延或功能实测。\n\n热度：What Ships 12 月 18 日快照：X 发布帖 582,114 浏览。\n\n## AI制作动画\n\n### The Keepers of Odds and Ends · 用延长镜头控制节奏\n\nHenry Daubrez／ODD KID｜2026-12-16  \n[查看原作](https://www.youtube.com/watch?v=FUrfTiSbn9c) · [演示／流程](https://x.com/henrydaubrez/status/2133324104480829791)\n\n原发海报里，黄围巾、圆眼镜和暗色乌鸦放在铁锈色暮景。作者披露：Seedream 5.5 做角色表，Muse Image 2 和 Muse Video 2 做镜头，部分声音和音乐用 ElevenLabs、Suno，Adobe 完成后期。\n\n可借鉴：长叙事优先用可延长的镜头定节奏，别每次都重抽；快速变形的镜头单独留人工复核。\n\n核验：核对发布海报、原片入口与作者拆解；未连续播放全片。\n\n热度：12 月 20 日未核实全片播放数。\n\n### Piece of Cake · 先剪喜剧节奏再生成镜头\n\nZinaida Volkhonskaya｜2026-12-11  \n[查看原作](https://contra.com/p/bk6X7Rm7-piece-of-cake-an-ai-comedy-for-the-higgsfield-runtime-hackathon) · [演示／流程](https://media.contra.com/video/upload/fl_progressive/q_auto:best,w_2000/pxeihcwocskeyhwtrwnq.mp4)\n\n机器人把习语按字面理解；把写实主角放进卡通世界。作者先做人剪粗版，再给难镜头定首帧做图生视频，披露用 Seedance 2.5、GPT Image 2.6、Seedream 5.5、Soul 系列及后期工具。\n\n可借鉴：先在粗剪卡好包袱与反应，生成工作只补画面，不让抽镜头反过来决定叙事。\n\n核验：作者制作页及原图核验；成片可公开尝试，未确认连续播放。\n\n热度：12 月 20 日 Contra 项目页 12 浏览、0 点赞，非影片完播。\n\n### LIP, DIP, PAINT · 从亮色广告切进工厂日常\n\nTAMBV｜2026-12-07  \n[查看原作](https://x.com/itstambv/status/2130070901957767647) · [演示／流程](https://hf.mlk-labs.com/@tambv/projects/@id__41eee612-078d-4e1a-8a23-9fb2a2c8ad83)\n\n作者描述由卡通广告进入表盘工人故事，用 Seedance 2.5、Soul Cinema、Soul Location、GPT Image 制作镜头，再人工剪接；故意保留失焦和摇晃，不追求每帧光滑。\n\n可借鉴：让摄影缺陷服务叙事反转：一半是广告承诺，另一半用不同的机位与质感表现代价。\n\n核验：核对作者原帖、公开项目说明及发布配图，未核验全片播放。\n\n热度：12 月 20 日 Higgsfield 社区显示约 2.52 万浏览，非 X 播放；赛事官方列入前五。\n\n### Today Is the Day · 把生成质感当作毛毡玩偶\n\nAbel Art｜2026-12-19  \n[查看原作](https://www.youtube.com/watch?v=xRZpjJl_skA) · [演示／流程](https://latentmatinee.com/films/today-is-the-day/)\n\n发布图里白色毛绒鼠张开双手，粉耳、玩具飞碟和蓝色布景有意保持玩具尺度；创作者将它定位为儿童叙述自家玩具世界的 AI 木偶喜剧。\n\n可借鉴：先设定玩具世界的尺度和纤维规则，再保留边缘的不规则，别过度抹平成写实。\n\n核验：成片参考。核对原片入口、发布图及署名，未核实连续播放；工具、模型与制作流程未公开。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。\n\n### The Crossing · 用街道视角对照城市巨构\n\nGiulio Fulchignoni｜2026-12-17  \n[查看原作](https://www.youtube.com/watch?v=hKP7IcZN9bk) · [演示／流程](https://latentmatinee.com/films/the-crossing-giulio-fulchignoni/)\n\n发布图里戴眼镜的男孩在入暮的城市高楼间奔跑。作者负责剧作、导演、剪辑，用 Seedance 2.5 生成镜头，Epidemic Sound 补音乐和音效；原始参考素材未披露。\n\n可借鉴：以贴近街面的角色视点对照巨大而安静的建筑，先做出视角差再讲世界观。\n\n核验：核对公开成片入口、原作发布图、工具署名；未核实连续播放或提示词。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。\n\n## 延伸阅读（不计入案例）\n\n### Figma：把参考视频变成可编辑的动效草稿\nEmma Webster／Figma｜2026-12-15｜[原文](https://www.figma.com/blog/9-figma-agent-updates/) · [MP4 附件说明](https://help.figma.com/hc/en-us/articles/31304529835671-Attach-files-to-a-prompt-in-the-Figma-agent-and-Figma-Make)\n\nFigma 官方说明，Agent 可以在设计文件内参照 MP4 的画面和声音，尝试重做 Figma Motion 动画。用在你要的生成式 UI 上，我会只给它参考片最关键的三秒，要求轮廓先立住、样式在同一位置分模块出现。验收别只看首尾：停在中间，应该能同时看到已经上色的模块和仍只有轮廓的模块。功能在分批开放；这不是提取原片关键帧，也没有在你的账号内试用。\n\n### Inkling Interaction：把持续对话和后台结果分开\nThinking Machines Lab｜2026-12-17｜[原文与官方示例](https://thinkingmachines.ai/news/inkling-interaction/)\n\n文章把听、看、说保留为主流，搜索或生成从主流分出，完成后再把结果带回来。这个分法可直接落实为两个 UI 状态：对话还可继续，不代表任务已完成；某块结果已经回到界面，也不该抢走对话或重播已收到的消息。官方结构图中的任务和时间是示意，不是产品实测的延迟。\n",
+      "cases": [
+        {
+          "id": "2026-12-20-design-7cfd61c901",
+          "date": "2026-12-20",
+          "title": "Superlogical · Rex 双入口首页",
+          "author": "Superlogical",
+          "originalDateNote": "2026-12-19（Siteinspire 收录）",
+          "module": "UI设计",
+          "fullText": "左卡约占六成，彩色颗粒托起应用小图标；右侧白卡是关键词尾迹。两个按钮落在同一水平线。\n\n可借鉴：不同主次的两个入口，可以只改变面积和材质，按钮对齐仍把它们读成一组。\n\n核验：实际查看原作公开桌面首屏；未测试完整响应式流程。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。",
+          "verification": "实际查看原作公开桌面首屏；未测试完整响应式流程。",
+          "limitations": "实际查看原作公开桌面首屏；未测试完整响应式流程。",
+          "heat": "12 月 20 日无可核验公开作品播放或互动数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.superlogical.com/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://www.siteinspire.com/website/13701-superlogical"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-design-c149bab899",
+          "date": "2026-12-20",
+          "title": "Palé Hall · 暗色摄影与常驻订房入口",
+          "author": "GP Works",
+          "originalDateNote": "2026-12-17（Siteinspire 收录）",
+          "module": "UI设计",
+          "fullText": "极薄白栏压在暗调餐台照片上；衬线酒店标与粗无衬线活动标题分担品牌和活动识别。\n\n可借鉴：把最重要的订房动作留在固定位置，不让沉浸摄影吞掉任务。\n\n核验：实际查看原作公开桌面首屏；未测试完整响应式流程。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。",
+          "verification": "实际查看原作公开桌面首屏；未测试完整响应式流程。",
+          "limitations": "实际查看原作公开桌面首屏；未测试完整响应式流程。",
+          "heat": "12 月 20 日无可核验公开作品播放或互动数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.palehall.co.uk/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://www.siteinspire.com/website/13700-pale-hall"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-design-14cd217d44",
+          "date": "2026-12-20",
+          "title": "B.Y.O.B. · 超大字标不挤导航",
+          "author": "Ivan（策展页设计署名）",
+          "originalDateNote": "2026-12-09（Siteinspire 收录）",
+          "module": "UI设计",
+          "fullText": "乳白底上，橙红字标大过常规页宽，Y 与酒杯轮廓融合；小号导航和下方杂志栏自成一层。\n\n可借鉴：用面积和间距拉开品牌和操作层级，不必调成两套颜色。\n\n核验：实际查看原作公开桌面首屏；未测试完整响应式流程。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。",
+          "verification": "实际查看原作公开桌面首屏；未测试完整响应式流程。",
+          "limitations": "实际查看原作公开桌面首屏；未测试完整响应式流程。",
+          "heat": "12 月 20 日无可核验公开作品播放或互动数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.byobmag.com/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://www.siteinspire.com/website/13696-byob"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-design-09b27327bb",
+          "date": "2026-12-20",
+          "title": "Berry eReader · 固定内容切换阅读质感",
+          "author": "Joshua Kaplan／Generic Applications",
+          "originalDateNote": "2026-11-23（Siteinspire 收录）",
+          "module": "UI设计",
+          "fullText": "灰绿织物状光影配细衬线，专题用同一阅读器对照 Paper、Dusk、Ink 和不同段宽。\n\n可借鉴：设置对比尽量锁定同一段样本文字，只改一项，结果一眼可对照。\n\n核验：实际查看原作公开桌面首屏；未测试完整响应式流程。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。",
+          "verification": "实际查看原作公开桌面首屏；未测试完整响应式流程。",
+          "limitations": "实际查看原作公开桌面首屏；未测试完整响应式流程。",
+          "heat": "12 月 20 日无可核验公开作品播放或互动数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://berryreader.com/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://www.siteinspire.com/website/13688-berry-ereader"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-design-d1664af72c",
+          "date": "2026-12-20",
+          "title": "Objects with Attitude · 克制网格托住反常材质",
+          "author": "Eunjeong Yoo",
+          "originalDateNote": "2026-12-10（Siteinspire 收录）",
+          "module": "UI设计",
+          "fullText": "发丝线把窄页眉和放大的西服、珍珠面条等 3D 日常物分开，眼睛优先落到材质。\n\n可借鉴：风格强的图不必加花哨框；用定距并列布局，控件保持中性。\n\n核验：实际查看原作公开桌面首屏；未测试完整响应式流程。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。",
+          "verification": "实际查看原作公开桌面首屏；未测试完整响应式流程。",
+          "limitations": "实际查看原作公开桌面首屏；未测试完整响应式流程。",
+          "heat": "12 月 20 日无可核验公开作品播放或互动数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://eunjeongyoo.com/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://www.siteinspire.com/website/13693-eunjeong-yoo"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-design-75c93c66e8",
+          "date": "2026-12-20",
+          "title": "Fellowship · 不等宽作品墙",
+          "author": "Fellowship／Connor Hubeny（开发）",
+          "originalDateNote": "2026-12-09（Siteinspire 收录）",
+          "module": "UI设计",
+          "fullText": "硬边黑字标钉在左上，大白底让桃红文案卡、片框在右侧形成明显前后层次。\n\n可借鉴：作品尺寸和比例不统一时，保留一个固定品牌锚点，其余可以自由排。\n\n核验：实际查看原作公开桌面首屏；未测试完整响应式流程。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。",
+          "verification": "实际查看原作公开桌面首屏；未测试完整响应式流程。",
+          "limitations": "实际查看原作公开桌面首屏；未测试完整响应式流程。",
+          "heat": "12 月 20 日无可核验公开作品播放或互动数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://fellowship.tv/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://www.siteinspire.com/website/13691-fellowship"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-make-b6608477d9",
+          "date": "2026-12-20",
+          "title": "The Keepers of Odds and Ends · 用延长镜头控制节奏",
+          "author": "Henry Daubrez／ODD KID",
+          "originalDateNote": "2026-12-16",
+          "module": "AI制作动画",
+          "fullText": "原发海报里，黄围巾、圆眼镜和暗色乌鸦放在铁锈色暮景。作者披露：Seedream 5.5 做角色表，Muse Image 2 和 Muse Video 2 做镜头，部分声音和音乐用 ElevenLabs、Suno，Adobe 完成后期。\n\n可借鉴：长叙事优先用可延长的镜头定节奏，别每次都重抽；快速变形的镜头单独留人工复核。\n\n核验：核对发布海报、原片入口与作者拆解；未连续播放全片。\n\n热度：12 月 20 日未核实全片播放数。",
+          "verification": "核对发布海报、原片入口与作者拆解；未连续播放全片。",
+          "limitations": "核对发布海报、原片入口与作者拆解；未连续播放全片。",
+          "heat": "12 月 20 日未核实全片播放数。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=FUrfTiSbn9c"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://x.com/henrydaubrez/status/2133324104480829791"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-make-b567d1253d",
+          "date": "2026-12-20",
+          "title": "Piece of Cake · 先剪喜剧节奏再生成镜头",
+          "author": "Zinaida Volkhonskaya",
+          "originalDateNote": "2026-12-11",
+          "module": "AI制作动画",
+          "fullText": "机器人把习语按字面理解；把写实主角放进卡通世界。作者先做人剪粗版，再给难镜头定首帧做图生视频，披露用 Seedance 2.5、GPT Image 2.6、Seedream 5.5、Soul 系列及后期工具。\n\n可借鉴：先在粗剪卡好包袱与反应，生成工作只补画面，不让抽镜头反过来决定叙事。\n\n核验：作者制作页及原图核验；成片可公开尝试，未确认连续播放。\n\n热度：12 月 20 日 Contra 项目页 12 浏览、0 点赞，非影片完播。",
+          "verification": "作者制作页及原图核验；成片可公开尝试，未确认连续播放。",
+          "limitations": "作者制作页及原图核验；成片可公开尝试，未确认连续播放。",
+          "heat": "12 月 20 日 Contra 项目页 12 浏览、0 点赞，非影片完播。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/bk6X7Rm7-piece-of-cake-an-ai-comedy-for-the-higgsfield-runtime-hackathon"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://media.contra.com/video/upload/fl_progressive/q_auto:best,w_2000/pxeihcwocskeyhwtrwnq.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-make-5d35587cc1",
+          "date": "2026-12-20",
+          "title": "LIP, DIP, PAINT · 从亮色广告切进工厂日常",
+          "author": "TAMBV",
+          "originalDateNote": "2026-12-07",
+          "module": "AI制作动画",
+          "fullText": "作者描述由卡通广告进入表盘工人故事，用 Seedance 2.5、Soul Cinema、Soul Location、GPT Image 制作镜头，再人工剪接；故意保留失焦和摇晃，不追求每帧光滑。\n\n可借鉴：让摄影缺陷服务叙事反转：一半是广告承诺，另一半用不同的机位与质感表现代价。\n\n核验：核对作者原帖、公开项目说明及发布配图，未核验全片播放。\n\n热度：12 月 20 日 Higgsfield 社区显示约 2.52 万浏览，非 X 播放；赛事官方列入前五。",
+          "verification": "核对作者原帖、公开项目说明及发布配图，未核验全片播放。",
+          "limitations": "核对作者原帖、公开项目说明及发布配图，未核验全片播放。",
+          "heat": "12 月 20 日 Higgsfield 社区显示约 2.52 万浏览，非 X 播放；赛事官方列入前五。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/itstambv/status/2130070901957767647"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://hf.mlk-labs.com/@tambv/projects/@id__41eee612-078d-4e1a-8a23-9fb2a2c8ad83"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-make-602f0b5a48",
+          "date": "2026-12-20",
+          "title": "Today Is the Day · 把生成质感当作毛毡玩偶",
+          "author": "Abel Art",
+          "originalDateNote": "2026-12-19",
+          "module": "AI制作动画",
+          "fullText": "发布图里白色毛绒鼠张开双手，粉耳、玩具飞碟和蓝色布景有意保持玩具尺度；创作者将它定位为儿童叙述自家玩具世界的 AI 木偶喜剧。\n\n可借鉴：先设定玩具世界的尺度和纤维规则，再保留边缘的不规则，别过度抹平成写实。\n\n核验：成片参考。核对原片入口、发布图及署名，未核实连续播放；工具、模型与制作流程未公开。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。",
+          "verification": "成片参考。核对原片入口、发布图及署名，未核实连续播放；工具、模型与制作流程未公开。",
+          "limitations": "成片参考。核对原片入口、发布图及署名，未核实连续播放；工具、模型与制作流程未公开。",
+          "heat": "12 月 20 日无可核验公开作品播放或互动数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=xRZpjJl_skA"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://latentmatinee.com/films/today-is-the-day/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-make-ea694ae64d",
+          "date": "2026-12-20",
+          "title": "The Crossing · 用街道视角对照城市巨构",
+          "author": "Giulio Fulchignoni",
+          "originalDateNote": "2026-12-17",
+          "module": "AI制作动画",
+          "fullText": "发布图里戴眼镜的男孩在入暮的城市高楼间奔跑。作者负责剧作、导演、剪辑，用 Seedance 2.5 生成镜头，Epidemic Sound 补音乐和音效；原始参考素材未披露。\n\n可借鉴：以贴近街面的角色视点对照巨大而安静的建筑，先做出视角差再讲世界观。\n\n核验：核对公开成片入口、原作发布图、工具署名；未核实连续播放或提示词。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。",
+          "verification": "核对公开成片入口、原作发布图、工具署名；未核实连续播放或提示词。",
+          "limitations": "核对公开成片入口、原作发布图、工具署名；未核实连续播放或提示词。",
+          "heat": "12 月 20 日无可核验公开作品播放或互动数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.youtube.com/watch?v=hKP7IcZN9bk"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://latentmatinee.com/films/the-crossing-giulio-fulchignoni/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-motion-82d00b6b1e",
+          "date": "2026-12-20",
+          "title": "Breaking Glass Transitions · 玻璃断裂做画面交接",
+          "author": "Manoela Ilic／Codrops",
+          "originalDateNote": "2026-12-18",
+          "module": "UI动效",
+          "fullText": "点下一张，橙色岩面切到青蓝图，旧图不是平移退场，而是碎裂材质先接管画面。前后控制留在原位；四种玻璃材质是一个实验。\n\n可借鉴：改变的是内容间的交接材质，不改变操作位置。适合拿来参考材质破裂，不必照搬整屏效果。\n\n核验：云端浏览器实点验证 Next 及画面变化；未做移动端性能测试。\n\n热度：12 月 20 日无可核验播放量。",
+          "verification": "云端浏览器实点验证 Next 及画面变化；未做移动端性能测试。",
+          "limitations": "云端浏览器实点验证 Next 及画面变化；未做移动端性能测试。",
+          "heat": "12 月 20 日无可核验播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://tympanus.net/Demos/BreakingGlassTransitions/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://github.com/codrops/BreakingGlassTransitions"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-motion-0b53e712ed",
+          "date": "2026-12-20",
+          "title": "PDA Architecture · 开菜单先给内容让位",
+          "author": "Thomas Monavon／Grégory Lallé／StudioPaack",
+          "originalDateNote": "2026-12-05（Awwwards SOTD）",
+          "module": "UI动效",
+          "fullText": "滚动到紧凑菜单后打开，深色双栏面板显现：左列联系方式，中部大字号导航，原内容下让。\n\n可借鉴：把展开当作页面腾出空间，不做毫无来由的顶层遮挡。\n\n核验：云端实测菜单从关闭到展开；下推机制另核对作者拆解。\n\n热度：Awwwards SOTD 7.30/10 为评审分，不是浏览量。",
+          "verification": "云端实测菜单从关闭到展开；下推机制另核对作者拆解。",
+          "limitations": "云端实测菜单从关闭到展开；下推机制另核对作者拆解。",
+          "heat": "Awwwards SOTD 7.30/10 为评审分，不是浏览量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://pda.archi/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://animorio.com/en/journal/pda-architecture-how-its-made/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-motion-f5c48a20c2",
+          "date": "2026-12-20",
+          "title": "Grid to Full Preview · 格网只在另一侧合成预览",
+          "author": "Gwen Bogaert（概念来自 Gaetan Ferhah）",
+          "originalDateNote": "2025-05-27（旧作，新增参考）",
+          "module": "UI动效",
+          "fullText": "悬停左上烛台，左侧卡仍在，右侧原有四块区域接成一张大商品图，名称和价格出现在大图底部。\n\n可借鉴：让一侧保留当前选中的按钮，另一侧用四块拼到同一张图；作者给两边分别做时间轴，快速跨侧切换不必抢同一个预览层。\n\n核验：实测悬停烛台的起始和落点；未测移动端。封面为演示里的同一烛台原素材。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。",
+          "verification": "实测悬停烛台的起始和落点；未测移动端。封面为演示里的同一烛台原素材。",
+          "limitations": "实测悬停烛台的起始和落点；未测移动端。封面为演示里的同一烛台原素材。",
+          "heat": "12 月 20 日无可核验公开作品播放或互动数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://tympanus.net/Tutorials/GridToFullPreview/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://tympanus.net/codrops/2025/05/27/animated-product-grid-preview-with-gsap-clip-path/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-motion-a01ab913e3",
+          "date": "2026-12-20",
+          "title": "Morphing Effect with Canvas2D · 五个角色共用一个形变位",
+          "author": "Jean／Chakib Mazouni（演示／拆解署名）",
+          "originalDateNote": "2024-12-09（旧作，新增参考）",
+          "module": "UI动效",
+          "fullText": "点击色板 2，顶部数值从 1.00 到 1.17，再到 2.00；原地侧脸由短发变盘发，白底和大体人物位置不变。作者用五段 24 帧序列做循环，并把变化索引映射为画面。\n\n可借鉴：既要不同形态又不让容器乱跑，可以给相邻状态提前做变形段，用单一进度贯穿，而不是两张图互相淡化。\n\n核验：实测 1→2 的起、中、落点；未核验原产品现行页面或所有切换。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。",
+          "verification": "实测 1→2 的起、中、落点；未核验原产品现行页面或所有切换。",
+          "limitations": "实测 1→2 的起、中、落点；未核验原产品现行页面或所有切换。",
+          "heat": "12 月 20 日无可核验公开作品播放或互动数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://tympanus.net/Tutorials/MorphingEffectCanvas2D/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://tympanus.net/codrops/2024/12/09/creating-the-morphing-effect-of-the-luma-dream-machine-website/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-motion-aa147cee2a",
+          "date": "2026-12-20",
+          "title": "Seamless Upload Flow · 加载时保留同一个焦点形",
+          "author": "Narinder",
+          "originalDateNote": "2026-05-08（旧作，概念）",
+          "module": "UI动效",
+          "fullText": "白色手机 UI 到深蓝舞台切换时，钴蓝小形状仍是焦点，并有 LOADING 文案提示。\n\n可借鉴：先固定用户已经在看的形，再改变周围明暗表达状态，不必另弹一个全屏进度条。\n\n核验：抽查约 7.94 秒原片首段和后段，不证明真实上传状态。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。",
+          "verification": "抽查约 7.94 秒原片首段和后段，不证明真实上传状态。",
+          "limitations": "抽查约 7.94 秒原片首段和后段，不证明真实上传状态。",
+          "heat": "12 月 20 日无可核验公开作品播放或互动数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27345752-Seamless-Upload-Flow-Microinteraction"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://cdn.dribbble.com/userupload/47654821/file/72f9c94a9e308e8e57e8e1bc60cb7362.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-motion-b66a867655",
+          "date": "2026-12-20",
+          "title": "Fine Acts · 双转盘混搭独立筛选",
+          "author": "Holographik",
+          "originalDateNote": "2026-12-13（Awwwards SOTD）",
+          "module": "UI动效",
+          "fullText": "黄底上两只白盘承载不同标签；约 1.17 和 4.64 秒，类别在固定读位下转出不同组合，中间保留一个重选按钮。\n\n可借鉴：两个条件分别保留可读的结果，共用一个触发动作。旋转是组合变化的反馈，不只是装饰。\n\n核验：抽看工作室刊出的原作 7.40 秒演示；实际站点未通过安全检查，不声称实测。\n\n热度：Awwwards SOTD 7.33/10 为评审分，不是浏览量。",
+          "verification": "抽看工作室刊出的原作 7.40 秒演示；实际站点未通过安全检查，不声称实测。",
+          "limitations": "抽看工作室刊出的原作 7.40 秒演示；实际站点未通过安全检查，不声称实测。",
+          "heat": "Awwwards SOTD 7.33/10 为评审分，不是浏览量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://fineacts.co/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://assets.awwwards.com/awards/element/2026/10/6ad606d22e157204470313.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-motion-dcbd5151f1",
+          "date": "2026-12-20",
+          "title": "booleanSequence · 换字符不换网格",
+          "author": "Antonio Pezzella／niceunderground",
+          "originalDateNote": "2026-12-18（Awwwards SOTD）",
+          "module": "UI动效",
+          "fullText": "点 0/1，整面红黑加减号格变成黑白二进制，格子位置和场景构图保持，字和色一起响应；界面还有暂停。\n\n可借鉴：你 AE 里的不规则发光方块和 0/1 字符，可以保留同一块网格，只切换符号与明暗；不必全屏重排。\n\n核验：实测原站 0/1 切换，只证实控制与画面一起变，不代表 AI Loading 或每帧独立随机。\n\n热度：Awwwards 收录与获奖是策展信号，12 月 20 日未核实访问量。",
+          "verification": "实测原站 0/1 切换，只证实控制与画面一起变，不代表 AI Loading 或每帧独立随机。",
+          "limitations": "实测原站 0/1 切换，只证实控制与画面一起变，不代表 AI Loading 或每帧独立随机。",
+          "heat": "Awwwards 收录与获奖是策展信号，12 月 20 日未核实访问量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://booleansequence.niceunderground.xyz/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-motion-5c1d351742",
+          "date": "2026-12-20",
+          "title": "Dwell · 照片先撑开，再显标题",
+          "author": "Uncommon Design Group／Surya Aditya／Richie Meldrum",
+          "originalDateNote": "2026-12-19（Awwwards SOTD）",
+          "module": "UI动效",
+          "fullText": "黄绿色树林开始嵌在宽奶油色边距里，逐步向屏缘扩；浅蓝衬线题头先露出 a new，随后文字继续进入。滚动到下段变成深色林地，品牌导航仍可辨。\n\n可借鉴：用同一画面的边界增长建立进入感，再让字补语义，避免界面和背景一起闪切。\n\n核验：云端实际查看开场和随后滚动，未测首屏自动播放及滚动贡献的精确时间。\n\n热度：Awwwards SOTD 为获奖记录，非播放量。",
+          "verification": "云端实际查看开场和随后滚动，未测首屏自动播放及滚动贡献的精确时间。",
+          "limitations": "云端实际查看开场和随后滚动，未测首屏自动播放及滚动贡献的精确时间。",
+          "heat": "Awwwards SOTD 为获奖记录，非播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dwell.au/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://surya-aditya.com/work/dwell"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-motion-5d955f191c",
+          "date": "2026-12-20",
+          "title": "Segue · 圆形从触发位置长成转场",
+          "author": "Jhey Tompkins",
+          "originalDateNote": "2026-10-30（作者原帖；旧作新增参考）",
+          "module": "UI动效",
+          "fullText": "选 Circle Pop，按底部播放后，亮黄和蓝紫两个圆从控制附近浮出，衔接绿色 01 与下一页 02；控制条一直留在原位。\n\n可借鉴：用反应起点连接操作与页面切换；把同一内容拿去对照不同遮罩，而不是只对照两张静态稿。\n\n核验：云端实际按下 Play 并查看中间帧和下一页标题；46 个可选转场算一组，未逐个测试。\n\n热度：12 月 20 日未核实原演示访问量。",
+          "verification": "云端实际按下 Play 并查看中间帧和下一页标题；46 个可选转场算一组，未逐个测试。",
+          "limitations": "云端实际按下 Play 并查看中间帧和下一页标题；46 个可选转场算一组，未逐个测试。",
+          "heat": "12 月 20 日未核实原演示访问量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.jhey.dev/prototypes/2026/segue/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-motion-8e0f838649",
+          "date": "2026-12-20",
+          "title": "Signal-A Studio · 只有悬停的项目行在解码",
+          "author": "Signal-A Studio／Maciej Żuk",
+          "originalDateNote": "2026-10-18（Awwwards SOTD），2026-12-05 作者拆解",
+          "module": "UI动效",
+          "fullText": "悬停首个项目后，文字暂时变成符号，固定的图框交替展示页面与鸟图，最后列名重新可读；邻行和列基线不动。\n\n可借鉴：用局部状态变化回答是哪个模块在处理；若不要点线视觉，可以借固定图框及局部填色，不借字符噪声。\n\n核验：云端实测第一行中间与完成状态。作者拆解中的 400ms 未独立计时。\n\n热度：Awwwards 7.22／10 为评审分，不是浏览量。",
+          "verification": "云端实测第一行中间与完成状态。作者拆解中的 400ms 未独立计时。",
+          "limitations": "云端实测第一行中间与完成状态。作者拆解中的 400ms 未独立计时。",
+          "heat": "Awwwards 7.22／10 为评审分，不是浏览量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://signal-a.studio/case-studies"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://animorio.com/en/journal/signal-a-studio-how-its-made/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-play-9c06c74906",
+          "date": "2026-12-20",
+          "title": "Tidecrank · 只转动局部四块，外框不变",
+          "author": "KeepsakeShuffle",
+          "originalDateNote": "2026-12-19 03:55 UTC",
+          "module": "趣味交互",
+          "fullText": "第一关点左上黄铜转轮，周围 4 个木牌循环交换位置，其余 5 块不动。右边两行计数从红变绿。\n\n可借鉴：你的方块循环可以借这个关系：小组轮换，外围位置保留，视线不用跟着整盘重排。\n\n核验：云端实际操作首关，未测全部谜题。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。",
+          "verification": "云端实际操作首关，未测全部谜题。",
+          "limitations": "云端实际操作首关，未测全部谜题。",
+          "heat": "12 月 20 日无可核验公开作品播放或互动数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://keepsakeshuffle.itch.io/tidecrank"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-play-a98b93b019",
+          "date": "2026-12-20",
+          "title": "Benthlume · 转动玻璃棱镜点亮接收器",
+          "author": "GeoSyntax",
+          "originalDateNote": "2026-12-18 03:20 UTC",
+          "module": "趣味交互",
+          "fullText": "点第 1 关中央棱镜会转四分之一圈，原来向下走的光束拐向上方，两只圆形接收器随即亮成暖琥珀。\n\n可借鉴：把保持不动的网格、移动的冷色路径和暖色反馈分开，目标端一亮就知道这次改动连到了哪里。\n\n核验：云端试玩第 1 关，操作前后和过渡均查看；未通关。\n\n热度：12 月 20 日无核实公开游玩数据。",
+          "verification": "云端试玩第 1 关，操作前后和过渡均查看；未通关。",
+          "limitations": "云端试玩第 1 关，操作前后和过渡均查看；未通关。",
+          "heat": "12 月 20 日无核实公开游玩数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://geosyntax.itch.io/benthlume"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-play-1afec56ac6",
+          "date": "2026-12-20",
+          "title": "借光一日：人生·天地 · 取景本身即进度",
+          "author": "xiaodarcade",
+          "originalDateNote": "2026-12-19 01:04 UTC",
+          "module": "趣味交互",
+          "fullText": "雪岭冰源谷关，点右箭头让取景框从冰谷中间横移到右侧，按快门出现符合委托，剩余幅数从 6 到 5，印记从 0 到 1。\n\n可借鉴：同一取景动作能同时给构图和进度反馈，不需要用弹窗或遮罩挡住画面。\n\n核验：云端实际试玩第一站，未测全部关卡；作者披露插画 AI 生成，设计、文字与编程有 AI 辅助。\n\n热度：12 月 20 日未核实公开游玩量。",
+          "verification": "云端实际试玩第一站，未测全部关卡；作者披露插画 AI 生成，设计、文字与编程有 AI 辅助。",
+          "limitations": "云端实际试玩第一站，未测全部关卡；作者披露插画 AI 生成，设计、文字与编程有 AI 辅助。",
+          "heat": "12 月 20 日未核实公开游玩量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://xiaodarcade.itch.io/borrowed-light-life-world"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-play-807bc20bbb",
+          "date": "2026-12-20",
+          "title": "TIMEWARD · 拖盾时暂停时间并显示轨迹",
+          "author": "nextgencloudpro",
+          "originalDateNote": "2026-12-17 22:23 UTC",
+          "module": "趣味交互",
+          "fullText": "First Freeze 关中，拖起盾牌后画面变冷蓝，时间状态转为冻结，斜箭轨迹浮出，底部能量随之减少。\n\n可借鉴：同时改变整体色温、显示即将发生的轨迹、暴露操作成本，让用户一眼区分时间流逝和编辑状态。\n\n核验：云端试玩 First Freeze，未测后台恢复及完整关卡。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。",
+          "verification": "云端试玩 First Freeze，未测后台恢复及完整关卡。",
+          "limitations": "云端试玩 First Freeze，未测后台恢复及完整关卡。",
+          "heat": "12 月 20 日无可核验公开作品播放或互动数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://nextgencloudpro.itch.io/timeward"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-play-6a50423446",
+          "date": "2026-12-20",
+          "title": "Owl Line · 分开呈现已铺轨和已到站",
+          "author": "Vincent Linwx",
+          "originalDateNote": "2026-12-18 07:43 UTC",
+          "module": "趣味交互",
+          "fullText": "关闭教程后选 IN，用 Shift+方向键确认，状态更新为已铺两格轨但尚未到站，Undo 同时解锁。夜蓝网格中金色站点是独立目标。\n\n可借鉴：把局部提交和全局达成拆成两种反馈；让键盘与鼠标沿用同一套视觉结果。\n\n核验：云端操作起始页及铺轨，未完成整局。\n\n热度：12 月 20 日无可核验公开作品播放或互动数据。",
+          "verification": "云端操作起始页及铺轨，未完成整局。",
+          "limitations": "云端操作起始页及铺轨，未完成整局。",
+          "heat": "12 月 20 日无可核验公开作品播放或互动数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://vincent-linwx.itch.io/owl-line"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://nightowlpuzzles.com/owl-line/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-promo-b56d687756",
+          "date": "2026-12-20",
+          "title": "Lyria 4 · 从参考录音接到成曲",
+          "author": "The Lyria Team／Google DeepMind",
+          "originalDateNote": "2026-12-15",
+          "module": "AI产品宣传",
+          "fullText": "约 3.1 秒，磨砂录音卡里的黑色波形逐渐展开；7.4 秒切到歌曲横条，11.75 秒标题和播放条浮在持续缓变的彩雾上。\n\n可借鉴：让录音与成曲沿同一横向主轴接棒，光雾强调状态改变而不改变内容位置。\n\n核验：官方 14.67 秒解释动效抽帧，不是即时生成录屏；音质未评，产品按官方说明逐步开放。\n\n热度：12 月 20 日官方未披露这支演示片的播放量。",
+          "verification": "官方 14.67 秒解释动效抽帧，不是即时生成录屏；音质未评，产品按官方说明逐步开放。",
+          "limitations": "官方 14.67 秒解释动效抽帧，不是即时生成录屏；音质未评，产品按官方说明逐步开放。",
+          "heat": "12 月 20 日官方未披露这支演示片的播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/lyria_blog_asset_reference-to-audio_16-9.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-promo-fe5e9d61a1",
+          "date": "2026-12-20",
+          "title": "GPT-6.3 Astra · 用同一角色串住多种画风",
+          "author": "OpenAI Developers",
+          "originalDateNote": "2026-12-18",
+          "module": "AI产品宣传",
+          "fullText": "约 3 秒黄毛绒角色戴着眼镜穿过金色谷地，约 6.7 秒进入纸船和蓝浪，11.8 秒切到金色硬币的像素浮岛。\n\n可借鉴：场景可以大跳，角色轮廓和标志配件稳定就能维持连续性。\n\n核验：29.4 秒宣传片抽帧，不是生成界面实录，72 小时是活动文案。\n\n热度：What Ships 12 月 18 日快照：X 发布帖 51,511 浏览，非影片播放。",
+          "verification": "29.4 秒宣传片抽帧，不是生成界面实录，72 小时是活动文案。",
+          "limitations": "29.4 秒宣传片抽帧，不是生成界面实录，72 小时是活动文案。",
+          "heat": "What Ships 12 月 18 日快照：X 发布帖 51,511 浏览，非影片播放。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/OpenAIDevs/status/2134018484606509530"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://whatships.com/videos/gpt-6-3-astra-film/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-promo-60e623c3ed",
+          "date": "2026-12-20",
+          "title": "Juice · 背景不动，输入和输出换位",
+          "author": "skirano",
+          "originalDateNote": "2026-12-17",
+          "module": "AI产品宣传",
+          "fullText": "橙紫背景上的两个圆角应用图标转入白色输入画布；约 16.7 秒在固定橙色环境里出现回复文字。\n\n可借鉴：保留外围背景作为空间锚点，把输入与响应变化集中在白画布里。\n\n核验：56.27 秒宣传片分段抽帧；没有核实最终页面或真实生成时延。\n\n热度：What Ships 12 月 18 日快照：X 发布帖 25,818 浏览。",
+          "verification": "56.27 秒宣传片分段抽帧；没有核实最终页面或真实生成时延。",
+          "limitations": "56.27 秒宣传片分段抽帧；没有核实最终页面或真实生成时延。",
+          "heat": "What Ships 12 月 18 日快照：X 发布帖 25,818 浏览。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/skirano/status/2133627385023021456"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://whatships.com/videos/juice-chatgpt/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-promo-eb1a22711b",
+          "date": "2026-12-20",
+          "title": "Claude Quick Write · 语音胶囊回到会话",
+          "author": "Anthropic",
+          "originalDateNote": "2026-12-17",
+          "module": "AI产品宣传",
+          "fullText": "约 1.7 秒白胶囊末端浮出蓝波形，10.7 秒出现多层协作窗口，17 秒成品消息落回实际会话。\n\n可借鉴：先放大输入组件演示操作，结果再到真实接收位置，不只停在一个漂亮悬浮卡。\n\n核验：19.67 秒官方宣传片抽帧，未实测功能。\n\n热度：What Ships 12 月 18 日快照：X 发布帖约 448 万浏览。",
+          "verification": "19.67 秒官方宣传片抽帧，未实测功能。",
+          "limitations": "19.67 秒官方宣传片抽帧，未实测功能。",
+          "heat": "What Ships 12 月 18 日快照：X 发布帖约 448 万浏览。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/claudeai/status/2133624240683589660"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://whatships.com/videos/claude-quick-write/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-promo-80c2199a19",
+          "date": "2026-12-20",
+          "title": "Inkling Interaction · 对话者与处理画布同屏",
+          "author": "Thinking Machines Lab",
+          "originalDateNote": "2026-12-17",
+          "module": "AI产品宣传",
+          "fullText": "开头是沙发上的人；约 12 秒转到水彩背景的白画布，右下持续留着圆形人物窗口，约 16.7 秒画布中有点阵扩展。\n\n可借鉴：把人的意图与处理结果并排，不在输出阶段丢掉人。原作点阵不适合直接沿用到你的无点线界面。\n\n核验：114.78 秒研究宣传片抽帧；非独立时延或功能实测。\n\n热度：What Ships 12 月 18 日快照：X 发布帖 582,114 浏览。",
+          "verification": "114.78 秒研究宣传片抽帧；非独立时延或功能实测。",
+          "limitations": "114.78 秒研究宣传片抽帧；非独立时延或功能实测。",
+          "heat": "What Ships 12 月 18 日快照：X 发布帖 582,114 浏览。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/thinkymachines/status/2133649998873292857"
+            },
+            {
+              "label": "演示／流程",
+              "url": "https://whatships.com/videos/inkling-interaction/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "title": "12 月 19 日｜动效设计精选",
