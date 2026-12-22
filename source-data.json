@@ -1,6 +1,6 @@
 {
   "title": "UI 与动效设计精选",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "modules": [
     "UI设计",
     "UI动效",
@@ -10,6 +10,641 @@
   ],
   "archiveNote": "按原交付日期保存；原作发布日与热度观察日见各案例。历史收录保留当时数量，不用重复案例补足新配额。",
   "days": [
+    {
+      "date": "2026-12-22",
+      "title": "12 月 22 日 UI 与动效设计精选",
+      "fullText": "# 12 月 22 日 UI 与动效设计精选\n\n共 **30** 个案例。UI设计 5、UI动效 10、趣味交互 5、AI产品宣传 5、AI制作动画 5。\n\n先看 **AI Productivity Assistant** 的约 3 秒和 16 秒：三个界面先立出边界，再在原构图内各自补上组件。再试 **Heddle**，织法网格保留布局，线条在原位变成有层次的布纹。\n\n## UI设计（5）\n\n### Nivoda\n\n[查看原作](https://nivoda.com/) · Mason Price / Wenlaunch · 2026-12-18（Framer 作品页）\n\n珠宝采购平台用衬线标题和紫色斜体铺首屏，淡紫展台中落入真实筛选栏与商品网格。复杂业务不用抽象图形，直接让产品界面提供可信度。\n\n核验：查看 Framer 作者提交的作品画面；未实测原站交互。\n\n热度：12 月 22 日未见公开观看量。\n\n### Loiter Airways\n\n[查看原作](https://flyloiter.com/) · Divyansh · 2026-12-19（Framer 作品页）\n\n把一排舷窗当作内容入口：圆角窗框一致，每格天空、云层、时段色温不同。座舱路线或主题选择也可以做成可辨认的空间，而非平铺缩略图。\n\n核验：查看 Framer 作者提交的作品画面；未实测原站交互。\n\n热度：12 月 22 日未见公开观看量。\n\n### Private Barbershop\n\n[查看原作](https://privatebarbershop.ca/) · Kai Zane · 2026-12-16（Framer 作品页）\n\n黑白店内照片分栏，左下堆叠衬线标题，右侧保留工作场景，细边胶囊按钮不抢视线。用章节节奏消化门店、价目与预约等实用信息。\n\n核验：查看 Framer 作者提交的作品画面；未实测原站交互。\n\n热度：12 月 22 日未见公开观看量。\n\n### Igusta\n\n[查看原作](https://igusta.de/) · Štefan Štefančík · 2026-12-19（Framer 作品页）\n\n用同色阶的大尺度机械渲染铺首屏，让护具的轮廓和反光划分层次，而不借霓虹和密集标注装饰工业视觉。\n\n核验：查看 Framer 作者提交的作品画面；未实测原站交互。\n\n热度：12 月 22 日未见公开观看量。\n\n### Twisty Maple\n\n[查看原作](https://twistymaple.com/) · Helle Creative · 2026-12-17（Framer 作品页）\n\n酒红大版心配细衬线字，场地照片裁成起伏的横向拱窗。保留稳定外框，只改素材内框轮廓，既有辨识度又不牺牲网格。\n\n核验：查看 Framer 作者提交的作品画面；未实测原站交互。\n\n热度：12 月 22 日未见公开观看量。\n\n## UI动效（10）\n\n### AI Productivity Assistant｜三屏由选区长出 UI\n\n[查看原作](https://dribbble.com/shots/27964394) · [原片](https://cdn.dribbble.com/userupload/49894940/file/d2b038c5323c8f42c4f719eda4b4652f.mp4) · UIX Maruf Hossen · 2026-12-10\n\n三块竖屏先立定边界，带标签的 Agent 光标分头确认局部，中央先亮出实线选区。之后同一构图补上角色、功能块和进度。值得看同一画布不同区块自己完成的节奏。\n\n核验：20.92 秒原片抽看约 2.93 和 15.92 秒；概念片，不是多 Agent 实录，也未验证元素逐帧一一对应。\n\n热度：12 月 22 日未核实公开浏览及点赞数。\n\n### Sleep Tracking｜月牙进入计时环\n\n[查看原作](https://dribbble.com/shots/27941528) · [原片](https://cdn.dribbble.com/userupload/49810730/file/07145900a1231160fbea549edb655a26.mp4) · Yasno Agency · 2026-12-02\n\n暖色月牙先待在星空，开始后放大成计时环中心。留下让用户认得出的月牙，外围弧线才承担进度。\n\n核验：15.07 秒原片抽看约 1.79 和 6.07 秒；概念演示。\n\n热度：12 月 22 日未核实公开浏览及点赞数。\n\n### SIXSTAR｜入车确认仍保留商品\n\n[查看原作](https://dribbble.com/shots/27937946) · [原片](https://cdn.dribbble.com/userupload/49797512/file/f2966dcfe3f11891fcfdbc7d999fd236.mp4) · Ihor Ichyk · 2026-12-01\n\n规格区先压暗，白色入车确认从底部浮出；粉色商品缩略图继续出现，把积分和总价分开。借鉴：确认层指向正在操作的东西，不另起一张无关弹窗。\n\n核验：约 14 秒原片抽看 11.68/12.44 秒；未实际操作购物流程。\n\n热度：12 月 22 日未核实公开浏览及点赞数。\n\n### Rewards App｜同一杯抹茶穿过多种状态\n\n[查看原作](https://dribbble.com/shots/27958009) · [原片](https://cdn.dribbble.com/userupload/49872138/file/bfeed24cf5e6bd3f7406547719de6885.mp4) · Tran Huyen · 2026-12-08\n\n优惠列表、票夹和二维码都保留同一紫色标记，用户不用重新确认拿的是哪杯。适合借鉴跨页面的对象识别。\n\n核验：8.42 秒原片抽看 2.53/6.70 秒；多屏概念，不是实际兑换。\n\n热度：12 月 22 日未核实公开浏览及点赞数。\n\n### MEMORA｜保持材质锚点的换主题\n\n[查看原作](https://dribbble.com/shots/27943992) · [原片](https://cdn.dribbble.com/userupload/49819662/file/563a7fbda757d4e50a982029426d0b9d.mp4) · Murad Hossain · 2026-12-03\n\n薄荷开关、悬浮气泡和节目彩球都延续圆润的材质语言；明暗变化很大，风格却没有断。\n\n核验：33.32 秒原片抽看 28.64/32.37 秒；不声称无剪辑一镜切换。\n\n热度：12 月 22 日未核实公开浏览及点赞数。\n\n### Aven｜容器先稳，内容再出现\n\n[查看原作](https://dribbble.com/shots/27997841-Aven-AI-Health-Assistant-App) · [原片](https://cdn.dribbble.com/userupload/50017206/file/39280228357a26e31cace214bfe617e1.mp4) · BayFi UI/UX® · 2026-12-21\n\n蓝玻璃卡轮廓、头像和输入框先落位，睡眠摘要再逐步从模糊变清楚。随后镜头拉远，两块红紫指标卡贴回手机。先稳定容器，再让内容长出来。\n\n核验：35 秒原片抽看 3.74、6.49 和 7.55 秒。概念演示，不是真实医疗数据或产品生成实测。\n\n热度：12 月 22 日未核实公开观看量。\n\n### Traceflow｜流程走到哪，焦点跟到哪\n\n[查看原作](https://dribbble.com/shots/27897717-Traceflow-AI-Agent-Observability-Dashboard-UI-UX-Motion) · [原片](https://cdn.dribbble.com/userupload/49652043/file/d2314098bc458b31cb0a3206c3ee6deb.mp4) · Murad Hossain · 2026-11-17（旧作）\n\n未到的步骤保留浅卡位，环形焦点一路推进；前三张落绿，末步落红，上方的 3/4 和下方时序没被挤走。可借鉴不同阶段不同时闪，错误也在原位完成表达。\n\n核验：24.62 秒原片抽看 10.80 和 12.57 秒；不是真实模型思考演示。\n\n热度：12 月 22 日未核实公开观看量。\n\n### Dufour Collaborative｜菜单打开，背景继续讲\n\n[查看原作](https://www.dufourcollaborative.com/) · [作者拆解](https://www.dylanbrouwer.com/work/dufour-collaborative) · Dylan Brouwer · 2026 年 12 月（Codrops Webzibition 收录，首发日未披露）\n\n五行红色目录贴右上角展开，按钮在原位置切换为 Close；全屏影像没停，底角也不被盖住。菜单靠区域边界建立前后关系，而不是把背后的叙事压没。\n\n核验：实际点击 Menu 前后可见 Be Effortless 与 Be Ambitious，背景继续轮播，不是按钮触发改字。\n\n热度：12 月 22 日未见公开访问量。\n\n### Keny Zachelin｜加载角色留在首页\n\n[查看原作](https://kenyzachelin.com/en) · Keny Zachelin · 2026 年 12 月（Codrops Webzibition 收录，首发日未披露）\n\n白底蓝方脸贴住黄色半圆，过渡只剩顶角几何和一根线，随后方脸挂到线上偏右，彩色颗粒铺开、Creative dev 落在下方。让加载页和首页用同一个角色，不必插入无关的 spinner。\n\n核验：实站依次截到三阶段；未证实鼠标控制角色，也未证实和真实进度一一映射。\n\n热度：12 月 22 日未见公开访问量。\n\n### 197 Historias Ilustradas｜肖像网格进出故事页\n\n[查看原作](https://197historiasilustradas.com/en) · [看原版过渡](https://tympanus.net/codrops/wp-content/uploads/2026/12/transicion-1-optimized.mp4) · ++hellohello / Ismael Martínez、Guillermo Otegui · 2026-12-21（制作拆解日；站点更早上线）\n\n不是把整张网格同时淡掉：从被点中的肖像向外错峰清场，遮罩下滑、图像向上，选中项反而最后退。关闭故事后回到原来的浏览位置。可借到大卡片过渡：让操作对象最后离场、返回时一眼就能重新定位。\n\n核验：抽看作者 9.83 秒转场，约 2.45 秒详情文字已出现、图像区浅灰；5.83 秒红色肖像伴文字退场；9.45 秒同一红肖像回到原阵列。错峰实现来自作者正文，未实测移动端。\n\n热度：播放/访问量未公开；作者披露获得 Awwwards Site of the Day 和 FWA of the Day，奖项不是播放量。\n\n## 趣味交互（5）\n\n### Ebru · 纸上水拓工坊\n\n[查看原作](https://jccl.me/playground/days/2026-12-21-7ptvgo/index.html) · jccl.me · 2026-12-21\n\n墨滴不只是随着指针滑动，梳齿会从大片红、米白、青绿里拉出相互咬合的扇贝波纹。可以借到纯色方块：改变彼此间的分界，不必大幅缩放外框。\n\n核验：实测 Spanish wave 预设，笔划计数 226→260，形态随之形成；封面为运行画布截取。\n\n热度：12 月 22 日未见公开使用量。\n\n### Newton’s Bulbs · 碰撞点亮灯丝\n\n[查看原作](https://www.jhey.dev/prototypes/2026/newtons-bulbs/index.html) · Jhey Tompkins · 2026（原作路径年份，发布日期未核实）\n\n五个悬空玻璃灯串成摆。拉开一端释放，另一端接力摆开，碰撞亮点留在琥珀色灯丝上。借鉴：让能量沿物体传递，同时用局部发光标记触发时刻。\n\n核验：云端拖动最左灯泡后，实见末端外摆和灯丝亮起。\n\n热度：12 月 22 日未见公开使用量。\n\n### Barrel Grid · 圆筒内壁照片阵列\n\n[查看原作](https://www.jhey.dev/prototypes/2026/barrel-grid/index.html) · Jhey Tompkins · 2026（原作路径年份，发布日期未核实）\n\n照片贴在圆筒内表面，拖动时中心换图、边缘依次绕出屏幕，卡片间缝隙依然清晰。借鉴固定间距和连续曲率做空间浏览，比让每张卡片单独旋转更容易读。\n\n核验：在默认内视 90 图块模式向左拖动，中心从 Afterimage / Held Breath 换到 First Light / Even Ground。\n\n热度：12 月 22 日未见公开使用量。\n\n### Eased Gradient Cards · 不换照片，只改遮罩曲线\n\n[查看原作](https://www.jhey.dev/prototypes/2026/eased-gradient-cards/index.html) · Jhey Tompkins · 2026（原作路径年份，发布日期未核实）\n\n左右用同一张大阪城照片，同一标题与渐变端点。右边调整的是中间的渐变曲线，可对比字幕可读性和背景保留程度，而不把图换掉。\n\n核验：实测 Gradient easing amount 由 0→1，右侧标签由线性切为 eased gradient，两端仍是 15/90%。\n\n热度：12 月 22 日未见公开使用量。\n\n### Heddle · 从织法到真实纹理\n\n[查看原作](https://jccl.me/playground/days/2026-12-10-1kgdzv/index.html) · jccl.me · 2026-12-10\n\n同一块画布，结构稿是平面的网格；切到 Cloth 后，经纬颜色保留，变成看得出上下穿插的线条。适合参考如何让结构图在原位长出材质，而不是整屏换图。\n\n核验：实测预设从 Twill 2/2 换到 Houndstooth，加载后切 Cloth，看到蓝白千鸟格，重复单元 4×4→8×8，总尺寸仍 48×48。\n\n热度：12 月 22 日未见公开使用量。\n\n## AI产品宣传（5）\n\n### Monid Astra｜旅行查询卡片\n\n[查看原作](https://x.com/MonidHQ/status/2134081482109096006) · [影片及数据来源](https://whatships.com/videos/monid-astra-shopping-travel-096006/) · Monid · 2026-12-19\n\n白底居中标题环绕机票、地图、酒店卡片；约 5 秒以曲线和小飞机勾勒路线，再切入结果卡。借鉴先画清关系，再看真实结果卡，而非只列功能。\n\n核验：约 24 秒原片取样；并非同屏轮廓连续上色，未实测产品。\n\n热度：What Ships 12 月 21 日快照的 X 播放量：70,960。\n\n### Perplexity｜可核对的迁移\n\n[查看原作](https://x.com/perplexitydevs/status/2134753861047099597) · [影片及数据来源](https://whatships.com/videos/perplexity-import-099597/) · Perplexity Developers · 2026-12-20\n\n暗绿纤维背景托住局部面板，扫描后给出分组、勾选和 Import 4 items，同位置浮出绿色 Imported。把开始、选择、完成留在同一面板里讲清楚。\n\n核验：约 45 秒原片抽看前 30 秒；未实测导入。\n\n热度：What Ships 12 月 21 日快照的 X 播放量：38,970。\n\n### Cognitum｜8 秒记忆品牌片\n\n[查看原作](https://x.com/Cognitum_/status/2134904351508283750) · [影片及数据来源](https://whatships.com/videos/cognitum-universal-brain-283750/) · LAM Lab / Cognitum · 2026-12-21\n\n紫色柱阵、像素吉祥物和 recall 命令剪在同一横轴，待机的数据纹理最后翻成饱和紫色品牌底。\n\n核验：原片约 8 秒，每 2 秒抽样；不是记忆能力实测。\n\n热度：What Ships 12 月 21 日快照的 X 播放量：24,417。\n\n### OpenAI Voyager｜工程线稿到实体材质\n\n[查看原作](https://x.com/OpenAI/status/2135014448427565210) · [影片及数据来源](https://whatships.com/videos/openai-voyager-567210/) · OpenAI · 2026-12-21\n\n开场用米白网格和红蓝流线说明结构，15–25 秒从带标线的紫色工程装置切到同类高光实体。可借鉴结构先于材质的次序，但它不是同屏 UI 建构。\n\n核验：约 78 秒原片，前 30 秒每 5 秒抽样；片头制作归因是发布方自述，未验证底层能力。\n\n热度：What Ships 12 月 21 日 X 快照约 947,387 次播放。\n\n### Mischief 2｜从提示词切进成片墙\n\n[查看原作](https://x.com/AlexKsendzovsky/status/2135015349015990499) · [影片及数据来源](https://whatships.com/videos/mischief-2-990499/) · Alex Ksendzovsky · 2026-12-21\n\n约 15 秒手机输入条入镜，约 20 秒画面扩成多格成片墙，随后又以手机里单个高亮画面收拢。可借鉴一个意图→多个结果→选中一个的视觉组织。\n\n核验：约 31 秒原片每 5 秒抽样；是宣传片，不是实际生成过程录屏。\n\n热度：What Ships 12 月 21 日 X 快照约 119,104 次播放。\n\n## AI制作动画（5）\n\n### The Hit · 复古布鲁克林短片节选\n\n[查看原作](https://contra.com/p/BqYMkYmW) · [原片](https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/em8zry1wlaunqtgg349m.mp4) · Sal Vanegas · 2026-12-10\n\n作者写剧本和对白，用 Nano Banana Pro 和 Higgsfield Cinema Studio 固定焦段、角色参考表和道具，再用 Seedance 2.5 生成多机位；作者称先用 ElevenLabs 定声音，经 Melius 用于对白镜头，最后在 Resolve 剪辑调色。借鉴先锁摄影规则再生成角度。\n\n核验：原作者节选抽看 1/7/14/19 秒，桥到街头自行车、车内人物、砖墙旁人；未验证对嘴或整部影片。\n\n热度：Contra 页面 15 浏览、0 赞（12 月 22 日查阅，不代表全平台）。\n\n### ALIEN · 先修关键帧再生成\n\n[查看原作](https://contra.com/p/gNbAXbEN-alien-a-wordless-clay-film-made-in-figma-weave) · [原片](https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/z0loteygw6zseyvuqs72.mp4) · [作者工作流](https://www.figma.com/community/weave_workflow/357) · Natalia Trusova · 2026-12-18\n\n无对白泥塑科幻。作者用 Figma Weave 组织 Nano Banana 3、GPT Image、Seedance 2.5 和 Kling；把不同铜圈眼、天线和黑鞋固定在角色表，身体可以换色。生成偏离时先蒙版修关键帧，再生成，而不是一直重抽。\n\n核验：前 36 秒抽帧见雪地泥球滚动、变成黑鞋角色，后两个人物镜头保留铜圈双眼；未核验后半片与声音。\n\n热度：Contra 页面 3 浏览、1 赞（12 月 22 日查阅，不代表全平台）。\n\n### A Little Off · 不规则的泥杯\n\n[查看原作](https://contra.com/p/UZPMre7Y-a-little-off-a-stop-motion-inspired-clay-cup-short) · [原片](https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/sbjjcsvajml7qdokkzdl.mp4) · Juan Basser · 2026-12-10\n\n作者称在 Figma Weave 分开做传送、压杯、烧制与摊位，每段拿上一镜的帧当参考，再剪在动作上。用具象工序拆开一次长变形，靠动作连续感掩护接缝。\n\n核验：前 36 秒抽帧见传送带、压出杯口、炉火、手拿泥杯；未试听备选配乐。\n\n热度：Contra 页面 10 浏览、0 赞（12 月 22 日查阅，不代表全平台）。\n\n### Made by Hand · 13 张参考表\n\n[查看原作](https://contra.com/p/3PAYbQEE-made-by-hand-ai-clay-short-film-one-hero-in-every-shot) · [原片](https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/xcrvn0mmf2eg6mmt7wdc.mp4) · [作者工作流](https://www.figma.com/community/weave_workflow/332/made-by-hand-a-clay-short-film-with-one-consistent-character) · Maksym Alaybov · 2026-12-09\n\n作者先做角色、表情、手、狗、道具和场景状态等 13 张母版，再用其披露的 Nano Banana 与 Kling 做静帧和运动；多个镜头以上段末帧起步，Weave 汇剪、Suno 配乐。可重点看特写用的「手和表情参考」，不只留完整角色图。\n\n核验：前 36 秒抽帧见蓝绿小星球、角色远近景及黄犬同框；没有逐镜测一致性。\n\n热度：Contra 页面 28 浏览、1 赞（12 月 22 日查阅，不代表全平台）。\n\n### Fingerprint · 从指纹钻进山城\n\n[查看原作](https://contra.com/p/WEBLWE3k-fingerprint-ai-short-film-made-in-figma-weave) · [原片](https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/leweadooxg8gdyrnw4oa.mp4) · [作者工作流](https://app.weavy.ai/flow/skdLnJTPIR7TZ6c6w2aMGI) · Xheni Trebicka · 2026-12-12\n\n以指纹脊线接梯田，不切到无关风景。按作者说明，以九张 Nano Banana Pro 版次给八个 Kling 4.0 镜头做首尾帧，最后进 CapCut。借鉴同一中间帧兼做上一段尾与下一段头。\n\n核验：前 36 秒抽帧见手指按泥、推进到脊线、脊线转入绿褐山坡，未逐帧检查接缝。\n\n热度：Contra 页面 8 浏览、0 赞（12 月 22 日查阅，不代表全平台）。\n\n## 延伸阅读（不计入案例）\n\n### 网站动效到底做多长？405 个真实交互的逐帧测量\n\n[原文](https://www.regards.design/blog/animation-duration-and-easing) · Filip Wojda · 2026-12-08。作者按 60fps 测量 137 个精选网站、去重后 405 个交互。按主要运动元素计算，点击、悬停和滚入揭示的时长中位数分别为 183、300、559ms；同一悬停若从第一个元素开始动算到最后一个停，整段中位数是 601ms。AE 转开发时建议把「主物体到位」和「最后一层收尾」分开标，不能用一个总时长代替手感。文章另列 Apple Store 菜单遮罩约 333ms、整段约 767ms。它是特定精选样本，不是设计标准；拟合的曲线也不是产品原始参数，60fps 读数约精确到一帧。核验范围为作者原文、表格和测量方法，未复测全部网站。\n\n### 197 Historias Ilustradas：插画卡片为什么留在 HTML，而不是全做成 WebGL？\n\n[原文](https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/) · Ismael Martínez／++hellohello · 2026-12-21。团队试过在拖动网格上加弯曲、色散与拖尾，却发现会抢走插画本身的注意力；最终让首页卡片保持形状和颜色，只在移出可见区及安全边界后复用位置，画廊才上 WebGL。开场时间线与资源准备分开，提前点跳过但首批插画没就绪时，会切换为等待，不假装已经完成。可借鉴在动效规范里分别标注「用户可打断」和「内容已可交互」两件事；选中某张卡片进入详情时，附近卡片先退、选中的最后退，返回恢复原浏览位置。原文代码和作者测试是实现依据，不等于已在不同设备复测性能。\n",
+      "cases": [
+        {
+          "id": "2026-12-22-design-44ddbcd050",
+          "date": "2026-12-22",
+          "title": "Nivoda",
+          "author": "Mason Price / Wenlaunch",
+          "originalDateNote": "2026-12-18（Framer 作品页）",
+          "module": "UI设计",
+          "fullText": "珠宝采购平台用衬线标题和紫色斜体铺首屏，淡紫展台中落入真实筛选栏与商品网格。复杂业务不用抽象图形，直接让产品界面提供可信度。\n\n核验：查看 Framer 作者提交的作品画面；未实测原站交互。\n\n热度：12 月 22 日未见公开观看量。",
+          "verification": "查看 Framer 作者提交的作品画面；未实测原站交互。",
+          "limitations": "查看 Framer 作者提交的作品画面；未实测原站交互。",
+          "heat": "12 月 22 日未见公开观看量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://nivoda.com/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-design-c9c963c1e5",
+          "date": "2026-12-22",
+          "title": "Loiter Airways",
+          "author": "Divyansh",
+          "originalDateNote": "2026-12-19（Framer 作品页）",
+          "module": "UI设计",
+          "fullText": "把一排舷窗当作内容入口：圆角窗框一致，每格天空、云层、时段色温不同。座舱路线或主题选择也可以做成可辨认的空间，而非平铺缩略图。\n\n核验：查看 Framer 作者提交的作品画面；未实测原站交互。\n\n热度：12 月 22 日未见公开观看量。",
+          "verification": "查看 Framer 作者提交的作品画面；未实测原站交互。",
+          "limitations": "查看 Framer 作者提交的作品画面；未实测原站交互。",
+          "heat": "12 月 22 日未见公开观看量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://flyloiter.com/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-design-c43cb274de",
+          "date": "2026-12-22",
+          "title": "Private Barbershop",
+          "author": "Kai Zane",
+          "originalDateNote": "2026-12-16（Framer 作品页）",
+          "module": "UI设计",
+          "fullText": "黑白店内照片分栏，左下堆叠衬线标题，右侧保留工作场景，细边胶囊按钮不抢视线。用章节节奏消化门店、价目与预约等实用信息。\n\n核验：查看 Framer 作者提交的作品画面；未实测原站交互。\n\n热度：12 月 22 日未见公开观看量。",
+          "verification": "查看 Framer 作者提交的作品画面；未实测原站交互。",
+          "limitations": "查看 Framer 作者提交的作品画面；未实测原站交互。",
+          "heat": "12 月 22 日未见公开观看量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://privatebarbershop.ca/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-design-518c9b9660",
+          "date": "2026-12-22",
+          "title": "Igusta",
+          "author": "Štefan Štefančík",
+          "originalDateNote": "2026-12-19（Framer 作品页）",
+          "module": "UI设计",
+          "fullText": "用同色阶的大尺度机械渲染铺首屏，让护具的轮廓和反光划分层次，而不借霓虹和密集标注装饰工业视觉。\n\n核验：查看 Framer 作者提交的作品画面；未实测原站交互。\n\n热度：12 月 22 日未见公开观看量。",
+          "verification": "查看 Framer 作者提交的作品画面；未实测原站交互。",
+          "limitations": "查看 Framer 作者提交的作品画面；未实测原站交互。",
+          "heat": "12 月 22 日未见公开观看量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://igusta.de/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-design-dbd76381b4",
+          "date": "2026-12-22",
+          "title": "Twisty Maple",
+          "author": "Helle Creative",
+          "originalDateNote": "2026-12-17（Framer 作品页）",
+          "module": "UI设计",
+          "fullText": "酒红大版心配细衬线字，场地照片裁成起伏的横向拱窗。保留稳定外框，只改素材内框轮廓，既有辨识度又不牺牲网格。\n\n核验：查看 Framer 作者提交的作品画面；未实测原站交互。\n\n热度：12 月 22 日未见公开观看量。",
+          "verification": "查看 Framer 作者提交的作品画面；未实测原站交互。",
+          "limitations": "查看 Framer 作者提交的作品画面；未实测原站交互。",
+          "heat": "12 月 22 日未见公开观看量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://twistymaple.com/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-motion-ca4e67b134",
+          "date": "2026-12-22",
+          "title": "AI Productivity Assistant｜三屏由选区长出 UI",
+          "author": "UIX Maruf Hossen",
+          "originalDateNote": "2026-12-10",
+          "module": "UI动效",
+          "fullText": "三块竖屏先立定边界，带标签的 Agent 光标分头确认局部，中央先亮出实线选区。之后同一构图补上角色、功能块和进度。值得看同一画布不同区块自己完成的节奏。\n\n核验：20.92 秒原片抽看约 2.93 和 15.92 秒；概念片，不是多 Agent 实录，也未验证元素逐帧一一对应。\n\n热度：12 月 22 日未核实公开浏览及点赞数。",
+          "verification": "20.92 秒原片抽看约 2.93 和 15.92 秒；概念片，不是多 Agent 实录，也未验证元素逐帧一一对应。",
+          "limitations": "20.92 秒原片抽看约 2.93 和 15.92 秒；概念片，不是多 Agent 实录，也未验证元素逐帧一一对应。",
+          "heat": "12 月 22 日未核实公开浏览及点赞数。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27964394"
+            },
+            {
+              "label": "原片",
+              "url": "https://cdn.dribbble.com/userupload/49894940/file/d2b038c5323c8f42c4f719eda4b4652f.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-motion-0e4a47abd5",
+          "date": "2026-12-22",
+          "title": "Sleep Tracking｜月牙进入计时环",
+          "author": "Yasno Agency",
+          "originalDateNote": "2026-12-02",
+          "module": "UI动效",
+          "fullText": "暖色月牙先待在星空，开始后放大成计时环中心。留下让用户认得出的月牙，外围弧线才承担进度。\n\n核验：15.07 秒原片抽看约 1.79 和 6.07 秒；概念演示。\n\n热度：12 月 22 日未核实公开浏览及点赞数。",
+          "verification": "15.07 秒原片抽看约 1.79 和 6.07 秒；概念演示。",
+          "limitations": "15.07 秒原片抽看约 1.79 和 6.07 秒；概念演示。",
+          "heat": "12 月 22 日未核实公开浏览及点赞数。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27941528"
+            },
+            {
+              "label": "原片",
+              "url": "https://cdn.dribbble.com/userupload/49810730/file/07145900a1231160fbea549edb655a26.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-motion-baf715c914",
+          "date": "2026-12-22",
+          "title": "SIXSTAR｜入车确认仍保留商品",
+          "author": "Ihor Ichyk",
+          "originalDateNote": "2026-12-01",
+          "module": "UI动效",
+          "fullText": "规格区先压暗，白色入车确认从底部浮出；粉色商品缩略图继续出现，把积分和总价分开。借鉴：确认层指向正在操作的东西，不另起一张无关弹窗。\n\n核验：约 14 秒原片抽看 11.68/12.44 秒；未实际操作购物流程。\n\n热度：12 月 22 日未核实公开浏览及点赞数。",
+          "verification": "约 14 秒原片抽看 11.68/12.44 秒；未实际操作购物流程。",
+          "limitations": "约 14 秒原片抽看 11.68/12.44 秒；未实际操作购物流程。",
+          "heat": "12 月 22 日未核实公开浏览及点赞数。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27937946"
+            },
+            {
+              "label": "原片",
+              "url": "https://cdn.dribbble.com/userupload/49797512/file/f2966dcfe3f11891fcfdbc7d999fd236.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-motion-28594f2b81",
+          "date": "2026-12-22",
+          "title": "Rewards App｜同一杯抹茶穿过多种状态",
+          "author": "Tran Huyen",
+          "originalDateNote": "2026-12-08",
+          "module": "UI动效",
+          "fullText": "优惠列表、票夹和二维码都保留同一紫色标记，用户不用重新确认拿的是哪杯。适合借鉴跨页面的对象识别。\n\n核验：8.42 秒原片抽看 2.53/6.70 秒；多屏概念，不是实际兑换。\n\n热度：12 月 22 日未核实公开浏览及点赞数。",
+          "verification": "8.42 秒原片抽看 2.53/6.70 秒；多屏概念，不是实际兑换。",
+          "limitations": "8.42 秒原片抽看 2.53/6.70 秒；多屏概念，不是实际兑换。",
+          "heat": "12 月 22 日未核实公开浏览及点赞数。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27958009"
+            },
+            {
+              "label": "原片",
+              "url": "https://cdn.dribbble.com/userupload/49872138/file/bfeed24cf5e6bd3f7406547719de6885.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-motion-9f2e3cefa4",
+          "date": "2026-12-22",
+          "title": "MEMORA｜保持材质锚点的换主题",
+          "author": "Murad Hossain",
+          "originalDateNote": "2026-12-03",
+          "module": "UI动效",
+          "fullText": "薄荷开关、悬浮气泡和节目彩球都延续圆润的材质语言；明暗变化很大，风格却没有断。\n\n核验：33.32 秒原片抽看 28.64/32.37 秒；不声称无剪辑一镜切换。\n\n热度：12 月 22 日未核实公开浏览及点赞数。",
+          "verification": "33.32 秒原片抽看 28.64/32.37 秒；不声称无剪辑一镜切换。",
+          "limitations": "33.32 秒原片抽看 28.64/32.37 秒；不声称无剪辑一镜切换。",
+          "heat": "12 月 22 日未核实公开浏览及点赞数。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27943992"
+            },
+            {
+              "label": "原片",
+              "url": "https://cdn.dribbble.com/userupload/49819662/file/563a7fbda757d4e50a982029426d0b9d.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-motion-42b243fac1",
+          "date": "2026-12-22",
+          "title": "Aven｜容器先稳，内容再出现",
+          "author": "BayFi UI/UX®",
+          "originalDateNote": "2026-12-21",
+          "module": "UI动效",
+          "fullText": "蓝玻璃卡轮廓、头像和输入框先落位，睡眠摘要再逐步从模糊变清楚。随后镜头拉远，两块红紫指标卡贴回手机。先稳定容器，再让内容长出来。\n\n核验：35 秒原片抽看 3.74、6.49 和 7.55 秒。概念演示，不是真实医疗数据或产品生成实测。\n\n热度：12 月 22 日未核实公开观看量。",
+          "verification": "35 秒原片抽看 3.74、6.49 和 7.55 秒。概念演示，不是真实医疗数据或产品生成实测。",
+          "limitations": "35 秒原片抽看 3.74、6.49 和 7.55 秒。概念演示，不是真实医疗数据或产品生成实测。",
+          "heat": "12 月 22 日未核实公开观看量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27997841-Aven-AI-Health-Assistant-App"
+            },
+            {
+              "label": "原片",
+              "url": "https://cdn.dribbble.com/userupload/50017206/file/39280228357a26e31cace214bfe617e1.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-motion-fd20cbf526",
+          "date": "2026-12-22",
+          "title": "Traceflow｜流程走到哪，焦点跟到哪",
+          "author": "Murad Hossain",
+          "originalDateNote": "2026-11-17（旧作）",
+          "module": "UI动效",
+          "fullText": "未到的步骤保留浅卡位，环形焦点一路推进；前三张落绿，末步落红，上方的 3/4 和下方时序没被挤走。可借鉴不同阶段不同时闪，错误也在原位完成表达。\n\n核验：24.62 秒原片抽看 10.80 和 12.57 秒；不是真实模型思考演示。\n\n热度：12 月 22 日未核实公开观看量。",
+          "verification": "24.62 秒原片抽看 10.80 和 12.57 秒；不是真实模型思考演示。",
+          "limitations": "24.62 秒原片抽看 10.80 和 12.57 秒；不是真实模型思考演示。",
+          "heat": "12 月 22 日未核实公开观看量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27897717-Traceflow-AI-Agent-Observability-Dashboard-UI-UX-Motion"
+            },
+            {
+              "label": "原片",
+              "url": "https://cdn.dribbble.com/userupload/49652043/file/d2314098bc458b31cb0a3206c3ee6deb.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-motion-e1e314d8b3",
+          "date": "2026-12-22",
+          "title": "Dufour Collaborative｜菜单打开，背景继续讲",
+          "author": "Dylan Brouwer",
+          "originalDateNote": "2026 年 12 月（Codrops Webzibition 收录，首发日未披露）",
+          "module": "UI动效",
+          "fullText": "五行红色目录贴右上角展开，按钮在原位置切换为 Close；全屏影像没停，底角也不被盖住。菜单靠区域边界建立前后关系，而不是把背后的叙事压没。\n\n核验：实际点击 Menu 前后可见 Be Effortless 与 Be Ambitious，背景继续轮播，不是按钮触发改字。\n\n热度：12 月 22 日未见公开访问量。",
+          "verification": "实际点击 Menu 前后可见 Be Effortless 与 Be Ambitious，背景继续轮播，不是按钮触发改字。",
+          "limitations": "实际点击 Menu 前后可见 Be Effortless 与 Be Ambitious，背景继续轮播，不是按钮触发改字。",
+          "heat": "12 月 22 日未见公开访问量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.dufourcollaborative.com/"
+            },
+            {
+              "label": "作者拆解",
+              "url": "https://www.dylanbrouwer.com/work/dufour-collaborative"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-motion-85f8608d5d",
+          "date": "2026-12-22",
+          "title": "Keny Zachelin｜加载角色留在首页",
+          "author": "Keny Zachelin",
+          "originalDateNote": "2026 年 12 月（Codrops Webzibition 收录，首发日未披露）",
+          "module": "UI动效",
+          "fullText": "白底蓝方脸贴住黄色半圆，过渡只剩顶角几何和一根线，随后方脸挂到线上偏右，彩色颗粒铺开、Creative dev 落在下方。让加载页和首页用同一个角色，不必插入无关的 spinner。\n\n核验：实站依次截到三阶段；未证实鼠标控制角色，也未证实和真实进度一一映射。\n\n热度：12 月 22 日未见公开访问量。",
+          "verification": "实站依次截到三阶段；未证实鼠标控制角色，也未证实和真实进度一一映射。",
+          "limitations": "实站依次截到三阶段；未证实鼠标控制角色，也未证实和真实进度一一映射。",
+          "heat": "12 月 22 日未见公开访问量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://kenyzachelin.com/en"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-motion-8d7bf11bca",
+          "date": "2026-12-22",
+          "title": "197 Historias Ilustradas｜肖像网格进出故事页",
+          "author": "++hellohello / Ismael Martínez、Guillermo Otegui",
+          "originalDateNote": "2026-12-21（制作拆解日；站点更早上线）",
+          "module": "UI动效",
+          "fullText": "不是把整张网格同时淡掉：从被点中的肖像向外错峰清场，遮罩下滑、图像向上，选中项反而最后退。关闭故事后回到原来的浏览位置。可借到大卡片过渡：让操作对象最后离场、返回时一眼就能重新定位。\n\n核验：抽看作者 9.83 秒转场，约 2.45 秒详情文字已出现、图像区浅灰；5.83 秒红色肖像伴文字退场；9.45 秒同一红肖像回到原阵列。错峰实现来自作者正文，未实测移动端。\n\n热度：播放/访问量未公开；作者披露获得 Awwwards Site of the Day 和 FWA of the Day，奖项不是播放量。",
+          "verification": "抽看作者 9.83 秒转场，约 2.45 秒详情文字已出现、图像区浅灰；5.83 秒红色肖像伴文字退场；9.45 秒同一红肖像回到原阵列。错峰实现来自作者正文，未实测移动端。",
+          "limitations": "抽看作者 9.83 秒转场，约 2.45 秒详情文字已出现、图像区浅灰；5.83 秒红色肖像伴文字退场；9.45 秒同一红肖像回到原阵列。错峰实现来自作者正文，未实测移动端。",
+          "heat": "播放/访问量未公开；作者披露获得 Awwwards Site of the Day 和 FWA of the Day，奖项不是播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://197historiasilustradas.com/en"
+            },
+            {
+              "label": "看原版过渡",
+              "url": "https://tympanus.net/codrops/wp-content/uploads/2026/12/transicion-1-optimized.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-play-3662bc8dab",
+          "date": "2026-12-22",
+          "title": "Ebru · 纸上水拓工坊",
+          "author": "jccl.me",
+          "originalDateNote": "2026-12-21",
+          "module": "趣味交互",
+          "fullText": "墨滴不只是随着指针滑动，梳齿会从大片红、米白、青绿里拉出相互咬合的扇贝波纹。可以借到纯色方块：改变彼此间的分界，不必大幅缩放外框。\n\n核验：实测 Spanish wave 预设，笔划计数 226→260，形态随之形成；封面为运行画布截取。\n\n热度：12 月 22 日未见公开使用量。",
+          "verification": "实测 Spanish wave 预设，笔划计数 226→260，形态随之形成；封面为运行画布截取。",
+          "limitations": "实测 Spanish wave 预设，笔划计数 226→260，形态随之形成；封面为运行画布截取。",
+          "heat": "12 月 22 日未见公开使用量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://jccl.me/playground/days/2026-12-21-7ptvgo/index.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-play-a0e5b6e6f2",
+          "date": "2026-12-22",
+          "title": "Newton’s Bulbs · 碰撞点亮灯丝",
+          "author": "Jhey Tompkins",
+          "originalDateNote": "2026（原作路径年份，发布日期未核实）",
+          "module": "趣味交互",
+          "fullText": "五个悬空玻璃灯串成摆。拉开一端释放，另一端接力摆开，碰撞亮点留在琥珀色灯丝上。借鉴：让能量沿物体传递，同时用局部发光标记触发时刻。\n\n核验：云端拖动最左灯泡后，实见末端外摆和灯丝亮起。\n\n热度：12 月 22 日未见公开使用量。",
+          "verification": "云端拖动最左灯泡后，实见末端外摆和灯丝亮起。",
+          "limitations": "云端拖动最左灯泡后，实见末端外摆和灯丝亮起。",
+          "heat": "12 月 22 日未见公开使用量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.jhey.dev/prototypes/2026/newtons-bulbs/index.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-play-c408b023dc",
+          "date": "2026-12-22",
+          "title": "Barrel Grid · 圆筒内壁照片阵列",
+          "author": "Jhey Tompkins",
+          "originalDateNote": "2026（原作路径年份，发布日期未核实）",
+          "module": "趣味交互",
+          "fullText": "照片贴在圆筒内表面，拖动时中心换图、边缘依次绕出屏幕，卡片间缝隙依然清晰。借鉴固定间距和连续曲率做空间浏览，比让每张卡片单独旋转更容易读。\n\n核验：在默认内视 90 图块模式向左拖动，中心从 Afterimage / Held Breath 换到 First Light / Even Ground。\n\n热度：12 月 22 日未见公开使用量。",
+          "verification": "在默认内视 90 图块模式向左拖动，中心从 Afterimage / Held Breath 换到 First Light / Even Ground。",
+          "limitations": "在默认内视 90 图块模式向左拖动，中心从 Afterimage / Held Breath 换到 First Light / Even Ground。",
+          "heat": "12 月 22 日未见公开使用量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.jhey.dev/prototypes/2026/barrel-grid/index.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-play-c53b117f9b",
+          "date": "2026-12-22",
+          "title": "Eased Gradient Cards · 不换照片，只改遮罩曲线",
+          "author": "Jhey Tompkins",
+          "originalDateNote": "2026（原作路径年份，发布日期未核实）",
+          "module": "趣味交互",
+          "fullText": "左右用同一张大阪城照片，同一标题与渐变端点。右边调整的是中间的渐变曲线，可对比字幕可读性和背景保留程度，而不把图换掉。\n\n核验：实测 Gradient easing amount 由 0→1，右侧标签由线性切为 eased gradient，两端仍是 15/90%。\n\n热度：12 月 22 日未见公开使用量。",
+          "verification": "实测 Gradient easing amount 由 0→1，右侧标签由线性切为 eased gradient，两端仍是 15/90%。",
+          "limitations": "实测 Gradient easing amount 由 0→1，右侧标签由线性切为 eased gradient，两端仍是 15/90%。",
+          "heat": "12 月 22 日未见公开使用量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.jhey.dev/prototypes/2026/eased-gradient-cards/index.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-play-312d011f63",
+          "date": "2026-12-22",
+          "title": "Heddle · 从织法到真实纹理",
+          "author": "jccl.me",
+          "originalDateNote": "2026-12-10",
+          "module": "趣味交互",
+          "fullText": "同一块画布，结构稿是平面的网格；切到 Cloth 后，经纬颜色保留，变成看得出上下穿插的线条。适合参考如何让结构图在原位长出材质，而不是整屏换图。\n\n核验：实测预设从 Twill 2/2 换到 Houndstooth，加载后切 Cloth，看到蓝白千鸟格，重复单元 4×4→8×8，总尺寸仍 48×48。\n\n热度：12 月 22 日未见公开使用量。",
+          "verification": "实测预设从 Twill 2/2 换到 Houndstooth，加载后切 Cloth，看到蓝白千鸟格，重复单元 4×4→8×8，总尺寸仍 48×48。",
+          "limitations": "实测预设从 Twill 2/2 换到 Houndstooth，加载后切 Cloth，看到蓝白千鸟格，重复单元 4×4→8×8，总尺寸仍 48×48。",
+          "heat": "12 月 22 日未见公开使用量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://jccl.me/playground/days/2026-12-10-1kgdzv/index.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-promo-bace66589f",
+          "date": "2026-12-22",
+          "title": "Monid Astra｜旅行查询卡片",
+          "author": "Monid",
+          "originalDateNote": "2026-12-19",
+          "module": "AI产品宣传",
+          "fullText": "白底居中标题环绕机票、地图、酒店卡片；约 5 秒以曲线和小飞机勾勒路线，再切入结果卡。借鉴先画清关系，再看真实结果卡，而非只列功能。\n\n核验：约 24 秒原片取样；并非同屏轮廓连续上色，未实测产品。\n\n热度：What Ships 12 月 21 日快照的 X 播放量：70,960。",
+          "verification": "约 24 秒原片取样；并非同屏轮廓连续上色，未实测产品。",
+          "limitations": "约 24 秒原片取样；并非同屏轮廓连续上色，未实测产品。",
+          "heat": "What Ships 12 月 21 日快照的 X 播放量：70,960。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/MonidHQ/status/2134081482109096006"
+            },
+            {
+              "label": "影片及数据来源",
+              "url": "https://whatships.com/videos/monid-astra-shopping-travel-096006/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-promo-3d47062643",
+          "date": "2026-12-22",
+          "title": "Perplexity｜可核对的迁移",
+          "author": "Perplexity Developers",
+          "originalDateNote": "2026-12-20",
+          "module": "AI产品宣传",
+          "fullText": "暗绿纤维背景托住局部面板，扫描后给出分组、勾选和 Import 4 items，同位置浮出绿色 Imported。把开始、选择、完成留在同一面板里讲清楚。\n\n核验：约 45 秒原片抽看前 30 秒；未实测导入。\n\n热度：What Ships 12 月 21 日快照的 X 播放量：38,970。",
+          "verification": "约 45 秒原片抽看前 30 秒；未实测导入。",
+          "limitations": "约 45 秒原片抽看前 30 秒；未实测导入。",
+          "heat": "What Ships 12 月 21 日快照的 X 播放量：38,970。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/perplexitydevs/status/2134753861047099597"
+            },
+            {
+              "label": "影片及数据来源",
+              "url": "https://whatships.com/videos/perplexity-import-099597/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-promo-680e1b905d",
+          "date": "2026-12-22",
+          "title": "Cognitum｜8 秒记忆品牌片",
+          "author": "LAM Lab / Cognitum",
+          "originalDateNote": "2026-12-21",
+          "module": "AI产品宣传",
+          "fullText": "紫色柱阵、像素吉祥物和 recall 命令剪在同一横轴，待机的数据纹理最后翻成饱和紫色品牌底。\n\n核验：原片约 8 秒，每 2 秒抽样；不是记忆能力实测。\n\n热度：What Ships 12 月 21 日快照的 X 播放量：24,417。",
+          "verification": "原片约 8 秒，每 2 秒抽样；不是记忆能力实测。",
+          "limitations": "原片约 8 秒，每 2 秒抽样；不是记忆能力实测。",
+          "heat": "What Ships 12 月 21 日快照的 X 播放量：24,417。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/Cognitum_/status/2134904351508283750"
+            },
+            {
+              "label": "影片及数据来源",
+              "url": "https://whatships.com/videos/cognitum-universal-brain-283750/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-promo-f9990d2b37",
+          "date": "2026-12-22",
+          "title": "OpenAI Voyager｜工程线稿到实体材质",
+          "author": "OpenAI",
+          "originalDateNote": "2026-12-21",
+          "module": "AI产品宣传",
+          "fullText": "开场用米白网格和红蓝流线说明结构，15–25 秒从带标线的紫色工程装置切到同类高光实体。可借鉴结构先于材质的次序，但它不是同屏 UI 建构。\n\n核验：约 78 秒原片，前 30 秒每 5 秒抽样；片头制作归因是发布方自述，未验证底层能力。\n\n热度：What Ships 12 月 21 日 X 快照约 947,387 次播放。",
+          "verification": "约 78 秒原片，前 30 秒每 5 秒抽样；片头制作归因是发布方自述，未验证底层能力。",
+          "limitations": "约 78 秒原片，前 30 秒每 5 秒抽样；片头制作归因是发布方自述，未验证底层能力。",
+          "heat": "What Ships 12 月 21 日 X 快照约 947,387 次播放。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/OpenAI/status/2135014448427565210"
+            },
+            {
+              "label": "影片及数据来源",
+              "url": "https://whatships.com/videos/openai-voyager-567210/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-promo-01647c19c7",
+          "date": "2026-12-22",
+          "title": "Mischief 2｜从提示词切进成片墙",
+          "author": "Alex Ksendzovsky",
+          "originalDateNote": "2026-12-21",
+          "module": "AI产品宣传",
+          "fullText": "约 15 秒手机输入条入镜，约 20 秒画面扩成多格成片墙，随后又以手机里单个高亮画面收拢。可借鉴一个意图→多个结果→选中一个的视觉组织。\n\n核验：约 31 秒原片每 5 秒抽样；是宣传片，不是实际生成过程录屏。\n\n热度：What Ships 12 月 21 日 X 快照约 119,104 次播放。",
+          "verification": "约 31 秒原片每 5 秒抽样；是宣传片，不是实际生成过程录屏。",
+          "limitations": "约 31 秒原片每 5 秒抽样；是宣传片，不是实际生成过程录屏。",
+          "heat": "What Ships 12 月 21 日 X 快照约 119,104 次播放。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/AlexKsendzovsky/status/2135015349015990499"
+            },
+            {
+              "label": "影片及数据来源",
+              "url": "https://whatships.com/videos/mischief-2-990499/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-making-89681970a9",
+          "date": "2026-12-22",
+          "title": "The Hit · 复古布鲁克林短片节选",
+          "author": "Sal Vanegas",
+          "originalDateNote": "2026-12-10",
+          "module": "AI制作动画",
+          "fullText": "作者写剧本和对白，用 Nano Banana Pro 和 Higgsfield Cinema Studio 固定焦段、角色参考表和道具，再用 Seedance 2.5 生成多机位；作者称先用 ElevenLabs 定声音，经 Melius 用于对白镜头，最后在 Resolve 剪辑调色。借鉴先锁摄影规则再生成角度。\n\n核验：原作者节选抽看 1/7/14/19 秒，桥到街头自行车、车内人物、砖墙旁人；未验证对嘴或整部影片。\n\n热度：Contra 页面 15 浏览、0 赞（12 月 22 日查阅，不代表全平台）。",
+          "verification": "原作者节选抽看 1/7/14/19 秒，桥到街头自行车、车内人物、砖墙旁人；未验证对嘴或整部影片。",
+          "limitations": "原作者节选抽看 1/7/14/19 秒，桥到街头自行车、车内人物、砖墙旁人；未验证对嘴或整部影片。",
+          "heat": "Contra 页面 15 浏览、0 赞（12 月 22 日查阅，不代表全平台）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/BqYMkYmW"
+            },
+            {
+              "label": "原片",
+              "url": "https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/em8zry1wlaunqtgg349m.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-making-d5f4b92309",
+          "date": "2026-12-22",
+          "title": "ALIEN · 先修关键帧再生成",
+          "author": "Natalia Trusova",
+          "originalDateNote": "2026-12-18",
+          "module": "AI制作动画",
+          "fullText": "无对白泥塑科幻。作者用 Figma Weave 组织 Nano Banana 3、GPT Image、Seedance 2.5 和 Kling；把不同铜圈眼、天线和黑鞋固定在角色表，身体可以换色。生成偏离时先蒙版修关键帧，再生成，而不是一直重抽。\n\n核验：前 36 秒抽帧见雪地泥球滚动、变成黑鞋角色，后两个人物镜头保留铜圈双眼；未核验后半片与声音。\n\n热度：Contra 页面 3 浏览、1 赞（12 月 22 日查阅，不代表全平台）。",
+          "verification": "前 36 秒抽帧见雪地泥球滚动、变成黑鞋角色，后两个人物镜头保留铜圈双眼；未核验后半片与声音。",
+          "limitations": "前 36 秒抽帧见雪地泥球滚动、变成黑鞋角色，后两个人物镜头保留铜圈双眼；未核验后半片与声音。",
+          "heat": "Contra 页面 3 浏览、1 赞（12 月 22 日查阅，不代表全平台）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/gNbAXbEN-alien-a-wordless-clay-film-made-in-figma-weave"
+            },
+            {
+              "label": "原片",
+              "url": "https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/z0loteygw6zseyvuqs72.mp4"
+            },
+            {
+              "label": "作者工作流",
+              "url": "https://www.figma.com/community/weave_workflow/357"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-making-d0e1e6de38",
+          "date": "2026-12-22",
+          "title": "A Little Off · 不规则的泥杯",
+          "author": "Juan Basser",
+          "originalDateNote": "2026-12-10",
+          "module": "AI制作动画",
+          "fullText": "作者称在 Figma Weave 分开做传送、压杯、烧制与摊位，每段拿上一镜的帧当参考，再剪在动作上。用具象工序拆开一次长变形，靠动作连续感掩护接缝。\n\n核验：前 36 秒抽帧见传送带、压出杯口、炉火、手拿泥杯；未试听备选配乐。\n\n热度：Contra 页面 10 浏览、0 赞（12 月 22 日查阅，不代表全平台）。",
+          "verification": "前 36 秒抽帧见传送带、压出杯口、炉火、手拿泥杯；未试听备选配乐。",
+          "limitations": "前 36 秒抽帧见传送带、压出杯口、炉火、手拿泥杯；未试听备选配乐。",
+          "heat": "Contra 页面 10 浏览、0 赞（12 月 22 日查阅，不代表全平台）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/UZPMre7Y-a-little-off-a-stop-motion-inspired-clay-cup-short"
+            },
+            {
+              "label": "原片",
+              "url": "https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/sbjjcsvajml7qdokkzdl.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-making-949253de02",
+          "date": "2026-12-22",
+          "title": "Made by Hand · 13 张参考表",
+          "author": "Maksym Alaybov",
+          "originalDateNote": "2026-12-09",
+          "module": "AI制作动画",
+          "fullText": "作者先做角色、表情、手、狗、道具和场景状态等 13 张母版，再用其披露的 Nano Banana 与 Kling 做静帧和运动；多个镜头以上段末帧起步，Weave 汇剪、Suno 配乐。可重点看特写用的「手和表情参考」，不只留完整角色图。\n\n核验：前 36 秒抽帧见蓝绿小星球、角色远近景及黄犬同框；没有逐镜测一致性。\n\n热度：Contra 页面 28 浏览、1 赞（12 月 22 日查阅，不代表全平台）。",
+          "verification": "前 36 秒抽帧见蓝绿小星球、角色远近景及黄犬同框；没有逐镜测一致性。",
+          "limitations": "前 36 秒抽帧见蓝绿小星球、角色远近景及黄犬同框；没有逐镜测一致性。",
+          "heat": "Contra 页面 28 浏览、1 赞（12 月 22 日查阅，不代表全平台）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/3PAYbQEE-made-by-hand-ai-clay-short-film-one-hero-in-every-shot"
+            },
+            {
+              "label": "原片",
+              "url": "https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/xcrvn0mmf2eg6mmt7wdc.mp4"
+            },
+            {
+              "label": "作者工作流",
+              "url": "https://www.figma.com/community/weave_workflow/332/made-by-hand-a-clay-short-film-with-one-consistent-character"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-making-1f40c46275",
+          "date": "2026-12-22",
+          "title": "Fingerprint · 从指纹钻进山城",
+          "author": "Xheni Trebicka",
+          "originalDateNote": "2026-12-12",
+          "module": "AI制作动画",
+          "fullText": "以指纹脊线接梯田，不切到无关风景。按作者说明，以九张 Nano Banana Pro 版次给八个 Kling 4.0 镜头做首尾帧，最后进 CapCut。借鉴同一中间帧兼做上一段尾与下一段头。\n\n核验：前 36 秒抽帧见手指按泥、推进到脊线、脊线转入绿褐山坡，未逐帧检查接缝。\n\n热度：Contra 页面 8 浏览、0 赞（12 月 22 日查阅，不代表全平台）。",
+          "verification": "前 36 秒抽帧见手指按泥、推进到脊线、脊线转入绿褐山坡，未逐帧检查接缝。",
+          "limitations": "前 36 秒抽帧见手指按泥、推进到脊线、脊线转入绿褐山坡，未逐帧检查接缝。",
+          "heat": "Contra 页面 8 浏览、0 赞（12 月 22 日查阅，不代表全平台）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/WEBLWE3k-fingerprint-ai-short-film-made-in-figma-weave"
+            },
+            {
+              "label": "原片",
+              "url": "https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/leweadooxg8gdyrnw4oa.mp4"
+            },
+            {
+              "label": "作者工作流",
+              "url": "https://app.weavy.ai/flow/skdLnJTPIR7TZ6c6w2aMGI"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "title": "12 月 21 日 UI 与动效设计精选",
