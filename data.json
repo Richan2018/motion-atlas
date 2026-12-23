@@ -1,6 +1,6 @@
 {
   "title": "UI 与动效设计精选",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "modules": [
     "UI设计",
     "UI动效",
@@ -10,6 +10,733 @@
   ],
   "archiveNote": "按原交付日期保存；原作发布日与热度观察日见各案例。历史收录保留当时数量，不用重复案例补足新配额。",
   "days": [
+    {
+      "date": "2026-12-23",
+      "title": "12 月 23 日 UI 与动效设计精选",
+      "fullText": "# 12 月 23 日 UI 与动效设计精选\n\n共 **32** 个案例。UI设计 5、UI动效 11、趣味交互 5、AI产品宣传 6、AI制作动画 5。\n\n先看 **Wireframes UI** 的 2.1–10.3 秒：同一张平板界面由灰色线框建立结构，白色底面、零件图标、蓝色选中样式依次完成；这是很贴近“先画 UI 轮廓，再长出样式”的旧作参考。再看 **Muse Network**，把图形连线的确认变成角色握手。本期同时补了一些有借鉴价值的历史动效，均标注日期。AI 制作栏目以创作者的公开工作流为主；Bilibili 原视频和封面无法完成核验，未以搜索截图替代。\n\n## UI设计（5）\n\n### Finteca · 金融产品双层界面\n\n[查看原作](https://www.framer.com/marketplace/templates/finteca/) · [作者预览](https://finteca.framer.website/) · Anatolii Dmitrienko · 2026-12-11（12-21 更新）\n\n黑底网站首屏右边叠放白色移动账户卡，左侧大号粗字用白灰对比明确层级，斜向多彩光带把两个界面视觉连在一起。可借鉴把不同屏幕的内容组合为同一视觉主画面。\n\n核验：作者 Framer 模板详情与原始封面已核对；有预览入口，未实测动画或金融功能。\n\n热度：12 月 23 日无公开可比较播放/点赞数。\n\n### Notty Studio · 高张力创意营销首页\n\n[查看原作](https://www.framer.com/marketplace/templates/notty-studio/) · [作者预览](https://notty.framer.ai/) · Shubham Patra · 2026-12-15\n\n黑底高反差衬线字铺满背景，主体界面使用橙色雕塑状视觉与低位超粗标题，白色导航条和橙色圆形按钮形成鲜明交互重点。可借鉴首屏只设一个高饱和主体，其余 UI 低色彩，保留可阅读信息。\n\n核验：作者 Framer 模板详情、发布日期和展示封面已核对；未实测动态。\n\n热度：12 月 23 日未见公开播放点赞数据。\n\n### Impasto · 空间感餐单首页\n\n[查看原作](https://www.framer.com/marketplace/templates/impasto/) · [作者预览](https://impasto-restaurant.framer.website/) · Tamer Pixels · 2026-11-14（12-10 更新）\n\n深黑背景、前景浮空披萨与散落食材形成清晰深度，左下大号衬线标题和右侧实体间留出空间。作者说明模板可为不同菜品设旋转、浮动或静止模式；可借鉴按内容类型选择不同运动。\n\n核验：作者列表及原始图已查看；运动能力为作者说明，未实测滚动或交互。\n\n热度：12 月 23 日页面未公开可比较热度。\n\n### Undertone · 声音可视化的 AI 会议入口\n\n[查看原作](https://www.framer.com/marketplace/templates/undertone/) · [作者预览](https://undertone.framer.website/) · Jitu Raut · 2026-11-25（11-28 更新）\n\n蓝黑到浅蓝的纵向光场，用成组胶囊状声波柱环绕网页、中央简洁字标及独立白色行动按钮，声音图形形成视觉语义而不挤占主文字。可借鉴语音助手用柱状轮廓和柔光表达状态。\n\n核验：作者模板原始封面已看，页面公开作者与日期；未测试会议记录功能或动态演示，不是真实生产产品。\n\n热度：12 月 23 日无可靠公开播放或点赞数。\n\n### Nostalgia Computer · CRT 复古桌面式作品集\n\n[查看原作](https://www.framer.com/marketplace/templates/nostalgia-computer/) · [作者预览](https://retro-pc.framer.website/) · Real Mehedi · 2026-11-08\n\n将网页表现为旧电脑显示器，深色屏幕内是琥珀色小图标、像素字体与任务栏，设备外壳和桌面环境构成真实材质的外层。作者把作品页面结构转为桌面窗口，可借鉴控制终端风格的层次，让界面与物理设备统一。\n\n核验：作者详情和原始展示封面已查看；窗口拖动最大化是作者描述、未做实测。\n\n热度：12 月 23 日无可靠播放和点赞数字。\n\n## UI动效（11）\n\n### Wireframes UI · 汽修平板从线框到成品\n\n[查看原作](https://dribbble.com/shots/18956448-Wireframes-UI-Animation-for-Workshop-Mechanic-App) · [作者原视频](https://cdn.dribbble.com/userupload/3234749/file/original-017e1c7f0f3d1afe1910946c82433e67.mp4) · Equal digital product design · 历史作品（准确发表日未核实）\n\n2.1秒浅灰线框先建立同一张车况界面；3.5秒白色表面出现但两排 Service Parts 仍是占位，7.5秒头像和通知先出现，8.9秒同位图标与零件分类逐个替换占位符，10.3秒黑色设备边框、蓝色选中卡片及扫描/购物按钮完成样式，11.6秒又回到线框。把界面生成拆为结构、表面、内容、视觉重点四层，并保留原始网格位置。\n\n核验：云浏览器实看15.95秒作者原片，2.09/3.53/7.48/8.85/10.25/11.56秒抽样；非真实AI生成、非运行中的汽修产品。\n\n热度：12月23日未见可靠公开热度数。\n\n### Coinedge · 数据面板逐级生成\n\n[查看原作](https://dribbble.com/shots/27578630-Modern-Crypto-Dashboard-Animation-Bitcoin-Ethereum-Web3-UI) · [原片](https://cdn.dribbble.com/userupload/48457135/file/7f4c3ad69de4092f5715e18635609297.mp4) · JK Mahbub · 2026-07-22（原片上传；旧作）\n\n先建立黑色独立卡片框和整体面板层级，再逐步填入金额、趋势曲线、彩色资产卡和交易条目。适合借鉴不同数据模块先容器后内容的节奏，不需要点线描边。\n\n核验：25.05秒原作者视频每3秒抽样，实际演示有先空后填，但不是AI生成实录。\n\n热度：约6k浏览/98赞（12月23日 Dribbble列表）\n\n### Zyp-go · 电动滑板车商品页\n\n[查看原作](https://dribbble.com/shots/26570559-Electric-Scooter-Store-One-Product-eCommerce-UI-Animation) · [原片](https://cdn.dribbble.com/userupload/45051236/file/7da57a2829b6348e817291570788bbca.mp4) · iDeated Lab · 2025-09-24（原片上传；旧作）\n\n从绿色品牌启动画面进入深色滑板车产品介绍；滑动时电池、灯光等性能拆成独立模块，车身在绿色高亮中显现，曲线贯穿后续价签与问答。适合借鉴实体商品信息与亮色材质反馈共用视觉语法。\n\n核验：27.136秒原片每3秒抽样；未操作真实网站。\n\n热度：约24.7k浏览/98赞（12月23日列表）\n\n### Quorum · AI Agentic Workflow\n\n[查看原作](https://dribbble.com/shots/27988632-Quorum-AI-Agentic-Workflow-Website-Animation) · [原片](https://cdn.dribbble.com/userupload/49982601/file/d63107dc7740c1e1d6a28b11b8ee2e35.mp4) · Odama · 2026-12-17（原片上传）\n\n玻璃质感的审批面板由起始空壳逐步显出信息，背景山景不动，再滚入独立审批状态。借鉴先明确容器，再给予处理结果和操作权。\n\n核验：原作37.5秒媒体每4秒抽样；概念站演示，不是真实 AI 推理。\n\n热度：12 月 23 日未核实公开量。\n\n### HMI Bike display · Gear shift\n\n[查看原作](https://dribbble.com/shots/25283978-HMI-Bike-display-UI-concept-animation-Rive-UX-hmi-motion-CG) · [原作视频](https://cdn.dribbble.com/userupload/17857967/file/original-2f936c632e18ed80c432fc4135b8cd96.mp4) · Benjamin Zehrfeldt · 2024-12-10（旧作）\n\n黑色物理仪表将中央白线档位数字和右缘紫红色转速刻度结合；空间层次清晰，适合参考仪表反馈的明确分区。\n\n核验：浏览器实际查看4.01秒动图播放，概念演示；未验证车端。\n\n热度：35,191浏览/86赞（12月23日 Dribbble）\n\n### Halo Voice · 磁带播放器交互\n\n[查看原作](https://dribbble.com/shots/27521540-Halo-Voice-UI-Animation-Product-Website) · [原片](https://cdn.dribbble.com/userupload/48248062/file/f33f37f352edd86449c589c7535fcc2e.mp4) · Alex Tkachev · 2026-07-02（原片上传，旧作）\n\n米白磁带播放器商品页由主视图进入灰色弱化的背景，中间纵向浮层呈现实物开关的细节、图文和规格，再回归主视图。借鉴局部说明面板的隔离与复位。\n\n核验：10秒原视频每2秒抽样，概念站非产品实测。\n\n热度：约5.1k浏览/16赞（12月23日列表）\n\n### Building Blocks · 方块循环 Loading\n\n[查看原作](https://dribbble.com/shots/24716692-Loader-Animation-Building-Blocks-Animated-UI-Elements) · [原片](https://cdn.dribbble.com/userupload/16166400/file/original-ee58189945f96c29b24f91c0950409d8.mp4) · SVGator / Iulia · 2024-08-20（原片上传，旧作）\n\n四枚彩色积木维持近似的整体堆叠范围，沿对角逐级错开，再回到紧凑堆叠。局部形态改变传达持续加载，适合借鉴限定区域循环，不是透明度呼吸。\n\n核验：18.10秒原片每2秒抽样；动画展示。\n\n热度：约21.5k浏览/34赞（12月23日列表）\n\n### Product Discovery Flow｜相似商品从玻璃层展开\n\n[查看原作](https://contra.com/p/rQAoXAZr-micro-interactions-and-product-discovery-flow) · [原片](https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/hryelxurpjwx4zgeymy6.mp4) · Omar Elkersh · 2026-11-20\n\n极白商品页保持 BAGGY-12 标题与衣模锚点，三张小图改变展示角度；Similar Products 抽屉从下方盖住背景时仅局部模糊，横向商品列再收束为一张 Buy Now 卡片，最后重新回到商品页。值得学的是抽屉和详情卡切换有视觉连续性，不把背景彻底抹去。\n\n核验：11.93秒原始MP4按八等分采样；概念演示，未在真实商城操作。\n\n热度：Contra 7浏览、1赞，2026-12-23查看。\n\n### 15 Seconds of Smooth UI｜画面收束到单张人物卡\n\n[查看原作](https://contra.com/p/qRNRYFLQ-15-seconds-of-smooth-ui) · [原片](https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/lvflvyyr7dsfist78mie.mp4) · Raheel Hanif · 2026-10-16（旧作）\n\n以斜向叠放的排版卡片进入深色 testimonials 页面，中央人物维持高亮，邻近人物卡片暗下来，下方保留方向控件；再切回亮色双按钮 CTA，强调布局和内容层次。值得借鉴的是中心焦点明暗与相邻内容保持位置连续，不只是通过飞入新页面强调层级。\n\n核验：14.49秒原始MP4按八等分采样；作品为UI动效设计剪辑，未运行交互原型。\n\n热度：Contra 4浏览、0赞，2026-12-23索引。\n\n### Eugene Tykva｜固定窗口里的项目切换\n\n[查看原作](https://eugenetkv.com/) · [作品收录页](https://tympanus.net/codrops/webzibition/) · Eugene Tykva · 2026-12（Codrops 近期收录，原发布日期未知）\n\n选中 VELMA 002、003、007 后，中央固定预览框切换对应作品。借鉴：轮廓不必随内容反复缩放，利用稳定的空间锚点保持多内容切换时的秩序。\n\n核验：12 月 22 日云端实际切换三个编号并看到中央内容响应；未测逐帧曲线；封面为 Codrops 对原站的截图。\n\n热度：12 月 23 日未核实公开播放或使用量。\n\n### Romain Vincens｜同一批作品在两种布局中重排\n\n[查看原作](https://www.romainvincens.com/) · Romain Vincens · 2026-12（Codrops 近期收录，原发布日期未知）\n\n选 Slider 时多张大图错层排列，切换 List 后卡片压成六行，切换控制从靠近底部移动到列表上方，始终保留作品名。借鉴：缩并布局时让控制跟随新容器，不让用户丢失切换入口。\n\n核验：12 月 23 日云端复测：Slider 下图像实际加载，点击 List 后观察到卡片组向列表重排、切换控制随之从屏幕约 y=792 移到 y=249；列表中六个名称不变，列表图像仍在加载，未量化曲线。封面为 Codrops 原站截图。\n\n热度：12 月 23 日未核实公开使用量。\n\n## 趣味交互（5）\n\n### Grackles at Dawn · 惊起鸟群\n\n[查看原作](https://codepen.io/editor/grauconejo13/pen/01a23d19-d274-7ba3-b0e8-bef2d4e271f0) · [直接互动](https://01a23d19-d274-7ba3-b0e8-bef2d4e271f0.codepen.dev/) · [CodePen 12月14日精选](https://codepen.io/spark) · Vanessa Victorino · 2026-12-14（CodePen Spark 收录，作品原始日期未核）\n\n剪影鸟群栖息于密集枝条；一触碰画面，附近的鸟率先展开双翼，形成局部轮廓变化而非全屏一起闪动。适合参考粒子从休止状态到局部扰动、继而扩散的节奏。\n\n核验：云端实测原作，点击树后观察到数只鸟从收拢剪影变成展开翅膀的飞行姿态；封面是原作品现场截图。\n\n热度：截至2026-12-23未见可靠公开播放量或点赞数。\n\n### Larry · 毛毡布偶舞台\n\n[查看原作](https://codepen.io/editor/mark_sottek/pen/01a24ce9-5ff1-719c-9b30-49c6b8a54c1b) · [直接体验](https://01a24ce9-5ff1-719c-9b30-49c6b8a54c1b.codepen.dev/) · [CodePen 12月14日精选](https://codepen.io/spark) · Mark Sottek · 2026-12-14（CodePen Spark 收录，原发布日未核）\n\n毛毡层叠纹理、袖口、帽子等部件共用舞台角色结构；打开后台衣橱时角色让出屏幕空间，选择服饰便现场更换。适合参考虚拟角色换装、可组合外观和编辑时的预览避让。\n\n核验：云端实测 Backstage 后点 Tourist，角色从红格子衫变为青色花衫、草帽、相机与卡其短裤；封面取自换装后的真实预览。未验证全部口型或音频。\n\n热度：截至2026-12-23未见可靠公开播放量或点赞数。\n\n### Nebari · 盆景形态工作台\n\n[查看原作](https://jccl.me/playground/days/2026-12-11-brllr9/index.html) · [创作者日历](https://jccl.me/playground/) · jccl.me / Daily Playground · 2026-12-11\n\n将盆景修剪、风吹倾斜与参数生成放入一张沉浸画布，修改树形时树盆稳定、树冠生长方向变化。可借鉴为图案生成或形态编辑中的固定基座与动态轮廓分工。\n\n核验：云端实测从 Moyogi 切到 Fukinagashi，树干从向上曲折变成右偏风吹造型，分枝计数 1710→2413、Spread 30°→24°；截图取自变形后。\n\n热度：截至2026-12-23未见可靠公开播放量或点赞数。\n\n### Massif · 地形侵蚀实验\n\n[查看原作](https://jccl.me/playground/days/2026-12-14-sbbir5/index.html) · [创作者日历](https://jccl.me/playground/) · jccl.me / Daily Playground · 2026-12-14\n\n山地以近似微缩模型的明暗、雪面和水面呈现，刷子、降雨与热侵蚀操作将调整直接映射到同一张高度图。借鉴点是保留地貌连续性，在固定画幅中变化纹理与结构；也可把相同策略用于随机形态生成。\n\n核验：打开原作观察到真实渲染山地图，点 Thermal pass 后显示 thermal weathering applied，底部 thermal 由 0→3；封面现场截图，未测十万滴长程模拟。\n\n热度：截至2026-12-23未见可靠公开播放量或点赞数。\n\n### Glyphsmith · 字形参数工作台\n\n[查看原作](https://jccl.me/playground/days/2026-12-01-q6mihs/index.html) · [创作者日历](https://jccl.me/playground/) · jccl.me / Daily Playground · 2026-12-01\n\n一个字形参数能改变整个字母表与多字号样张，而不需要移动各个文字块；样式切换后字重、尖角、宽度及字间距协同变化，适用于字形生成、设计规范实验和字体动效的输入控制。\n\n核验：云端实测 Grotesk→Fat，Weight 92u→172u，Width 1.00x→1.16x，83 个字形整页重绘；现场截图。TTF 导出未验证。\n\n热度：截至2026-12-23未见可靠公开播放量或点赞数。\n\n## AI产品宣传（6）\n\n### Muse Network｜把人与人的连接变成角色握手\n\n[查看原作](https://x.com/Muse/status/2135114649427116080) · [观看原片](https://whatships.com/videos/muse-network-116080/) · Muse · 2026-12-21（UTC）\n\n白至淡蓝渐变背景，多个圆形毛绒角色先建立关系图，两个角色拉近后出现蓝色确认连线；邀请名单里的蓝色确认点接续转场，最终用两个实体毛绒角色牵手做情绪化确认，再交给对话卡。很适合互联业务：连接先用图形表示，确认后再把情绪和界面反馈拆成两层。\n\n核验：原作者 31.38 秒竖屏 MP4，按十份取样核查；不是实际账号联动测试。\n\n热度：原 X 帖约 459,591 次浏览，WhatShips 2026-12-22 UTC 快照；不是本站视频播放量。\n\n### Wabi Android｜把屏幕上的穿搭拆成购物卡片\n\n[查看原作](https://x.com/wabi/status/2135114905674285428) · [观看原片](https://whatships.com/videos/wabi-android-assistant-904028/) · [产品官网](https://wabi.ai/) · wabi · 2026-12-21（UTC）\n\n手机中的全身穿搭照片不动，旁边从语音输入接到多个单品缩略卡，购物清单随后放大到可确认的价格与购买按钮。保持原始视觉参考固定，再把 AI 识别出的结构和结果显示在它旁边，方便用户自己回查。\n\n核验：28.73 秒原作者宣传 MP4，按十份取样；未实际购物或验证 Android 助手响应。\n\n热度：原 X 帖约 4,222 次浏览，WhatShips 2026-12-22 UTC 快照；不是本站视频播放量。\n\n### FLUX Video Upscaler V2｜用移动对照窗口示范画质\n\n[查看原作](https://x.com/bfl_ai/status/2135413255208136801) · [观看原片](https://whatships.com/videos/flux-video-upscaler-v2-206801/) · Black Forest Labs · 2026-12-22（UTC）\n\n蝴蝶群上的巨幅 V2 字标打开节奏；随后飞行的彩色鹦鹉身上有框选对照，约15秒用一条竖线划分同一帧漫画里的 SIGN UP TODAY 字样，约21秒猎豹跃出水面。借鉴：保持主体及镜头一致，分区改变具体可辨认的细节，比单独展示更清晰的样片更容易相信。\n\n核验：原作者 MP4 长 30 秒，抽查 3/9/15/21 秒；未调用模型或复现实测。\n\n热度：原 X 帖约 16,376 次浏览，WhatShips 2026-12-22 UTC 快照；不是本站视频播放量。\n\n### Genrok UGC 2.0｜一组决策节点收束到商品广告\n\n[查看原作](https://x.com/AvivAzriel1/status/2134757637053116765) · [观看原片](https://whatships.com/videos/genrok-ugc-2-116765/) · Aviv Azriel · 2026-12-20（UTC）\n\n中央蓝黄圆形节点连接 casting、script、hook、light、voice 等卡片；接着 4x、40%、87 三张不同视觉指标卡，后半段配对商品白底小图与竖屏真人广告。重点借鉴“一个输入参考→决定节点→多维输出”，同时保留商品原图作为判断锚点。\n\n核验：118.50 秒原作者 MP4，抽查约 11.85/35.55/59.25/82.95 秒。指标为影片品牌声称，未独立验证。\n\n热度：原 X 帖约 1,210,380 次浏览，WhatShips 2026-12-22 UTC 快照；不是本站视频播放量。\n\n### Luma Build｜从草坪上的电脑走向实体化创意\n\n[查看原作](https://x.com/LumaLabsAI/status/2135045801143615608) · [观看原片](https://whatships.com/videos/luma-build-615608/) · Luma · 2026-12-21（UTC）\n\n在斜阳草坪用真实人物和笔记本引出创作；镜头拉远，电脑生成的工具意象用彩色、立体物体融进同一块真实草坪，约15.5秒可见操作者身旁形成白色立体堆叠及橙色造型。借鉴：不只让 UI 输出浮在屏幕内，而把创作者和生成产物放在同一空间讲关系。\n\n核验：31.04 秒原作者 MP4，抽查约3.10/9.31/15.52/21.73秒，属于概念宣传片，不能证明实际工具无缝生成。\n\n热度：原 X 帖约 1,629,003 次浏览，WhatShips 2026-12-22 UTC 快照；不是本站视频播放量。\n\n### Synara Infinity｜从无限符号到同一张任务画布\n\n[查看原作](https://x.com/emanueledpt/status/2135418190905946368) · [看原片](https://whatships.com/videos/synara-infinity-946368/) · Emanuele Di Pietro · 2026-12-22（UTC）\n\n开场用数十张白色矩形卡片摆出无限符号；紧接着界面内从几个对话卡片缩小，露出整面任务墙，选中一张就放大回原位，回复后仍可看见其他会话。借鉴同一张画布在全局总览和局部操作之间保持空间位置关系。\n\n核验：原作者约31秒MP4，按十等分取样；未实际使用产品或验证多人状态。\n\n热度：X约3543浏览，WhatShips 2026-12-22 UTC快照。\n\n## AI制作动画（5）\n\n### Company — 47镜头的生成式科幻短片\n\n[查看原作](https://contra.com/p/YoLgNEkL-company-or-sci-fi-short) · [4K原片](https://www.youtube.com/watch?v=bvJu_BkrSRs) · [公开生成工作流（作者链接）](https://higgsfield.ai/@nategio/projects/@id__e59f46b0-8f9e-490f-9e75-9900356b9803) · Nate Giordano · 2026-12-18\n\n作者用6天、47个镜头完成89秒短片。先画洗衣房平面图、搭四面墙、定道具和四角机位，再锁定逐镜静帧，以首尾帧驱动生成视频；Figma管理分镜，Photoshop修图，Premiere音效，Topaz升至4K，Suno与Claude辅助音乐。作者披露2088次生成、277张手绘输入，以Seedream 5.5为主；值得借鉴把AI场景当真实布景管理，而非逐镜临时猜测。\n\n核验：作者原文及原MP4实抽2/8/16秒：夜间洗衣房、绿光划破峡谷、内部同一排薄荷色洗衣机；实际视频89.46秒。非全片逐帧核验，作者统计未独立审计。\n\n热度：Contra 2浏览/0赞（12月23日索引）；另有YouTube原片，播放量未核实。\n\n### For Butter or Worse — 从一块黏土到角色形变\n\n[查看原作](https://contra.com/p/BPQQgEvr-for-butter-or-worse-an-ai-generated-surreal-marriage-short) · [原片](https://media.contra.com/video/upload/fl_progressive/q_auto:best,w_1300/y7mzwgmbhkwg9tpsgkhi.mp4) · sakshi ranglani · 2026-12-12\n\n从同一块泥土诞生两只高地牛。作者以Figma Weave按场景分模块，Ideogram及ChatGPT Edit制作角色参考，HappyWAN生成表演与形变，Gemini TTS统一角色声线，CassetteAI做环境音，Lyria做音乐，人工调整节奏、表情、变形与声音层级。可复用方法是将形变本身当叙事语言，而非独立特效。\n\n核验：原片实抽2/8/16秒，原始相连红泥块变成两只雕塑小牛，随后成为带长毛的牛；原视频116.18秒，未逐镜核验。\n\n热度：Contra 3浏览/0赞（12月23日索引）。\n\n### Form, then assembly — 可编辑3D台灯拆装研究\n\n[查看原作](https://contra.com/p/cNbmWvsB-form-then-assembly-an-original-desk-light-study) · [原生渲染影片](https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/klmdsfiurrxul7ie9udr.mp4) · Hollowreed Studio · 2026-12-02\n\n12秒原生Blender动画，将虚构台灯拆成四个组件组并合拢。先建立整体剪影，再按顺序移开灯罩、扩散片和支撑杆；旁边说明卡随着活动组件切换。作者称原创AI辅助，保留组件、材质、灯光、文字和动画的Blender场景，AI具体模型未公开。可借鉴将拆装过程与逐组件说明绑定，交付可编辑工程而不是只有AI视频。\n\n核验：原MP4 12秒，抽查0–12秒每4秒：青瓷色台灯从完整到组件分离再回归，文字区固定；未下载或验证Blender源文件。\n\n热度：Contra 2浏览/0赞（12月23日索引）。\n\n### Lombard 888 — 大理石微缩世界动态数据品牌片\n\n[查看原作](https://contra.com/p/cgNLMsZ2-lombard-888-10-years-of-growth-or-animated-brand-film) · [原片](https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/hjh2zdmskqktnx9akoje.mp4) · Igor Bochkarev · 2026-12-02\n\n为金融集团制作的委托品牌动画，作者称使用Higgsfield资产及Seedance 2.5，负责概念、资产生成、动画和剪辑。以白色大理石、金色浮雕、微缩建筑和动态数字表现企业历史；无需完整3D建模流程。借鉴点：让视觉材质、空间运动和数据图层共用一种视觉语言，不按幻灯片逐页切换。\n\n核验：原60.01秒MP4抽查2/8/16秒：微缩门店、金色发光地图及129数字、金环出现。未声称全过程是一镜到底，原作公司数据未独立核实。\n\n热度：Contra 7浏览/0赞（12月23日索引）。\n\n### Christmas Mode: Overload — 未来城市圣诞无对白短片\n\n[查看原作](https://contra.com/p/XUF3NOLl-christmas-mode-overload-a-futuristic-animated-short) · [作者YouTube Shorts](https://youtube.com/shorts/iqRgYWIa7G8) · [作者Instagram](https://www.instagram.com/reel/DgXQxpiAaVt/) · Doreen Valencia · 2026-11-30\n\n作者用11份主参考图、六格分镜和详细的镜头走位控制原创卡通人物及智慧城市环境；通过CapCut Video Studio的Seedance 2.5制作30秒主要段落并升级到4K，再增加10秒结尾，最终人工在CapCut拼接并配置配乐和音效。适合借鉴在长片之前用角色和环境参考限制视觉变化，将冲突、场景及结尾拆分。\n\n核验：作者原文称40秒9:16 4K成片；原MP4抽查2/8秒，鞋底下的发光圆环、蓝色夜空中的彩灯建筑和水面倒影；没有逐帧核验全部剧情。\n\n热度：Contra 32浏览/0赞（12月23日索引）；其他平台热度未查。\n\n## 延伸阅读（不计入案例）\n\n### Motion Tokens：把动效曲线变成团队共享参数\n\nMaxime Breynat · 更新于 2026-12-18 · [原文](https://www.maximebreynat.com/blog/motion-tokens-design-system) · [Figma 官方变量说明](https://help.figma.com/hc/en-us/articles/14506821864087) · [DTCG 格式规范](https://www.designtokens.org/tr/2025.10/format/)\n\n文章把动效参数分成三层：基础值（具体毫秒数、曲线）、系统语义（进入、退出、反馈）、具体组件（完整过渡）。这样设计师改一次系统级参数，使用同一引用的组件就能同步。作者指出 Figma 的 Timing 在界面上用毫秒而插件 API 用秒；DTCG 2025.10 格式有 duration、cubicBezier、transition，但没有通用物理弹簧类型，不能把弹簧强塞进四点贝塞尔就当作等效。\n\n借鉴：动效工作台可用统一命名和带单位的参数表，把原生弹簧与固定时间的贝塞尔分别保存。两段曲线还需保留各自时间、分段进度及衔接速度，不能只写两组控制点。后者是本次设计推导，不是文章验证结论。\n\n核验：已读作者原文和格式报告（社区组报告，不是 W3C 正式标准）；Figma 变量/插件的同步行为未在实际工程验证。\n\n### 等待感研究：动起来有用，但不等于越花哨越好\n\nBin Wang、Kai Si、Hussain Ali、Jiao Feng · 2025-11-03（旧文研究）· [论文原文](https://www.mdpi.com/0718-1876/20/4/306)\n\n四组线上实验检验网站等待感。第一组 198 人分别看 15 秒同构画面，唯一改变是圆环静止或以 120°/秒旋转。动态组的 7 点等待感评分均值 3.12，静态组 4.02（越低越不觉得漫长）。第三组 400 人中，低任务投入时两种动画差异更明显，高投入时差异缩小。启示是动效可转移对时间的注意，但用户越关注任务结果，装饰性动画的边际帮助可能越小。\n\n借鉴：AI 卡片 Loading 可以先保留真实处理状态，再对比静态卡片、柔和不规则呼吸两个版本，同样等待时长下记录用户主观体验和结果可见性。别用一个漂亮循环假装实际生成百分比。\n\n核验：已读实验方法和结果；研究使用桌面网页、美国便利样本，主观量表不是秒数，不能直接外推至车机或声称真实处理更快。\n",
+      "cases": [
+        {
+          "id": "2026-12-23-design-697d8d8d17",
+          "date": "2026-12-23",
+          "title": "Finteca · 金融产品双层界面",
+          "author": "Anatolii Dmitrienko",
+          "originalDateNote": "2026-12-11（12-21 更新）",
+          "module": "UI设计",
+          "fullText": "黑底网站首屏右边叠放白色移动账户卡，左侧大号粗字用白灰对比明确层级，斜向多彩光带把两个界面视觉连在一起。可借鉴把不同屏幕的内容组合为同一视觉主画面。\n\n核验：作者 Framer 模板详情与原始封面已核对；有预览入口，未实测动画或金融功能。\n\n热度：12 月 23 日无公开可比较播放/点赞数。",
+          "verification": "作者 Framer 模板详情与原始封面已核对；有预览入口，未实测动画或金融功能。",
+          "limitations": "作者 Framer 模板详情与原始封面已核对；有预览入口，未实测动画或金融功能。",
+          "heat": "12 月 23 日无公开可比较播放/点赞数。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/templates/finteca/"
+            },
+            {
+              "label": "作者预览",
+              "url": "https://finteca.framer.website/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-design-e0d49927dd",
+          "date": "2026-12-23",
+          "title": "Notty Studio · 高张力创意营销首页",
+          "author": "Shubham Patra",
+          "originalDateNote": "2026-12-15",
+          "module": "UI设计",
+          "fullText": "黑底高反差衬线字铺满背景，主体界面使用橙色雕塑状视觉与低位超粗标题，白色导航条和橙色圆形按钮形成鲜明交互重点。可借鉴首屏只设一个高饱和主体，其余 UI 低色彩，保留可阅读信息。\n\n核验：作者 Framer 模板详情、发布日期和展示封面已核对；未实测动态。\n\n热度：12 月 23 日未见公开播放点赞数据。",
+          "verification": "作者 Framer 模板详情、发布日期和展示封面已核对；未实测动态。",
+          "limitations": "作者 Framer 模板详情、发布日期和展示封面已核对；未实测动态。",
+          "heat": "12 月 23 日未见公开播放点赞数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/templates/notty-studio/"
+            },
+            {
+              "label": "作者预览",
+              "url": "https://notty.framer.ai/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-design-ce44487a9e",
+          "date": "2026-12-23",
+          "title": "Impasto · 空间感餐单首页",
+          "author": "Tamer Pixels",
+          "originalDateNote": "2026-11-14（12-10 更新）",
+          "module": "UI设计",
+          "fullText": "深黑背景、前景浮空披萨与散落食材形成清晰深度，左下大号衬线标题和右侧实体间留出空间。作者说明模板可为不同菜品设旋转、浮动或静止模式；可借鉴按内容类型选择不同运动。\n\n核验：作者列表及原始图已查看；运动能力为作者说明，未实测滚动或交互。\n\n热度：12 月 23 日页面未公开可比较热度。",
+          "verification": "作者列表及原始图已查看；运动能力为作者说明，未实测滚动或交互。",
+          "limitations": "作者列表及原始图已查看；运动能力为作者说明，未实测滚动或交互。",
+          "heat": "12 月 23 日页面未公开可比较热度。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/templates/impasto/"
+            },
+            {
+              "label": "作者预览",
+              "url": "https://impasto-restaurant.framer.website/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-design-9db06ac781",
+          "date": "2026-12-23",
+          "title": "Undertone · 声音可视化的 AI 会议入口",
+          "author": "Jitu Raut",
+          "originalDateNote": "2026-11-25（11-28 更新）",
+          "module": "UI设计",
+          "fullText": "蓝黑到浅蓝的纵向光场，用成组胶囊状声波柱环绕网页、中央简洁字标及独立白色行动按钮，声音图形形成视觉语义而不挤占主文字。可借鉴语音助手用柱状轮廓和柔光表达状态。\n\n核验：作者模板原始封面已看，页面公开作者与日期；未测试会议记录功能或动态演示，不是真实生产产品。\n\n热度：12 月 23 日无可靠公开播放或点赞数。",
+          "verification": "作者模板原始封面已看，页面公开作者与日期；未测试会议记录功能或动态演示，不是真实生产产品。",
+          "limitations": "作者模板原始封面已看，页面公开作者与日期；未测试会议记录功能或动态演示，不是真实生产产品。",
+          "heat": "12 月 23 日无可靠公开播放或点赞数。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/templates/undertone/"
+            },
+            {
+              "label": "作者预览",
+              "url": "https://undertone.framer.website/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-design-a8fa7fdd7d",
+          "date": "2026-12-23",
+          "title": "Nostalgia Computer · CRT 复古桌面式作品集",
+          "author": "Real Mehedi",
+          "originalDateNote": "2026-11-08",
+          "module": "UI设计",
+          "fullText": "将网页表现为旧电脑显示器，深色屏幕内是琥珀色小图标、像素字体与任务栏，设备外壳和桌面环境构成真实材质的外层。作者把作品页面结构转为桌面窗口，可借鉴控制终端风格的层次，让界面与物理设备统一。\n\n核验：作者详情和原始展示封面已查看；窗口拖动最大化是作者描述、未做实测。\n\n热度：12 月 23 日无可靠播放和点赞数字。",
+          "verification": "作者详情和原始展示封面已查看；窗口拖动最大化是作者描述、未做实测。",
+          "limitations": "作者详情和原始展示封面已查看；窗口拖动最大化是作者描述、未做实测。",
+          "heat": "12 月 23 日无可靠播放和点赞数字。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/templates/nostalgia-computer/"
+            },
+            {
+              "label": "作者预览",
+              "url": "https://retro-pc.framer.website/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-motion-e62ce9326e",
+          "date": "2026-12-23",
+          "title": "Wireframes UI · 汽修平板从线框到成品",
+          "author": "Equal digital product design",
+          "originalDateNote": "历史作品（准确发表日未核实）",
+          "module": "UI动效",
+          "fullText": "2.1秒浅灰线框先建立同一张车况界面；3.5秒白色表面出现但两排 Service Parts 仍是占位，7.5秒头像和通知先出现，8.9秒同位图标与零件分类逐个替换占位符，10.3秒黑色设备边框、蓝色选中卡片及扫描/购物按钮完成样式，11.6秒又回到线框。把界面生成拆为结构、表面、内容、视觉重点四层，并保留原始网格位置。\n\n核验：云浏览器实看15.95秒作者原片，2.09/3.53/7.48/8.85/10.25/11.56秒抽样；非真实AI生成、非运行中的汽修产品。\n\n热度：12月23日未见可靠公开热度数。",
+          "verification": "云浏览器实看15.95秒作者原片，2.09/3.53/7.48/8.85/10.25/11.56秒抽样；非真实AI生成、非运行中的汽修产品。",
+          "limitations": "云浏览器实看15.95秒作者原片，2.09/3.53/7.48/8.85/10.25/11.56秒抽样；非真实AI生成、非运行中的汽修产品。",
+          "heat": "12月23日未见可靠公开热度数。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/18956448-Wireframes-UI-Animation-for-Workshop-Mechanic-App"
+            },
+            {
+              "label": "作者原视频",
+              "url": "https://cdn.dribbble.com/userupload/3234749/file/original-017e1c7f0f3d1afe1910946c82433e67.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-motion-c738cac01c",
+          "date": "2026-12-23",
+          "title": "Coinedge · 数据面板逐级生成",
+          "author": "JK Mahbub",
+          "originalDateNote": "2026-07-22（原片上传；旧作）",
+          "module": "UI动效",
+          "fullText": "先建立黑色独立卡片框和整体面板层级，再逐步填入金额、趋势曲线、彩色资产卡和交易条目。适合借鉴不同数据模块先容器后内容的节奏，不需要点线描边。\n\n核验：25.05秒原作者视频每3秒抽样，实际演示有先空后填，但不是AI生成实录。\n\n热度：约6k浏览/98赞（12月23日 Dribbble列表）",
+          "verification": "25.05秒原作者视频每3秒抽样，实际演示有先空后填，但不是AI生成实录。",
+          "limitations": "25.05秒原作者视频每3秒抽样，实际演示有先空后填，但不是AI生成实录。",
+          "heat": "约6k浏览/98赞（12月23日 Dribbble列表）",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27578630-Modern-Crypto-Dashboard-Animation-Bitcoin-Ethereum-Web3-UI"
+            },
+            {
+              "label": "原片",
+              "url": "https://cdn.dribbble.com/userupload/48457135/file/7f4c3ad69de4092f5715e18635609297.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-motion-12fc8bfea6",
+          "date": "2026-12-23",
+          "title": "Zyp-go · 电动滑板车商品页",
+          "author": "iDeated Lab",
+          "originalDateNote": "2025-09-24（原片上传；旧作）",
+          "module": "UI动效",
+          "fullText": "从绿色品牌启动画面进入深色滑板车产品介绍；滑动时电池、灯光等性能拆成独立模块，车身在绿色高亮中显现，曲线贯穿后续价签与问答。适合借鉴实体商品信息与亮色材质反馈共用视觉语法。\n\n核验：27.136秒原片每3秒抽样；未操作真实网站。\n\n热度：约24.7k浏览/98赞（12月23日列表）",
+          "verification": "27.136秒原片每3秒抽样；未操作真实网站。",
+          "limitations": "27.136秒原片每3秒抽样；未操作真实网站。",
+          "heat": "约24.7k浏览/98赞（12月23日列表）",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/26570559-Electric-Scooter-Store-One-Product-eCommerce-UI-Animation"
+            },
+            {
+              "label": "原片",
+              "url": "https://cdn.dribbble.com/userupload/45051236/file/7da57a2829b6348e817291570788bbca.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-motion-10d92018ae",
+          "date": "2026-12-23",
+          "title": "Quorum · AI Agentic Workflow",
+          "author": "Odama",
+          "originalDateNote": "2026-12-17（原片上传）",
+          "module": "UI动效",
+          "fullText": "玻璃质感的审批面板由起始空壳逐步显出信息，背景山景不动，再滚入独立审批状态。借鉴先明确容器，再给予处理结果和操作权。\n\n核验：原作37.5秒媒体每4秒抽样；概念站演示，不是真实 AI 推理。\n\n热度：12 月 23 日未核实公开量。",
+          "verification": "原作37.5秒媒体每4秒抽样；概念站演示，不是真实 AI 推理。",
+          "limitations": "原作37.5秒媒体每4秒抽样；概念站演示，不是真实 AI 推理。",
+          "heat": "12 月 23 日未核实公开量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27988632-Quorum-AI-Agentic-Workflow-Website-Animation"
+            },
+            {
+              "label": "原片",
+              "url": "https://cdn.dribbble.com/userupload/49982601/file/d63107dc7740c1e1d6a28b11b8ee2e35.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-motion-86d93c8c0d",
+          "date": "2026-12-23",
+          "title": "HMI Bike display · Gear shift",
+          "author": "Benjamin Zehrfeldt",
+          "originalDateNote": "2024-12-10（旧作）",
+          "module": "UI动效",
+          "fullText": "黑色物理仪表将中央白线档位数字和右缘紫红色转速刻度结合；空间层次清晰，适合参考仪表反馈的明确分区。\n\n核验：浏览器实际查看4.01秒动图播放，概念演示；未验证车端。\n\n热度：35,191浏览/86赞（12月23日 Dribbble）",
+          "verification": "浏览器实际查看4.01秒动图播放，概念演示；未验证车端。",
+          "limitations": "浏览器实际查看4.01秒动图播放，概念演示；未验证车端。",
+          "heat": "35,191浏览/86赞（12月23日 Dribbble）",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/25283978-HMI-Bike-display-UI-concept-animation-Rive-UX-hmi-motion-CG"
+            },
+            {
+              "label": "原作视频",
+              "url": "https://cdn.dribbble.com/userupload/17857967/file/original-2f936c632e18ed80c432fc4135b8cd96.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-motion-ff943f882c",
+          "date": "2026-12-23",
+          "title": "Halo Voice · 磁带播放器交互",
+          "author": "Alex Tkachev",
+          "originalDateNote": "2026-07-02（原片上传，旧作）",
+          "module": "UI动效",
+          "fullText": "米白磁带播放器商品页由主视图进入灰色弱化的背景，中间纵向浮层呈现实物开关的细节、图文和规格，再回归主视图。借鉴局部说明面板的隔离与复位。\n\n核验：10秒原视频每2秒抽样，概念站非产品实测。\n\n热度：约5.1k浏览/16赞（12月23日列表）",
+          "verification": "10秒原视频每2秒抽样，概念站非产品实测。",
+          "limitations": "10秒原视频每2秒抽样，概念站非产品实测。",
+          "heat": "约5.1k浏览/16赞（12月23日列表）",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27521540-Halo-Voice-UI-Animation-Product-Website"
+            },
+            {
+              "label": "原片",
+              "url": "https://cdn.dribbble.com/userupload/48248062/file/f33f37f352edd86449c589c7535fcc2e.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-motion-ab64f0a1a9",
+          "date": "2026-12-23",
+          "title": "Building Blocks · 方块循环 Loading",
+          "author": "SVGator / Iulia",
+          "originalDateNote": "2024-08-20（原片上传，旧作）",
+          "module": "UI动效",
+          "fullText": "四枚彩色积木维持近似的整体堆叠范围，沿对角逐级错开，再回到紧凑堆叠。局部形态改变传达持续加载，适合借鉴限定区域循环，不是透明度呼吸。\n\n核验：18.10秒原片每2秒抽样；动画展示。\n\n热度：约21.5k浏览/34赞（12月23日列表）",
+          "verification": "18.10秒原片每2秒抽样；动画展示。",
+          "limitations": "18.10秒原片每2秒抽样；动画展示。",
+          "heat": "约21.5k浏览/34赞（12月23日列表）",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/24716692-Loader-Animation-Building-Blocks-Animated-UI-Elements"
+            },
+            {
+              "label": "原片",
+              "url": "https://cdn.dribbble.com/userupload/16166400/file/original-ee58189945f96c29b24f91c0950409d8.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-motion-25d95da669",
+          "date": "2026-12-23",
+          "title": "Product Discovery Flow｜相似商品从玻璃层展开",
+          "author": "Omar Elkersh",
+          "originalDateNote": "2026-11-20",
+          "module": "UI动效",
+          "fullText": "极白商品页保持 BAGGY-12 标题与衣模锚点，三张小图改变展示角度；Similar Products 抽屉从下方盖住背景时仅局部模糊，横向商品列再收束为一张 Buy Now 卡片，最后重新回到商品页。值得学的是抽屉和详情卡切换有视觉连续性，不把背景彻底抹去。\n\n核验：11.93秒原始MP4按八等分采样；概念演示，未在真实商城操作。\n\n热度：Contra 7浏览、1赞，2026-12-23查看。",
+          "verification": "11.93秒原始MP4按八等分采样；概念演示，未在真实商城操作。",
+          "limitations": "11.93秒原始MP4按八等分采样；概念演示，未在真实商城操作。",
+          "heat": "Contra 7浏览、1赞，2026-12-23查看。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/rQAoXAZr-micro-interactions-and-product-discovery-flow"
+            },
+            {
+              "label": "原片",
+              "url": "https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/hryelxurpjwx4zgeymy6.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-motion-d52dab766c",
+          "date": "2026-12-23",
+          "title": "15 Seconds of Smooth UI｜画面收束到单张人物卡",
+          "author": "Raheel Hanif",
+          "originalDateNote": "2026-10-16（旧作）",
+          "module": "UI动效",
+          "fullText": "以斜向叠放的排版卡片进入深色 testimonials 页面，中央人物维持高亮，邻近人物卡片暗下来，下方保留方向控件；再切回亮色双按钮 CTA，强调布局和内容层次。值得借鉴的是中心焦点明暗与相邻内容保持位置连续，不只是通过飞入新页面强调层级。\n\n核验：14.49秒原始MP4按八等分采样；作品为UI动效设计剪辑，未运行交互原型。\n\n热度：Contra 4浏览、0赞，2026-12-23索引。",
+          "verification": "14.49秒原始MP4按八等分采样；作品为UI动效设计剪辑，未运行交互原型。",
+          "limitations": "14.49秒原始MP4按八等分采样；作品为UI动效设计剪辑，未运行交互原型。",
+          "heat": "Contra 4浏览、0赞，2026-12-23索引。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/qRNRYFLQ-15-seconds-of-smooth-ui"
+            },
+            {
+              "label": "原片",
+              "url": "https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/lvflvyyr7dsfist78mie.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-motion-9033d7c791",
+          "date": "2026-12-23",
+          "title": "Eugene Tykva｜固定窗口里的项目切换",
+          "author": "Eugene Tykva",
+          "originalDateNote": "2026-12（Codrops 近期收录，原发布日期未知）",
+          "module": "UI动效",
+          "fullText": "选中 VELMA 002、003、007 后，中央固定预览框切换对应作品。借鉴：轮廓不必随内容反复缩放，利用稳定的空间锚点保持多内容切换时的秩序。\n\n核验：12 月 22 日云端实际切换三个编号并看到中央内容响应；未测逐帧曲线；封面为 Codrops 对原站的截图。\n\n热度：12 月 23 日未核实公开播放或使用量。",
+          "verification": "12 月 22 日云端实际切换三个编号并看到中央内容响应；未测逐帧曲线；封面为 Codrops 对原站的截图。",
+          "limitations": "12 月 22 日云端实际切换三个编号并看到中央内容响应；未测逐帧曲线；封面为 Codrops 对原站的截图。",
+          "heat": "12 月 23 日未核实公开播放或使用量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://eugenetkv.com/"
+            },
+            {
+              "label": "作品收录页",
+              "url": "https://tympanus.net/codrops/webzibition/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-motion-6c0a02b01e",
+          "date": "2026-12-23",
+          "title": "Romain Vincens｜同一批作品在两种布局中重排",
+          "author": "Romain Vincens",
+          "originalDateNote": "2026-12（Codrops 近期收录，原发布日期未知）",
+          "module": "UI动效",
+          "fullText": "选 Slider 时多张大图错层排列，切换 List 后卡片压成六行，切换控制从靠近底部移动到列表上方，始终保留作品名。借鉴：缩并布局时让控制跟随新容器，不让用户丢失切换入口。\n\n核验：12 月 23 日云端复测：Slider 下图像实际加载，点击 List 后观察到卡片组向列表重排、切换控制随之从屏幕约 y=792 移到 y=249；列表中六个名称不变，列表图像仍在加载，未量化曲线。封面为 Codrops 原站截图。\n\n热度：12 月 23 日未核实公开使用量。",
+          "verification": "12 月 23 日云端复测：Slider 下图像实际加载，点击 List 后观察到卡片组向列表重排、切换控制随之从屏幕约 y=792 移到 y=249；列表中六个名称不变，列表图像仍在加载，未量化曲线。封面为 Codrops 原站截图。",
+          "limitations": "12 月 23 日云端复测：Slider 下图像实际加载，点击 List 后观察到卡片组向列表重排、切换控制随之从屏幕约 y=792 移到 y=249；列表中六个名称不变，列表图像仍在加载，未量化曲线。封面为 Codrops 原站截图。",
+          "heat": "12 月 23 日未核实公开使用量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.romainvincens.com/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-play-facf88f999",
+          "date": "2026-12-23",
+          "title": "Grackles at Dawn · 惊起鸟群",
+          "author": "Vanessa Victorino",
+          "originalDateNote": "2026-12-14（CodePen Spark 收录，作品原始日期未核）",
+          "module": "趣味交互",
+          "fullText": "剪影鸟群栖息于密集枝条；一触碰画面，附近的鸟率先展开双翼，形成局部轮廓变化而非全屏一起闪动。适合参考粒子从休止状态到局部扰动、继而扩散的节奏。\n\n核验：云端实测原作，点击树后观察到数只鸟从收拢剪影变成展开翅膀的飞行姿态；封面是原作品现场截图。\n\n热度：截至2026-12-23未见可靠公开播放量或点赞数。",
+          "verification": "云端实测原作，点击树后观察到数只鸟从收拢剪影变成展开翅膀的飞行姿态；封面是原作品现场截图。",
+          "limitations": "云端实测原作，点击树后观察到数只鸟从收拢剪影变成展开翅膀的飞行姿态；封面是原作品现场截图。",
+          "heat": "截至2026-12-23未见可靠公开播放量或点赞数。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://codepen.io/editor/grauconejo13/pen/01a23d19-d274-7ba3-b0e8-bef2d4e271f0"
+            },
+            {
+              "label": "直接互动",
+              "url": "https://01a23d19-d274-7ba3-b0e8-bef2d4e271f0.codepen.dev/"
+            },
+            {
+              "label": "CodePen 12月14日精选",
+              "url": "https://codepen.io/spark"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-play-c98e994a3f",
+          "date": "2026-12-23",
+          "title": "Larry · 毛毡布偶舞台",
+          "author": "Mark Sottek",
+          "originalDateNote": "2026-12-14（CodePen Spark 收录，原发布日未核）",
+          "module": "趣味交互",
+          "fullText": "毛毡层叠纹理、袖口、帽子等部件共用舞台角色结构；打开后台衣橱时角色让出屏幕空间，选择服饰便现场更换。适合参考虚拟角色换装、可组合外观和编辑时的预览避让。\n\n核验：云端实测 Backstage 后点 Tourist，角色从红格子衫变为青色花衫、草帽、相机与卡其短裤；封面取自换装后的真实预览。未验证全部口型或音频。\n\n热度：截至2026-12-23未见可靠公开播放量或点赞数。",
+          "verification": "云端实测 Backstage 后点 Tourist，角色从红格子衫变为青色花衫、草帽、相机与卡其短裤；封面取自换装后的真实预览。未验证全部口型或音频。",
+          "limitations": "云端实测 Backstage 后点 Tourist，角色从红格子衫变为青色花衫、草帽、相机与卡其短裤；封面取自换装后的真实预览。未验证全部口型或音频。",
+          "heat": "截至2026-12-23未见可靠公开播放量或点赞数。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://codepen.io/editor/mark_sottek/pen/01a24ce9-5ff1-719c-9b30-49c6b8a54c1b"
+            },
+            {
+              "label": "直接体验",
+              "url": "https://01a24ce9-5ff1-719c-9b30-49c6b8a54c1b.codepen.dev/"
+            },
+            {
+              "label": "CodePen 12月14日精选",
+              "url": "https://codepen.io/spark"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-play-7f9fd5b25f",
+          "date": "2026-12-23",
+          "title": "Nebari · 盆景形态工作台",
+          "author": "jccl.me / Daily Playground",
+          "originalDateNote": "2026-12-11",
+          "module": "趣味交互",
+          "fullText": "将盆景修剪、风吹倾斜与参数生成放入一张沉浸画布，修改树形时树盆稳定、树冠生长方向变化。可借鉴为图案生成或形态编辑中的固定基座与动态轮廓分工。\n\n核验：云端实测从 Moyogi 切到 Fukinagashi，树干从向上曲折变成右偏风吹造型，分枝计数 1710→2413、Spread 30°→24°；截图取自变形后。\n\n热度：截至2026-12-23未见可靠公开播放量或点赞数。",
+          "verification": "云端实测从 Moyogi 切到 Fukinagashi，树干从向上曲折变成右偏风吹造型，分枝计数 1710→2413、Spread 30°→24°；截图取自变形后。",
+          "limitations": "云端实测从 Moyogi 切到 Fukinagashi，树干从向上曲折变成右偏风吹造型，分枝计数 1710→2413、Spread 30°→24°；截图取自变形后。",
+          "heat": "截至2026-12-23未见可靠公开播放量或点赞数。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://jccl.me/playground/days/2026-12-11-brllr9/index.html"
+            },
+            {
+              "label": "创作者日历",
+              "url": "https://jccl.me/playground/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-play-090f93fd3d",
+          "date": "2026-12-23",
+          "title": "Massif · 地形侵蚀实验",
+          "author": "jccl.me / Daily Playground",
+          "originalDateNote": "2026-12-14",
+          "module": "趣味交互",
+          "fullText": "山地以近似微缩模型的明暗、雪面和水面呈现，刷子、降雨与热侵蚀操作将调整直接映射到同一张高度图。借鉴点是保留地貌连续性，在固定画幅中变化纹理与结构；也可把相同策略用于随机形态生成。\n\n核验：打开原作观察到真实渲染山地图，点 Thermal pass 后显示 thermal weathering applied，底部 thermal 由 0→3；封面现场截图，未测十万滴长程模拟。\n\n热度：截至2026-12-23未见可靠公开播放量或点赞数。",
+          "verification": "打开原作观察到真实渲染山地图，点 Thermal pass 后显示 thermal weathering applied，底部 thermal 由 0→3；封面现场截图，未测十万滴长程模拟。",
+          "limitations": "打开原作观察到真实渲染山地图，点 Thermal pass 后显示 thermal weathering applied，底部 thermal 由 0→3；封面现场截图，未测十万滴长程模拟。",
+          "heat": "截至2026-12-23未见可靠公开播放量或点赞数。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://jccl.me/playground/days/2026-12-14-sbbir5/index.html"
+            },
+            {
+              "label": "创作者日历",
+              "url": "https://jccl.me/playground/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-play-357248ab45",
+          "date": "2026-12-23",
+          "title": "Glyphsmith · 字形参数工作台",
+          "author": "jccl.me / Daily Playground",
+          "originalDateNote": "2026-12-01",
+          "module": "趣味交互",
+          "fullText": "一个字形参数能改变整个字母表与多字号样张，而不需要移动各个文字块；样式切换后字重、尖角、宽度及字间距协同变化，适用于字形生成、设计规范实验和字体动效的输入控制。\n\n核验：云端实测 Grotesk→Fat，Weight 92u→172u，Width 1.00x→1.16x，83 个字形整页重绘；现场截图。TTF 导出未验证。\n\n热度：截至2026-12-23未见可靠公开播放量或点赞数。",
+          "verification": "云端实测 Grotesk→Fat，Weight 92u→172u，Width 1.00x→1.16x，83 个字形整页重绘；现场截图。TTF 导出未验证。",
+          "limitations": "云端实测 Grotesk→Fat，Weight 92u→172u，Width 1.00x→1.16x，83 个字形整页重绘；现场截图。TTF 导出未验证。",
+          "heat": "截至2026-12-23未见可靠公开播放量或点赞数。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://jccl.me/playground/days/2026-12-01-q6mihs/index.html"
+            },
+            {
+              "label": "创作者日历",
+              "url": "https://jccl.me/playground/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-promo-6568bf9c53",
+          "date": "2026-12-23",
+          "title": "Muse Network｜把人与人的连接变成角色握手",
+          "author": "Muse",
+          "originalDateNote": "2026-12-21（UTC）",
+          "module": "AI产品宣传",
+          "fullText": "白至淡蓝渐变背景，多个圆形毛绒角色先建立关系图，两个角色拉近后出现蓝色确认连线；邀请名单里的蓝色确认点接续转场，最终用两个实体毛绒角色牵手做情绪化确认，再交给对话卡。很适合互联业务：连接先用图形表示，确认后再把情绪和界面反馈拆成两层。\n\n核验：原作者 31.38 秒竖屏 MP4，按十份取样核查；不是实际账号联动测试。\n\n热度：原 X 帖约 459,591 次浏览，WhatShips 2026-12-22 UTC 快照；不是本站视频播放量。",
+          "verification": "原作者 31.38 秒竖屏 MP4，按十份取样核查；不是实际账号联动测试。",
+          "limitations": "原作者 31.38 秒竖屏 MP4，按十份取样核查；不是实际账号联动测试。",
+          "heat": "原 X 帖约 459,591 次浏览，WhatShips 2026-12-22 UTC 快照；不是本站视频播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/Muse/status/2135114649427116080"
+            },
+            {
+              "label": "观看原片",
+              "url": "https://whatships.com/videos/muse-network-116080/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-promo-6ae3fea08f",
+          "date": "2026-12-23",
+          "title": "Wabi Android｜把屏幕上的穿搭拆成购物卡片",
+          "author": "wabi",
+          "originalDateNote": "2026-12-21（UTC）",
+          "module": "AI产品宣传",
+          "fullText": "手机中的全身穿搭照片不动，旁边从语音输入接到多个单品缩略卡，购物清单随后放大到可确认的价格与购买按钮。保持原始视觉参考固定，再把 AI 识别出的结构和结果显示在它旁边，方便用户自己回查。\n\n核验：28.73 秒原作者宣传 MP4，按十份取样；未实际购物或验证 Android 助手响应。\n\n热度：原 X 帖约 4,222 次浏览，WhatShips 2026-12-22 UTC 快照；不是本站视频播放量。",
+          "verification": "28.73 秒原作者宣传 MP4，按十份取样；未实际购物或验证 Android 助手响应。",
+          "limitations": "28.73 秒原作者宣传 MP4，按十份取样；未实际购物或验证 Android 助手响应。",
+          "heat": "原 X 帖约 4,222 次浏览，WhatShips 2026-12-22 UTC 快照；不是本站视频播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/wabi/status/2135114905674285428"
+            },
+            {
+              "label": "观看原片",
+              "url": "https://whatships.com/videos/wabi-android-assistant-904028/"
+            },
+            {
+              "label": "产品官网",
+              "url": "https://wabi.ai/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-promo-aff20e8921",
+          "date": "2026-12-23",
+          "title": "FLUX Video Upscaler V2｜用移动对照窗口示范画质",
+          "author": "Black Forest Labs",
+          "originalDateNote": "2026-12-22（UTC）",
+          "module": "AI产品宣传",
+          "fullText": "蝴蝶群上的巨幅 V2 字标打开节奏；随后飞行的彩色鹦鹉身上有框选对照，约15秒用一条竖线划分同一帧漫画里的 SIGN UP TODAY 字样，约21秒猎豹跃出水面。借鉴：保持主体及镜头一致，分区改变具体可辨认的细节，比单独展示更清晰的样片更容易相信。\n\n核验：原作者 MP4 长 30 秒，抽查 3/9/15/21 秒；未调用模型或复现实测。\n\n热度：原 X 帖约 16,376 次浏览，WhatShips 2026-12-22 UTC 快照；不是本站视频播放量。",
+          "verification": "原作者 MP4 长 30 秒，抽查 3/9/15/21 秒；未调用模型或复现实测。",
+          "limitations": "原作者 MP4 长 30 秒，抽查 3/9/15/21 秒；未调用模型或复现实测。",
+          "heat": "原 X 帖约 16,376 次浏览，WhatShips 2026-12-22 UTC 快照；不是本站视频播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/bfl_ai/status/2135413255208136801"
+            },
+            {
+              "label": "观看原片",
+              "url": "https://whatships.com/videos/flux-video-upscaler-v2-206801/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-promo-0fbb2dde4e",
+          "date": "2026-12-23",
+          "title": "Genrok UGC 2.0｜一组决策节点收束到商品广告",
+          "author": "Aviv Azriel",
+          "originalDateNote": "2026-12-20（UTC）",
+          "module": "AI产品宣传",
+          "fullText": "中央蓝黄圆形节点连接 casting、script、hook、light、voice 等卡片；接着 4x、40%、87 三张不同视觉指标卡，后半段配对商品白底小图与竖屏真人广告。重点借鉴“一个输入参考→决定节点→多维输出”，同时保留商品原图作为判断锚点。\n\n核验：118.50 秒原作者 MP4，抽查约 11.85/35.55/59.25/82.95 秒。指标为影片品牌声称，未独立验证。\n\n热度：原 X 帖约 1,210,380 次浏览，WhatShips 2026-12-22 UTC 快照；不是本站视频播放量。",
+          "verification": "118.50 秒原作者 MP4，抽查约 11.85/35.55/59.25/82.95 秒。指标为影片品牌声称，未独立验证。",
+          "limitations": "118.50 秒原作者 MP4，抽查约 11.85/35.55/59.25/82.95 秒。指标为影片品牌声称，未独立验证。",
+          "heat": "原 X 帖约 1,210,380 次浏览，WhatShips 2026-12-22 UTC 快照；不是本站视频播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/AvivAzriel1/status/2134757637053116765"
+            },
+            {
+              "label": "观看原片",
+              "url": "https://whatships.com/videos/genrok-ugc-2-116765/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-promo-48e1b87c18",
+          "date": "2026-12-23",
+          "title": "Luma Build｜从草坪上的电脑走向实体化创意",
+          "author": "Luma",
+          "originalDateNote": "2026-12-21（UTC）",
+          "module": "AI产品宣传",
+          "fullText": "在斜阳草坪用真实人物和笔记本引出创作；镜头拉远，电脑生成的工具意象用彩色、立体物体融进同一块真实草坪，约15.5秒可见操作者身旁形成白色立体堆叠及橙色造型。借鉴：不只让 UI 输出浮在屏幕内，而把创作者和生成产物放在同一空间讲关系。\n\n核验：31.04 秒原作者 MP4，抽查约3.10/9.31/15.52/21.73秒，属于概念宣传片，不能证明实际工具无缝生成。\n\n热度：原 X 帖约 1,629,003 次浏览，WhatShips 2026-12-22 UTC 快照；不是本站视频播放量。",
+          "verification": "31.04 秒原作者 MP4，抽查约3.10/9.31/15.52/21.73秒，属于概念宣传片，不能证明实际工具无缝生成。",
+          "limitations": "31.04 秒原作者 MP4，抽查约3.10/9.31/15.52/21.73秒，属于概念宣传片，不能证明实际工具无缝生成。",
+          "heat": "原 X 帖约 1,629,003 次浏览，WhatShips 2026-12-22 UTC 快照；不是本站视频播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/LumaLabsAI/status/2135045801143615608"
+            },
+            {
+              "label": "观看原片",
+              "url": "https://whatships.com/videos/luma-build-615608/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-promo-e83dea6cfd",
+          "date": "2026-12-23",
+          "title": "Synara Infinity｜从无限符号到同一张任务画布",
+          "author": "Emanuele Di Pietro",
+          "originalDateNote": "2026-12-22（UTC）",
+          "module": "AI产品宣传",
+          "fullText": "开场用数十张白色矩形卡片摆出无限符号；紧接着界面内从几个对话卡片缩小，露出整面任务墙，选中一张就放大回原位，回复后仍可看见其他会话。借鉴同一张画布在全局总览和局部操作之间保持空间位置关系。\n\n核验：原作者约31秒MP4，按十等分取样；未实际使用产品或验证多人状态。\n\n热度：X约3543浏览，WhatShips 2026-12-22 UTC快照。",
+          "verification": "原作者约31秒MP4，按十等分取样；未实际使用产品或验证多人状态。",
+          "limitations": "原作者约31秒MP4，按十等分取样；未实际使用产品或验证多人状态。",
+          "heat": "X约3543浏览，WhatShips 2026-12-22 UTC快照。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/emanueledpt/status/2135418190905946368"
+            },
+            {
+              "label": "看原片",
+              "url": "https://whatships.com/videos/synara-infinity-946368/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-making-825c9e9738",
+          "date": "2026-12-23",
+          "title": "Company — 47镜头的生成式科幻短片",
+          "author": "Nate Giordano",
+          "originalDateNote": "2026-12-18",
+          "module": "AI制作动画",
+          "fullText": "作者用6天、47个镜头完成89秒短片。先画洗衣房平面图、搭四面墙、定道具和四角机位，再锁定逐镜静帧，以首尾帧驱动生成视频；Figma管理分镜，Photoshop修图，Premiere音效，Topaz升至4K，Suno与Claude辅助音乐。作者披露2088次生成、277张手绘输入，以Seedream 5.5为主；值得借鉴把AI场景当真实布景管理，而非逐镜临时猜测。\n\n核验：作者原文及原MP4实抽2/8/16秒：夜间洗衣房、绿光划破峡谷、内部同一排薄荷色洗衣机；实际视频89.46秒。非全片逐帧核验，作者统计未独立审计。\n\n热度：Contra 2浏览/0赞（12月23日索引）；另有YouTube原片，播放量未核实。",
+          "verification": "作者原文及原MP4实抽2/8/16秒：夜间洗衣房、绿光划破峡谷、内部同一排薄荷色洗衣机；实际视频89.46秒。非全片逐帧核验，作者统计未独立审计。",
+          "limitations": "作者原文及原MP4实抽2/8/16秒：夜间洗衣房、绿光划破峡谷、内部同一排薄荷色洗衣机；实际视频89.46秒。非全片逐帧核验，作者统计未独立审计。",
+          "heat": "Contra 2浏览/0赞（12月23日索引）；另有YouTube原片，播放量未核实。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/YoLgNEkL-company-or-sci-fi-short"
+            },
+            {
+              "label": "4K原片",
+              "url": "https://www.youtube.com/watch?v=bvJu_BkrSRs"
+            },
+            {
+              "label": "公开生成工作流（作者链接）",
+              "url": "https://higgsfield.ai/@nategio/projects/@id__e59f46b0-8f9e-490f-9e75-9900356b9803"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-making-5255696475",
+          "date": "2026-12-23",
+          "title": "For Butter or Worse — 从一块黏土到角色形变",
+          "author": "sakshi ranglani",
+          "originalDateNote": "2026-12-12",
+          "module": "AI制作动画",
+          "fullText": "从同一块泥土诞生两只高地牛。作者以Figma Weave按场景分模块，Ideogram及ChatGPT Edit制作角色参考，HappyWAN生成表演与形变，Gemini TTS统一角色声线，CassetteAI做环境音，Lyria做音乐，人工调整节奏、表情、变形与声音层级。可复用方法是将形变本身当叙事语言，而非独立特效。\n\n核验：原片实抽2/8/16秒，原始相连红泥块变成两只雕塑小牛，随后成为带长毛的牛；原视频116.18秒，未逐镜核验。\n\n热度：Contra 3浏览/0赞（12月23日索引）。",
+          "verification": "原片实抽2/8/16秒，原始相连红泥块变成两只雕塑小牛，随后成为带长毛的牛；原视频116.18秒，未逐镜核验。",
+          "limitations": "原片实抽2/8/16秒，原始相连红泥块变成两只雕塑小牛，随后成为带长毛的牛；原视频116.18秒，未逐镜核验。",
+          "heat": "Contra 3浏览/0赞（12月23日索引）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/BPQQgEvr-for-butter-or-worse-an-ai-generated-surreal-marriage-short"
+            },
+            {
+              "label": "原片",
+              "url": "https://media.contra.com/video/upload/fl_progressive/q_auto:best,w_1300/y7mzwgmbhkwg9tpsgkhi.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-making-0fefed2875",
+          "date": "2026-12-23",
+          "title": "Form, then assembly — 可编辑3D台灯拆装研究",
+          "author": "Hollowreed Studio",
+          "originalDateNote": "2026-12-02",
+          "module": "AI制作动画",
+          "fullText": "12秒原生Blender动画，将虚构台灯拆成四个组件组并合拢。先建立整体剪影，再按顺序移开灯罩、扩散片和支撑杆；旁边说明卡随着活动组件切换。作者称原创AI辅助，保留组件、材质、灯光、文字和动画的Blender场景，AI具体模型未公开。可借鉴将拆装过程与逐组件说明绑定，交付可编辑工程而不是只有AI视频。\n\n核验：原MP4 12秒，抽查0–12秒每4秒：青瓷色台灯从完整到组件分离再回归，文字区固定；未下载或验证Blender源文件。\n\n热度：Contra 2浏览/0赞（12月23日索引）。",
+          "verification": "原MP4 12秒，抽查0–12秒每4秒：青瓷色台灯从完整到组件分离再回归，文字区固定；未下载或验证Blender源文件。",
+          "limitations": "原MP4 12秒，抽查0–12秒每4秒：青瓷色台灯从完整到组件分离再回归，文字区固定；未下载或验证Blender源文件。",
+          "heat": "Contra 2浏览/0赞（12月23日索引）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/cNbmWvsB-form-then-assembly-an-original-desk-light-study"
+            },
+            {
+              "label": "原生渲染影片",
+              "url": "https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/klmdsfiurrxul7ie9udr.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-making-30f073650f",
+          "date": "2026-12-23",
+          "title": "Lombard 888 — 大理石微缩世界动态数据品牌片",
+          "author": "Igor Bochkarev",
+          "originalDateNote": "2026-12-02",
+          "module": "AI制作动画",
+          "fullText": "为金融集团制作的委托品牌动画，作者称使用Higgsfield资产及Seedance 2.5，负责概念、资产生成、动画和剪辑。以白色大理石、金色浮雕、微缩建筑和动态数字表现企业历史；无需完整3D建模流程。借鉴点：让视觉材质、空间运动和数据图层共用一种视觉语言，不按幻灯片逐页切换。\n\n核验：原60.01秒MP4抽查2/8/16秒：微缩门店、金色发光地图及129数字、金环出现。未声称全过程是一镜到底，原作公司数据未独立核实。\n\n热度：Contra 7浏览/0赞（12月23日索引）。",
+          "verification": "原60.01秒MP4抽查2/8/16秒：微缩门店、金色发光地图及129数字、金环出现。未声称全过程是一镜到底，原作公司数据未独立核实。",
+          "limitations": "原60.01秒MP4抽查2/8/16秒：微缩门店、金色发光地图及129数字、金环出现。未声称全过程是一镜到底，原作公司数据未独立核实。",
+          "heat": "Contra 7浏览/0赞（12月23日索引）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/cgNLMsZ2-lombard-888-10-years-of-growth-or-animated-brand-film"
+            },
+            {
+              "label": "原片",
+              "url": "https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/hjh2zdmskqktnx9akoje.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-making-078a6c8fcf",
+          "date": "2026-12-23",
+          "title": "Christmas Mode: Overload — 未来城市圣诞无对白短片",
+          "author": "Doreen Valencia",
+          "originalDateNote": "2026-11-30",
+          "module": "AI制作动画",
+          "fullText": "作者用11份主参考图、六格分镜和详细的镜头走位控制原创卡通人物及智慧城市环境；通过CapCut Video Studio的Seedance 2.5制作30秒主要段落并升级到4K，再增加10秒结尾，最终人工在CapCut拼接并配置配乐和音效。适合借鉴在长片之前用角色和环境参考限制视觉变化，将冲突、场景及结尾拆分。\n\n核验：作者原文称40秒9:16 4K成片；原MP4抽查2/8秒，鞋底下的发光圆环、蓝色夜空中的彩灯建筑和水面倒影；没有逐帧核验全部剧情。\n\n热度：Contra 32浏览/0赞（12月23日索引）；其他平台热度未查。",
+          "verification": "作者原文称40秒9:16 4K成片；原MP4抽查2/8秒，鞋底下的发光圆环、蓝色夜空中的彩灯建筑和水面倒影；没有逐帧核验全部剧情。",
+          "limitations": "作者原文称40秒9:16 4K成片；原MP4抽查2/8秒，鞋底下的发光圆环、蓝色夜空中的彩灯建筑和水面倒影；没有逐帧核验全部剧情。",
+          "heat": "Contra 32浏览/0赞（12月23日索引）；其他平台热度未查。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/XUF3NOLl-christmas-mode-overload-a-futuristic-animated-short"
+            },
+            {
+              "label": "作者YouTube Shorts",
+              "url": "https://youtube.com/shorts/iqRgYWIa7G8"
+            },
+            {
+              "label": "作者Instagram",
+              "url": "https://www.instagram.com/reel/DgXQxpiAaVt/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "title": "12 月 22 日 UI 与动效设计精选",
