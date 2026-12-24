@@ -1,6 +1,6 @@
 {
   "title": "UI 与动效设计精选",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "modules": [
     "UI设计",
     "UI动效",
@@ -10,6 +10,725 @@
   ],
   "archiveNote": "按原交付日期保存；原作发布日与热度观察日见各案例。历史收录保留当时数量，不用重复案例补足新配额。",
   "days": [
+    {
+      "date": "2026-12-24",
+      "title": "12 月 24 日 UI 与动效设计精选",
+      "fullText": "# 12 月 24 日 UI 与动效设计精选\n\n共 **32** 个案例。UI设计 5、UI动效 12、趣味交互 5、AI产品宣传 5、AI制作动画 5。\n\n优先看三个：Ivan Boroja 的 Website Transition（蓝紫光场里从手机线框到样式）、Turn Me On 的 Paper Valley（日夜主题通过同一枚实体化开关变化，另一个拉绳开关已实测）、Martel（城市网格与颗粒逐步长出空间材质）。独立研究是共享粒子模拟及实时网点 shader 的实现。全部区分概念展示、真实交互与创作者公开的制作步骤；旧作注明。Bilibili 有候选，但原片与封面核查受限，本期未纳入。\n\n## UI设计（5）\n\n### Studies in Counting｜一个钟面承载十三种图形实验\n\n[查看原作](https://studiesincounting.com/) · [收录与作者信息](https://www.siteinspire.com/website/13702-studies-in-counting) · Holographik · 2026-12-22（Siteinspire 收录）\n\n用黑色空场、中央白色钟面和周边极小索引建立清晰视觉层级；同一网格与时钟承载不同算术图形。借鉴用固定视觉锚点统一多状态界面。\n\n核验：原站 HTML 与原始封面实看；作者列出十三项算术图形研究，未实测各动画。\n\n热度：截至12月24日无可靠公开播放/点赞。\n\n### Heaven｜橘色等轴芯片展示算力沙盒\n\n[查看原作](https://heaven.dev/) · [近期收录](https://www.siteinspire.com/website/13709-heaven) · Heaven 产品团队（设计个人未公布） · 2026-12-23（Siteinspire 收录）\n\n白底黑字，橘色层叠芯片被细彩线连入等轴网格。把并行 agent 沙盒用具体设备关系表达，信息留在芯片正面。\n\n核验：原站 HTML 与原始封面实看；未验证并行服务、报价或动态。\n\n热度：截至12月24日无可靠公开播放/点赞。\n\n### Art Mail Club｜地铁图形语汇构建品牌网页\n\n[查看原作](https://artmailclub.keepsmiling.co/) · [近期收录](https://www.siteinspire.com/website/13708-art-mail-club) · Devon Rodriguez / Keep Smiling（设计师未公开） · 2026-12-23（Siteinspire 收录）\n\n暗色地铁场景、巨大白字、黄色手绘圈选与底部多色路线把实体寄信主题放进有辨识度的城市语汇；适合参考强品牌的首屏视觉。\n\n核验：原站 HTML 和该站 OG 视觉实看，封面为网站品牌展示版，未实测订阅/动效。\n\n热度：截至12月24日无可靠公开播放/点赞。\n\n### Freeland｜透视排列图像的作品集首页\n\n[查看原作](https://www.framer.com/marketplace/templates/freeland/) · [作者预览](https://freeland.framer.website/) · Bestlooker · 2026-11-03（旧作）\n\n黑色界面内散布透视排列的彩色作品图片，大号白色姓名横贯中部成为锚点。作者说明进入内容时3D螺旋随滚动折叠，借鉴固定标题引导深度丰富的媒体内容。\n\n核验：作者模板页、预览 HTML、原始首屏图已看；WebGL折叠为作者说明，未实测。\n\n热度：截至12月24日无可靠公开播放/点赞。\n\n### Jett｜黑橙分栏的摄影作品集\n\n[查看原作](https://www.framer.com/marketplace/templates/jett/) · [作者预览](https://gojett.framer.website/) · Mickael Zimmer · 2026-09-18（11-28更新，旧作）\n\n黑色文字区与高饱和橙红侧脸摄影并置，粗体姓名与小字年份拉开层级。摄影、文字与红色细分隔线组成大网格；借鉴将高饱和颜色集中在内容区而不是所有控件。\n\n核验：作者模板、预览 HTML 和真实首屏 OG 图、作者网格展示均实际查看；未测试滚动或组件功能。\n\n热度：截至12月24日无可靠公开播放/点赞。\n\n## UI动效（12）\n\n### Website Transition · 蓝紫光场中的线框到成品\n\n[查看原作](https://x.com/ivanboroja/status/2132486781241282925) · [视频与索引](https://recent.design/i/wjy5a5w-website-case-study-transition) · [视频](https://cdn.recent.design/items/wjy5a5w/0/1370x720.mp4) · Ivan Boroja · 2026-12-14（原 X 帖）\n\n深色首页的蓝紫光浪越过虚线手机结构，镜头推进到暗色手机轮廓与内部线稿；转到白底、蓝色品牌环和手机竖边，最后拉回首屏。借鉴轮廓到UI内容的显形节奏，非真实AI生成。\n\n核验：实看 7.54 秒 Recent 转载对应视频，按两秒采样；未试玩网站。\n\n热度：Recent 78,088 曝光、280 外链点击（12月24日），非原X播放量。\n\n### Apple Maps Walk-Time Concept · 时间拉伸为地图范围\n\n[查看原作](https://x.com/matteodotsui/status/2132894539094380596) · [视频与索引](https://recent.design/i/28nc9zu-apple-maps-walk-time-concept) · [视频](https://cdn.recent.design/items/28nc9zu/0/720x960.mp4) · Matteo · 2026-12-15（原 X 帖）\n\n地图上拉出带时间的定位提示（9→13 分钟），光亮边界随范围改变；地图透视显示海湾与金色路径，再回附近地点集合。把时间参数映射为空间。\n\n核验：15 秒原帖转载视频，约2秒间隔抽样；Apple Maps概念非上线功能，未实测导航。\n\n热度：Recent 77,085 曝光、70 外链点击（12月24日），非原X播放量。\n\n### Eraser and Broom Clear · 把删除变成材质动作\n\n[查看原作](https://x.com/vaibhavdotcv/status/2134244934077292740) · [视频与索引](https://recent.design/i/dgbcars-eraser-and-broom-clear) · [视频](https://cdn.recent.design/items/dgbcars/0/900x720.mp4) · Vaibhav Aggarwal · 2026-12-19（原 X 帖）\n\n白底文字不是整体淡出，而是立体橡皮按局部位置逐行擦掉，留下细颗粒；扫帚横扫收走碎屑。让删除分为局部状态与物理痕迹清理。\n\n核验：16秒转载视频，0–14秒每2秒抽样；概念非文档功能实测。\n\n热度：Recent 41,029 曝光、52 外链点击（12月24日），非原X播放量。\n\n### Swipe Button Interactions · 拉链与硬币的滑动确认\n\n[查看原作](https://x.com/RaotoleAditya/status/2132816431041626446) · [视频与索引](https://recent.design/i/vtyp8xl-swipe-button-interactions) · [视频](https://cdn.recent.design/items/vtyp8xl/0/802x720.mp4) · Adi. (@RaotoleAditya) · 2026-12-15（原 X 帖）\n\n上方拉链拖过红色布面后原位变绿色 CONFIRMED；中间硬币沿蓝色轨道移动；底部另有橡皮式删除按钮。三个动作共用滑动语法但不同触感。\n\n核验：27.57秒对应视频，前16秒每2秒抽样，未运行真实支付。\n\n热度：Recent 65,516 曝光、50 外链点击（12月24日），非原X播放量。\n\n### Pixel Pack Opening · 卡包解体与奖励聚合\n\n[查看原作](https://x.com/Ayoubka_/status/2131434093665526140) · [视频与索引](https://recent.design/i/ys6jgvf-pixel-pack-opening-app) · [视频](https://cdn.recent.design/items/ys6jgvf/0/720x720.mp4) · Ayoub kada · 2026-12-11（原 X 帖）\n\n并置手机演示发光卡包、全息卡片和黑色/亮色像素碎块；末段金币散落。借鉴粒子到结果时保留同一个深色界面和领取状态。\n\n核验：4.7秒并置视频每2秒抽样；Three.js由作者索引描述，未实测拆卡/交易。\n\n热度：Recent 81,979 曝光、96 外链点击（12月24日），非原X播放量。\n\n### Dune Summon Button · 沙粒在按钮边缘出没\n\n[查看原作](https://x.com/jh3yy/status/2131481831472001173) · [视频与索引](https://recent.design/i/f1kx8g8-dune-summon-button) · [视频](https://cdn.recent.design/items/f1kx8g8/0/720x720.mp4) · jhey · 2026-12-11（原 X 帖）\n\n沙色平面中央胶囊按钮保持位置，文字和右侧图标由砂感细粒逐步显清；悬停与按下时局部浮尘和软影环绕控件。让材质反馈服务于按键边界。\n\n核验：25.4秒对应视频前16秒每2秒抽样；未运行交互原型。\n\n热度：Recent 85,628 曝光、76 外链点击（12月24日），非原X播放量。\n\n### Orbiwatch Take it Apart · 3D 结构拆解与部件聚焦\n\n[查看原作](https://contra.com/p/POUP7QM3-orbiwatch-take-it-apart-dec-2026-product-design) · [原片](https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/db9xu1vo9jetjeco2jtj.mp4) · Vlad Kutepov · 2026-12-08\n\n地球上方完整望远镜→外盖与主体分解→聚焦镜面、右侧部件信息→Apollo 内舱。适合车机3D车辆部件查看，整体/拆解保持观察对象，详情用镜头聚焦。\n\n核验：15.5秒原片每2秒抽样；作者说明滑杆、部件点击，未实测实际站点。\n\n热度：Contra 12月24日网页索引0浏览、0赞。\n\n### Whirp · 跳绳运动体验与实时数据\n\n[查看原作](https://dribbble.com/shots/28003769-Whirp-Jump-Rope-Training-App-UI-UX-Design) · [原视频](https://cdn.dribbble.com/userupload/50039805/file/large-117b6bd55b165549ae08741621997a7b.mp4) · Jack R. / RonDesignLab · 2026-12-23\n\n荧光色运动画面漂浮半透明红色挑战卡与器材选择卡，随后过渡倾斜手机的跳绳统计仪表；5.6秒见 Double Unders 186与心率152。先表达运动氛围，再明确任务目标，最后数据反馈。\n\n核验：作者原视频7.17秒，抽看约1.8秒和5.6秒；设计展示非实机。\n\n热度：9,444浏览·95赞·36收藏，Dribbble Shot Details，12月24日\n\n### AI Networking · 私人人脉工作台\n\n[查看原作](https://dribbble.com/shots/28003226-AI-Networking-App-Personal-CRM-Mobile-App-Design) · [原视频](https://cdn.dribbble.com/userupload/50038137/file/large-a74d02c3b17d21dbcdb657084755d99f.mp4) · NexUX Product / Nexux Lab · 2026-12-23\n\n把AI关系维护拆成同尺度屏幕：首页覆盖波浪形紫色层和橙色进度，人物Priya的详情页及邮件草稿，强调角色→关系→行动的视觉链条。可借鉴同一人物跨页保留身份标识。\n\n核验：52.16秒原视频抽样已见三屏，具体切换首尾及真实AI功能未验证。\n\n热度：7,611浏览·110赞·59收藏，Dribbble Shot Details，12月24日\n\n### Amado · AI工作流界面分支\n\n[查看原作](https://dribbble.com/shots/28004049-Amado-AI-Workflow-Automation-Landing-Page-Design) · [原视频](https://cdn.dribbble.com/userupload/50040579/file/large-1b445d86526d7cb04ccec1cdd4a6e3d5.mp4) · Dipa UI/UX / Dipa Inhouse · 2026-12-23\n\n约9秒展示两组页面，约29秒进入深色模块和独立白色工作流面板，Stock available? 分出 Yes/No。前者给空间结构，后者明确任务依赖。借鉴AI互联路径的层次，而非通用旋转等待。\n\n核验：作者约41秒原视频抽看9秒、29秒；设计概念而非实测AI自动化。\n\n热度：6,311浏览·52赞·10收藏，Dribbble Shot Details，12月24日\n\n### DEX · 三资产比较与风险滑块\n\n[查看原作](https://dribbble.com/shots/28003452-DEX-Asset-Compare-Sheet) · [原视频](https://cdn.dribbble.com/userupload/50038796/file/large-79835354735e113ede84541592fa4c46.mp4) · Monty Hayton · 2026-12-23\n\n点阵背景固定，中央黑色圆角内容区在空壳和完整资产比较视觉间切换，完整状态三张资产卡、预算发光滑条及风险价格。借鉴渐次解析时锁住外轮廓与基线。\n\n核验：30.42秒原视频抽样见空黑壳及完整面板；未确认全部生成先后顺序，非真实数据比较。\n\n热度：3,338浏览·26赞·1收藏，Dribbble Shot Details，12月24日\n\n### Web Performance · 数据到全球实时视图\n\n[查看原作](https://dribbble.com/shots/28003831-Web-Performance-Dashboard-Animation-Traffic-User-Analytics) · [原视频](https://cdn.dribbble.com/userupload/50039984/file/large-e56e30b175c52c09ef55bb993c4a75a5.mp4) · UIX Maruf Hossen · 2026-12-23\n\n开场倾斜白色仪表板显示指标，游标查看折线局部信息，约6秒见US地图与Live View Globe。先把流量放入数字/趋势坐标，关注地域时再给空间表达。\n\n核验：26.12秒作者原视频抽样，开场与约6秒已见；实时流量为概念，非后台实测。\n\n热度：1,408浏览·64赞·331收藏，Dribbble Shot Details，12月24日\n\n## 趣味交互（5）\n\n### Turn Me On｜从太阳切换到月亮的触感开关\n\n[查看原作](https://turn-me-on.shreerajnarwade.com/) · [拉绳开关](https://turn-me-on.shreerajnarwade.com/#/toggle/pull-cord) · [作者介绍](https://tympanus.net/codrops/discover/turn-me-on/) · Shreeraj Narwade · 2026-12（Codrops 收录，原发布日期未核实）\n\nPaper Valley 用一个固定胶囊容器承载纸质山谷，开关从左侧大太阳变成右侧月亮，日夜景观和房屋灯光同时改变。Pull Cord 用红色吊灯和实体拉绳代替普通拨杆。借鉴以一种物理对象的真实状态表达开关，而不是只移动圆点。\n\n核验：云浏览器实测 Paper Valley 开关值0→1，白昼太阳变为夜晚月亮；Pull Cord 从亮态向下拉绳，开关1→0且光熄灭。未核验声音/触觉震动；封面为作者 OG 原作图。\n\n热度：12月24日无可靠公开播放或使用量。\n\n### Sliced Word｜让文字在网格中错位切片\n\n[查看原作](https://bookofshapes.com/patterns/sliced_word/) · [收录](https://tympanus.net/codrops/discover/book-of-shapes/) · Nikolaj Sokolowski · 2026-12-17（Codrops 收录，原发布日期未知）\n\n文字 SHAPES 保留整体字形，网格窗口逐行横移，让笔画错开却仍可辨认。借鉴局部掩模运动而不是整字跳动。\n\n核验：12月24日云端调整 Shift per Row 0.12→0.35，实际字形切片位置改变；14列不变。未验证导出。\n\n热度：12月24日页面显示41爱心。\n\n### Isobar｜气压改变时流线重新分布\n\n[查看原作](https://jccl.me/playground/days/2026-12-20-cif12h/index.html) · jccl.me · 2026-12-20\n\n蓝色低压与橙色高压同时控制等压线、动态风粒子和风羽，场变化直接映射到图形。借鉴多个中心控制同一粒子流场，表现天气、互联。\n\n核验：云端实际切换 Twin lows，出现相连的两个低压中心与重排风轨；探针997.2hPa、42kt；原站PNG导出。模拟非真实天气。\n\n热度：12月24日无可靠公开量\n\n### Escapement｜不同尺寸的齿轮互相驱动\n\n[查看原作](https://jccl.me/playground/days/2026-12-07-k11kb3/index.html) · jccl.me · 2026-12-07（旧作）\n\n不同大小、颜色的齿轮互相啮合，运动沿链传播，反向旋转与不同速度表达连接关系，适合参考机械反馈。\n\n核验：云端实测 Clock movement→Idler chain，七轮摆钟改成六枚横向相连齿轮；输入45rpm，输出-43.4rpm；可见持续转动，原站PNG导出；未验证工程精度。\n\n热度：12月24日无可靠公开量\n\n### Cryostat｜冰晶可回溯的生成过程\n\n[查看原作](https://jccl.me/playground/days/2026-11-26-70x347/index.html) · jccl.me · 2026-11-26（旧作）\n\n结晶由中心向外形成，通过底部时间轴回看生长过程；Facet 模式让六角结晶层分明，Aurora 色板从中心薄荷绿过渡青蓝紫。借鉴逐步生成的视觉层次而非用固定百分比冒充真实进度。\n\n核验：云端实际观察结晶从24步/19单元到408步/903单元，随后点 Hex Plate、Facet 和 Aurora，形成色彩分层六边晶格；原站2048×2048 PNG导出；未核验物理准确性。\n\n热度：12月24日无可靠公开量\n\n## AI产品宣传（5）\n\n### Martel｜同一空间由网格变成可探索世界\n\n[查看原作](https://x.com/theworldlabs/status/2135080019978551330) · [影片索引](https://whatships.com/videos/martel-551330/) · World Labs · 2026-12-21（UTC）\n\n深底包围盒呈现树与地形，城市由网格、颗粒逐步填出材质；中段带有蓝色扫描面、白色建筑模型及孤立山间塔楼编辑，后段进入真实质感步行街并绕建筑转动。借鉴让同一空间结构在生成前后可辨认。\n\n核验：原作者81.50秒宣传 MP4 十点抽帧复看；持久三维场景能力为官方描述，未实际调用。\n\n热度：原 X 帖229,942次浏览，WhatShips 12月22日UTC快照，非影片播放量。\n\n### Grok Bot in iMessage｜把群聊决策变成原位投票卡\n\n[查看原作](https://x.com/bot/status/2135437161763844393) · [影片索引](https://whatships.com/videos/grok-bot-imessage-763393/) · Grok Bot · 2026-12-22（UTC）\n\n蓝色气泡从旅行提问接到带狗狗海边照片的行程卡；桃色群聊由餐厅讨论接出三个胶囊投票选项，橙色填充反馈选择，再落到计划消息卡。让决策结果回归原聊天。\n\n核验：41秒原作者宣传 MP4十点抽帧复看，未发送消息、预订或操作 iMessage。与此前日历/Slack功能片不同。\n\n热度：原 X 帖587,606次浏览，WhatShips 12月22日UTC快照，非影片播放量。\n\n### HeyGen Computer｜以角色叙事串联多参考视觉生成\n\n[查看原作](https://x.com/HeyGen/status/2135423369830961229) · [影片索引](https://whatships.com/videos/heygen-computer-961229/) · HeyGen · 2026-12-22（UTC）\n\n红色沙发上的动画角色穿过蓝色旋涡进入紫色跑车；多参考输入一幕并排展示角色、场景和素材缩略卡，同一角色跨越水墨、草地、飞行和火箭场景。固定角色锚点，用参考条解释输入。\n\n核验：59.67秒原作者宣传 MP4十点抽帧；未实际生成或确认作品授权/模型细节。\n\n热度：原 X 帖1,107,318次浏览，WhatShips 12月22日UTC快照，非影片播放量。\n\n### Vivix A1.2｜相机视角里的实时角色交互\n\n[查看原作](https://x.com/VivixLabs_HQ/status/2135396256805523833) · [影片索引](https://whatships.com/videos/vivix-a1-2-238333/) · Vivix.AI · 2026-12-22（UTC）\n\n老式摄像机REC时间码给出房间定位；红衣角色把参考照片拿到镜头前，问答气泡出现后转身展示背景物件，拉远为全身并根据提示摆姿势。把输入附在取景框边，同时保留镜头与环境锚点。\n\n核验：33秒原作者宣传 MP4十点抽帧；官方标为私人预览，未验证实时、打断或1080p表现。\n\n热度：原 X 帖83,394次浏览，WhatShips 12月22日UTC快照，非影片播放量。\n\n### Capy｜轻量品牌符号贯穿工具与社交页面\n\n[查看原作](https://x.com/aiwithaj_/status/2134638735837065489) · [影片索引](https://whatships.com/videos/capy-astra-065489/) · Aatman Jain (AJ) · 2026-12-20（UTC）\n\n蓝白渐变的快捷键胶囊、白色水豚符号贯穿蓝色 Ship 字样、深色代码画面、手机企业主页和社交页；末端粗字和色块拼接成黑底白字标。同一图形锚点穿过不同材质、屏幕。\n\n核验：7.03秒作者短品牌片十点抽帧；WhatShips归因GPT-6.3 Astra制作，未核实具体流程，非实际AI工具交互demo。\n\n热度：原 X 帖102,335次浏览，WhatShips 12月22日UTC快照，非影片播放量。\n\n## AI制作动画（5）\n\n### The Craving Machine｜复古机械传菜机\n\n[查看原作](https://contra.com/p/LgcPrkeU-the-craving-machine-ai-food-commercial) · Doreen Valencia · 2026-12-22\n\n三份印尼菜在红白复古机械中传递：炸丸从金属曲槽落下、机械夹移动饺子，最后拉远呈现三层盘子。创作者负责构思、产品一致性与节奏声音设计，用AI生成视频；工具标签 ChatGPT、CapCut，未公开视频模型或原始素材。借鉴连续机械逻辑串联产品。\n\n核验：13.05秒原片六等分抽帧；模型参数及实拍素材未公开，非真实机器演示。\n\n热度：Contra 12月24日页面快照0浏览/0赞。\n\n### Endless Matter｜保留有效镜头再修正时间轴\n\n[查看原作](https://contra.com/p/cPb6bcPO-endless-matter-cinematic-production-and-ai-workflow-recovery) · [公开工作流](https://app.weavy.ai/flow/NJatZ0FPDYKBG3YKMb0gPR) · David Scoggins / SkarsgaardWorks · 2026-12-09\n\n粘土逐步分解为球群，镜头深入粒子隧道，过渡到微观电光与行星轨道。作者以比赛提供的粘土图为起点；画面太静态时提取原帧，经 Google Flow 做视觉参考，交 Seedance 2.0 在 Figma Weave 重做；Shotcut 人工重排配乐镜头，ChatGPT 辅助寻找边界帧及重定时，作者选片。借鉴局部修补而非整片重生成。\n\n核验：58.709秒原片六等分抽帧及作者过程记录；未复现工作流/核验耗费。\n\n热度：12月24日 Contra 页面8浏览/0赞。\n\n### Shape of Me｜用遮挡完成角色形态切换\n\n[查看原作](https://contra.com/p/MRlcsQvW-shape-of-me-a-clay-character-finds-his-own-form) · [公开工作流](https://app.weavy.ai/flow/pNXtRHV7ivEgdzTUwkIZYZ) · Aya Khalifa · 2026-12-18\n\n粘土孩子被塑成不同职业形态；父母的手覆盖面部后揭开，角色细节更换。作者以提供的粘土球起步，Nano Banana Pro锁定眉眼嘴、Nano Banana 3生成关键帧并带原人物参考，Kling 4.0/Seedance 2.5首尾帧动画，CapCut人工编辑声音。借鉴手部遮挡维护切换连续性。\n\n核验：74.46秒原片六等分抽帧及作者公开流程；未重跑模型。\n\n热度：12月24日 Contra 页面2浏览/0赞。\n\n### Ace of the Roaring Sea｜单个起始帧的网球动画\n\n[查看原作](https://contra.com/p/kc2rX3OX-ace-of-the-roaring-sea) · Dora King (Doraking) · 2026-12-19\n\n蓝色海上球场与橘红晚霞反差，从球场线、脚部特写、人物回击到俯拍水面波纹，通过镜头远近强化力度。作者称以单个首帧在 TapNow 用 Kling 4.5 Preview 生成45秒网球动漫，并自己导演镜头；中间修正和编辑分工未公开。\n\n核验：45秒作者原片六等分抽样；单首帧为作者归因，未重跑生成。\n\n热度：12月24日 Contra 页面0浏览/0赞；TapNow AI体育动画竞赛参赛作品。\n\n### Hudson West｜Blender 与 AI 辅助建筑电影\n\n[查看原作](https://contra.com/p/X3X7l3Lq-hudson-west) · [交互漫游](https://legendhouse.io/hudson-west/) · Casey Choron · 2026-12-21\n\n由外立面切入暖色卧房、木质室内、走廊和阳台。作者在 Blender 构建空间、Cycles渲染，称AI辅助实现接近 Vray/Corona 的风格并辅助交互代码，场地航拍也为生成制作。借鉴以真实3D空间做统一约束，再结合生成素材与交互视图。不是全片图生视频。\n\n核验：137秒作者原片六等分抽帧，作者过程介绍核实，交互站未测试、AI模型未公开。\n\n热度：12月24日 Contra 页面0浏览/0赞。\n\n## 延伸阅读（不计入案例）\n\n### Building The Spark: 如何让多粒子系统共享同一份模拟\nEthan Chiu · 2026-12-22 · [阅读原文](https://tympanus.net/codrops/2026/12/22/the-spark/) · [作者互动作品](https://spark.ethanchiu.io/)\n\n作者把大约 30 组粒子效果移到 WebGPU，以多个发射器共享池、GPU 内事件缓冲区、同一次粒子更新供多个视图绘制。作者报告手机启动前编译的计算着色器从 115 个降为 83 个；水面倒影也直接复用原粒子状态，避免重复模拟和两边不一致。可借鉴：先将粒子运动和多个视觉表现拆开，同一模拟结果再分别影响前景、波纹或光的反射。证据：已阅读作者实现与公开代码片段，未复现其 WebGPU 性能；作者的编译数量不是帧率，也不能直接迁移为 Android 性能结果。\n\n### Real-time halftone dot shader：把网点间距、半径和亮度映射分开\nJon Barber · 2025-06（历史技术研究） · [阅读原文及控件](https://jonbarber.co/lab/halftone-shader)\n\n作者将视频分为规则方格，在每格中心读取源图，以亮度控制圆点半径，边缘采用平滑阈值而不是硬切；另用少量网点的独立相位和频率产生细微闪烁。可借鉴：将点阵稀疏程度与圆点的视觉重量分别调整，画面信息来自实际输入，而不是预制图样。源页提供 3–12 px 的网格设置及彩色/黑白切换，这些是该示例配置，不是适用于一切生成式 UI 的统一参数。证据：已阅读作者技术说明和 shader 代码，未执行其 WebGL 实时性能测试。\n",
+      "cases": [
+        {
+          "id": "2026-12-24-design-928b50d5f4",
+          "date": "2026-12-24",
+          "title": "Studies in Counting｜一个钟面承载十三种图形实验",
+          "author": "Holographik",
+          "originalDateNote": "2026-12-22（Siteinspire 收录）",
+          "module": "UI设计",
+          "fullText": "用黑色空场、中央白色钟面和周边极小索引建立清晰视觉层级；同一网格与时钟承载不同算术图形。借鉴用固定视觉锚点统一多状态界面。\n\n核验：原站 HTML 与原始封面实看；作者列出十三项算术图形研究，未实测各动画。\n\n热度：截至12月24日无可靠公开播放/点赞。",
+          "verification": "原站 HTML 与原始封面实看；作者列出十三项算术图形研究，未实测各动画。",
+          "limitations": "原站 HTML 与原始封面实看；作者列出十三项算术图形研究，未实测各动画。",
+          "heat": "截至12月24日无可靠公开播放/点赞。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://studiesincounting.com/"
+            },
+            {
+              "label": "收录与作者信息",
+              "url": "https://www.siteinspire.com/website/13702-studies-in-counting"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-design-373a1c4b90",
+          "date": "2026-12-24",
+          "title": "Heaven｜橘色等轴芯片展示算力沙盒",
+          "author": "Heaven 产品团队（设计个人未公布）",
+          "originalDateNote": "2026-12-23（Siteinspire 收录）",
+          "module": "UI设计",
+          "fullText": "白底黑字，橘色层叠芯片被细彩线连入等轴网格。把并行 agent 沙盒用具体设备关系表达，信息留在芯片正面。\n\n核验：原站 HTML 与原始封面实看；未验证并行服务、报价或动态。\n\n热度：截至12月24日无可靠公开播放/点赞。",
+          "verification": "原站 HTML 与原始封面实看；未验证并行服务、报价或动态。",
+          "limitations": "原站 HTML 与原始封面实看；未验证并行服务、报价或动态。",
+          "heat": "截至12月24日无可靠公开播放/点赞。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://heaven.dev/"
+            },
+            {
+              "label": "近期收录",
+              "url": "https://www.siteinspire.com/website/13709-heaven"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-design-fed09b9184",
+          "date": "2026-12-24",
+          "title": "Art Mail Club｜地铁图形语汇构建品牌网页",
+          "author": "Devon Rodriguez / Keep Smiling（设计师未公开）",
+          "originalDateNote": "2026-12-23（Siteinspire 收录）",
+          "module": "UI设计",
+          "fullText": "暗色地铁场景、巨大白字、黄色手绘圈选与底部多色路线把实体寄信主题放进有辨识度的城市语汇；适合参考强品牌的首屏视觉。\n\n核验：原站 HTML 和该站 OG 视觉实看，封面为网站品牌展示版，未实测订阅/动效。\n\n热度：截至12月24日无可靠公开播放/点赞。",
+          "verification": "原站 HTML 和该站 OG 视觉实看，封面为网站品牌展示版，未实测订阅/动效。",
+          "limitations": "原站 HTML 和该站 OG 视觉实看，封面为网站品牌展示版，未实测订阅/动效。",
+          "heat": "截至12月24日无可靠公开播放/点赞。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://artmailclub.keepsmiling.co/"
+            },
+            {
+              "label": "近期收录",
+              "url": "https://www.siteinspire.com/website/13708-art-mail-club"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-design-e3d342c992",
+          "date": "2026-12-24",
+          "title": "Freeland｜透视排列图像的作品集首页",
+          "author": "Bestlooker",
+          "originalDateNote": "2026-11-03（旧作）",
+          "module": "UI设计",
+          "fullText": "黑色界面内散布透视排列的彩色作品图片，大号白色姓名横贯中部成为锚点。作者说明进入内容时3D螺旋随滚动折叠，借鉴固定标题引导深度丰富的媒体内容。\n\n核验：作者模板页、预览 HTML、原始首屏图已看；WebGL折叠为作者说明，未实测。\n\n热度：截至12月24日无可靠公开播放/点赞。",
+          "verification": "作者模板页、预览 HTML、原始首屏图已看；WebGL折叠为作者说明，未实测。",
+          "limitations": "作者模板页、预览 HTML、原始首屏图已看；WebGL折叠为作者说明，未实测。",
+          "heat": "截至12月24日无可靠公开播放/点赞。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/templates/freeland/"
+            },
+            {
+              "label": "作者预览",
+              "url": "https://freeland.framer.website/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-design-fcaf342b9a",
+          "date": "2026-12-24",
+          "title": "Jett｜黑橙分栏的摄影作品集",
+          "author": "Mickael Zimmer",
+          "originalDateNote": "2026-09-18（11-28更新，旧作）",
+          "module": "UI设计",
+          "fullText": "黑色文字区与高饱和橙红侧脸摄影并置，粗体姓名与小字年份拉开层级。摄影、文字与红色细分隔线组成大网格；借鉴将高饱和颜色集中在内容区而不是所有控件。\n\n核验：作者模板、预览 HTML 和真实首屏 OG 图、作者网格展示均实际查看；未测试滚动或组件功能。\n\n热度：截至12月24日无可靠公开播放/点赞。",
+          "verification": "作者模板、预览 HTML 和真实首屏 OG 图、作者网格展示均实际查看；未测试滚动或组件功能。",
+          "limitations": "作者模板、预览 HTML 和真实首屏 OG 图、作者网格展示均实际查看；未测试滚动或组件功能。",
+          "heat": "截至12月24日无可靠公开播放/点赞。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framer.com/marketplace/templates/jett/"
+            },
+            {
+              "label": "作者预览",
+              "url": "https://gojett.framer.website/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-motion-188c121326",
+          "date": "2026-12-24",
+          "title": "Website Transition · 蓝紫光场中的线框到成品",
+          "author": "Ivan Boroja",
+          "originalDateNote": "2026-12-14（原 X 帖）",
+          "module": "UI动效",
+          "fullText": "深色首页的蓝紫光浪越过虚线手机结构，镜头推进到暗色手机轮廓与内部线稿；转到白底、蓝色品牌环和手机竖边，最后拉回首屏。借鉴轮廓到UI内容的显形节奏，非真实AI生成。\n\n核验：实看 7.54 秒 Recent 转载对应视频，按两秒采样；未试玩网站。\n\n热度：Recent 78,088 曝光、280 外链点击（12月24日），非原X播放量。",
+          "verification": "实看 7.54 秒 Recent 转载对应视频，按两秒采样；未试玩网站。",
+          "limitations": "实看 7.54 秒 Recent 转载对应视频，按两秒采样；未试玩网站。",
+          "heat": "Recent 78,088 曝光、280 外链点击（12月24日），非原X播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/ivanboroja/status/2132486781241282925"
+            },
+            {
+              "label": "视频与索引",
+              "url": "https://recent.design/i/wjy5a5w-website-case-study-transition"
+            },
+            {
+              "label": "视频",
+              "url": "https://cdn.recent.design/items/wjy5a5w/0/1370x720.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-motion-34c2e75b1b",
+          "date": "2026-12-24",
+          "title": "Apple Maps Walk-Time Concept · 时间拉伸为地图范围",
+          "author": "Matteo",
+          "originalDateNote": "2026-12-15（原 X 帖）",
+          "module": "UI动效",
+          "fullText": "地图上拉出带时间的定位提示（9→13 分钟），光亮边界随范围改变；地图透视显示海湾与金色路径，再回附近地点集合。把时间参数映射为空间。\n\n核验：15 秒原帖转载视频，约2秒间隔抽样；Apple Maps概念非上线功能，未实测导航。\n\n热度：Recent 77,085 曝光、70 外链点击（12月24日），非原X播放量。",
+          "verification": "15 秒原帖转载视频，约2秒间隔抽样；Apple Maps概念非上线功能，未实测导航。",
+          "limitations": "15 秒原帖转载视频，约2秒间隔抽样；Apple Maps概念非上线功能，未实测导航。",
+          "heat": "Recent 77,085 曝光、70 外链点击（12月24日），非原X播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/matteodotsui/status/2132894539094380596"
+            },
+            {
+              "label": "视频与索引",
+              "url": "https://recent.design/i/28nc9zu-apple-maps-walk-time-concept"
+            },
+            {
+              "label": "视频",
+              "url": "https://cdn.recent.design/items/28nc9zu/0/720x960.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-motion-791c524ab7",
+          "date": "2026-12-24",
+          "title": "Eraser and Broom Clear · 把删除变成材质动作",
+          "author": "Vaibhav Aggarwal",
+          "originalDateNote": "2026-12-19（原 X 帖）",
+          "module": "UI动效",
+          "fullText": "白底文字不是整体淡出，而是立体橡皮按局部位置逐行擦掉，留下细颗粒；扫帚横扫收走碎屑。让删除分为局部状态与物理痕迹清理。\n\n核验：16秒转载视频，0–14秒每2秒抽样；概念非文档功能实测。\n\n热度：Recent 41,029 曝光、52 外链点击（12月24日），非原X播放量。",
+          "verification": "16秒转载视频，0–14秒每2秒抽样；概念非文档功能实测。",
+          "limitations": "16秒转载视频，0–14秒每2秒抽样；概念非文档功能实测。",
+          "heat": "Recent 41,029 曝光、52 外链点击（12月24日），非原X播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/vaibhavdotcv/status/2134244934077292740"
+            },
+            {
+              "label": "视频与索引",
+              "url": "https://recent.design/i/dgbcars-eraser-and-broom-clear"
+            },
+            {
+              "label": "视频",
+              "url": "https://cdn.recent.design/items/dgbcars/0/900x720.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-motion-86c425fe9b",
+          "date": "2026-12-24",
+          "title": "Swipe Button Interactions · 拉链与硬币的滑动确认",
+          "author": "Adi. (@RaotoleAditya)",
+          "originalDateNote": "2026-12-15（原 X 帖）",
+          "module": "UI动效",
+          "fullText": "上方拉链拖过红色布面后原位变绿色 CONFIRMED；中间硬币沿蓝色轨道移动；底部另有橡皮式删除按钮。三个动作共用滑动语法但不同触感。\n\n核验：27.57秒对应视频，前16秒每2秒抽样，未运行真实支付。\n\n热度：Recent 65,516 曝光、50 外链点击（12月24日），非原X播放量。",
+          "verification": "27.57秒对应视频，前16秒每2秒抽样，未运行真实支付。",
+          "limitations": "27.57秒对应视频，前16秒每2秒抽样，未运行真实支付。",
+          "heat": "Recent 65,516 曝光、50 外链点击（12月24日），非原X播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/RaotoleAditya/status/2132816431041626446"
+            },
+            {
+              "label": "视频与索引",
+              "url": "https://recent.design/i/vtyp8xl-swipe-button-interactions"
+            },
+            {
+              "label": "视频",
+              "url": "https://cdn.recent.design/items/vtyp8xl/0/802x720.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-motion-d7431d2bdf",
+          "date": "2026-12-24",
+          "title": "Pixel Pack Opening · 卡包解体与奖励聚合",
+          "author": "Ayoub kada",
+          "originalDateNote": "2026-12-11（原 X 帖）",
+          "module": "UI动效",
+          "fullText": "并置手机演示发光卡包、全息卡片和黑色/亮色像素碎块；末段金币散落。借鉴粒子到结果时保留同一个深色界面和领取状态。\n\n核验：4.7秒并置视频每2秒抽样；Three.js由作者索引描述，未实测拆卡/交易。\n\n热度：Recent 81,979 曝光、96 外链点击（12月24日），非原X播放量。",
+          "verification": "4.7秒并置视频每2秒抽样；Three.js由作者索引描述，未实测拆卡/交易。",
+          "limitations": "4.7秒并置视频每2秒抽样；Three.js由作者索引描述，未实测拆卡/交易。",
+          "heat": "Recent 81,979 曝光、96 外链点击（12月24日），非原X播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/Ayoubka_/status/2131434093665526140"
+            },
+            {
+              "label": "视频与索引",
+              "url": "https://recent.design/i/ys6jgvf-pixel-pack-opening-app"
+            },
+            {
+              "label": "视频",
+              "url": "https://cdn.recent.design/items/ys6jgvf/0/720x720.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-motion-9775683bc0",
+          "date": "2026-12-24",
+          "title": "Dune Summon Button · 沙粒在按钮边缘出没",
+          "author": "jhey",
+          "originalDateNote": "2026-12-11（原 X 帖）",
+          "module": "UI动效",
+          "fullText": "沙色平面中央胶囊按钮保持位置，文字和右侧图标由砂感细粒逐步显清；悬停与按下时局部浮尘和软影环绕控件。让材质反馈服务于按键边界。\n\n核验：25.4秒对应视频前16秒每2秒抽样；未运行交互原型。\n\n热度：Recent 85,628 曝光、76 外链点击（12月24日），非原X播放量。",
+          "verification": "25.4秒对应视频前16秒每2秒抽样；未运行交互原型。",
+          "limitations": "25.4秒对应视频前16秒每2秒抽样；未运行交互原型。",
+          "heat": "Recent 85,628 曝光、76 外链点击（12月24日），非原X播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/jh3yy/status/2131481831472001173"
+            },
+            {
+              "label": "视频与索引",
+              "url": "https://recent.design/i/f1kx8g8-dune-summon-button"
+            },
+            {
+              "label": "视频",
+              "url": "https://cdn.recent.design/items/f1kx8g8/0/720x720.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-motion-575a883540",
+          "date": "2026-12-24",
+          "title": "Orbiwatch Take it Apart · 3D 结构拆解与部件聚焦",
+          "author": "Vlad Kutepov",
+          "originalDateNote": "2026-12-08",
+          "module": "UI动效",
+          "fullText": "地球上方完整望远镜→外盖与主体分解→聚焦镜面、右侧部件信息→Apollo 内舱。适合车机3D车辆部件查看，整体/拆解保持观察对象，详情用镜头聚焦。\n\n核验：15.5秒原片每2秒抽样；作者说明滑杆、部件点击，未实测实际站点。\n\n热度：Contra 12月24日网页索引0浏览、0赞。",
+          "verification": "15.5秒原片每2秒抽样；作者说明滑杆、部件点击，未实测实际站点。",
+          "limitations": "15.5秒原片每2秒抽样；作者说明滑杆、部件点击，未实测实际站点。",
+          "heat": "Contra 12月24日网页索引0浏览、0赞。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/POUP7QM3-orbiwatch-take-it-apart-dec-2026-product-design"
+            },
+            {
+              "label": "原片",
+              "url": "https://media.contra.com/video/upload/fl_progressive/c_limit,q_auto:best,w_600/db9xu1vo9jetjeco2jtj.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-motion-9a63ff4a85",
+          "date": "2026-12-24",
+          "title": "Whirp · 跳绳运动体验与实时数据",
+          "author": "Jack R. / RonDesignLab",
+          "originalDateNote": "2026-12-23",
+          "module": "UI动效",
+          "fullText": "荧光色运动画面漂浮半透明红色挑战卡与器材选择卡，随后过渡倾斜手机的跳绳统计仪表；5.6秒见 Double Unders 186与心率152。先表达运动氛围，再明确任务目标，最后数据反馈。\n\n核验：作者原视频7.17秒，抽看约1.8秒和5.6秒；设计展示非实机。\n\n热度：9,444浏览·95赞·36收藏，Dribbble Shot Details，12月24日",
+          "verification": "作者原视频7.17秒，抽看约1.8秒和5.6秒；设计展示非实机。",
+          "limitations": "作者原视频7.17秒，抽看约1.8秒和5.6秒；设计展示非实机。",
+          "heat": "9,444浏览·95赞·36收藏，Dribbble Shot Details，12月24日",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/28003769-Whirp-Jump-Rope-Training-App-UI-UX-Design"
+            },
+            {
+              "label": "原视频",
+              "url": "https://cdn.dribbble.com/userupload/50039805/file/large-117b6bd55b165549ae08741621997a7b.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-motion-aebd973a9c",
+          "date": "2026-12-24",
+          "title": "AI Networking · 私人人脉工作台",
+          "author": "NexUX Product / Nexux Lab",
+          "originalDateNote": "2026-12-23",
+          "module": "UI动效",
+          "fullText": "把AI关系维护拆成同尺度屏幕：首页覆盖波浪形紫色层和橙色进度，人物Priya的详情页及邮件草稿，强调角色→关系→行动的视觉链条。可借鉴同一人物跨页保留身份标识。\n\n核验：52.16秒原视频抽样已见三屏，具体切换首尾及真实AI功能未验证。\n\n热度：7,611浏览·110赞·59收藏，Dribbble Shot Details，12月24日",
+          "verification": "52.16秒原视频抽样已见三屏，具体切换首尾及真实AI功能未验证。",
+          "limitations": "52.16秒原视频抽样已见三屏，具体切换首尾及真实AI功能未验证。",
+          "heat": "7,611浏览·110赞·59收藏，Dribbble Shot Details，12月24日",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/28003226-AI-Networking-App-Personal-CRM-Mobile-App-Design"
+            },
+            {
+              "label": "原视频",
+              "url": "https://cdn.dribbble.com/userupload/50038137/file/large-a74d02c3b17d21dbcdb657084755d99f.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-motion-4474c17a2e",
+          "date": "2026-12-24",
+          "title": "Amado · AI工作流界面分支",
+          "author": "Dipa UI/UX / Dipa Inhouse",
+          "originalDateNote": "2026-12-23",
+          "module": "UI动效",
+          "fullText": "约9秒展示两组页面，约29秒进入深色模块和独立白色工作流面板，Stock available? 分出 Yes/No。前者给空间结构，后者明确任务依赖。借鉴AI互联路径的层次，而非通用旋转等待。\n\n核验：作者约41秒原视频抽看9秒、29秒；设计概念而非实测AI自动化。\n\n热度：6,311浏览·52赞·10收藏，Dribbble Shot Details，12月24日",
+          "verification": "作者约41秒原视频抽看9秒、29秒；设计概念而非实测AI自动化。",
+          "limitations": "作者约41秒原视频抽看9秒、29秒；设计概念而非实测AI自动化。",
+          "heat": "6,311浏览·52赞·10收藏，Dribbble Shot Details，12月24日",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/28004049-Amado-AI-Workflow-Automation-Landing-Page-Design"
+            },
+            {
+              "label": "原视频",
+              "url": "https://cdn.dribbble.com/userupload/50040579/file/large-1b445d86526d7cb04ccec1cdd4a6e3d5.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-motion-50fc615811",
+          "date": "2026-12-24",
+          "title": "DEX · 三资产比较与风险滑块",
+          "author": "Monty Hayton",
+          "originalDateNote": "2026-12-23",
+          "module": "UI动效",
+          "fullText": "点阵背景固定，中央黑色圆角内容区在空壳和完整资产比较视觉间切换，完整状态三张资产卡、预算发光滑条及风险价格。借鉴渐次解析时锁住外轮廓与基线。\n\n核验：30.42秒原视频抽样见空黑壳及完整面板；未确认全部生成先后顺序，非真实数据比较。\n\n热度：3,338浏览·26赞·1收藏，Dribbble Shot Details，12月24日",
+          "verification": "30.42秒原视频抽样见空黑壳及完整面板；未确认全部生成先后顺序，非真实数据比较。",
+          "limitations": "30.42秒原视频抽样见空黑壳及完整面板；未确认全部生成先后顺序，非真实数据比较。",
+          "heat": "3,338浏览·26赞·1收藏，Dribbble Shot Details，12月24日",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/28003452-DEX-Asset-Compare-Sheet"
+            },
+            {
+              "label": "原视频",
+              "url": "https://cdn.dribbble.com/userupload/50038796/file/large-79835354735e113ede84541592fa4c46.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-motion-ff22bad967",
+          "date": "2026-12-24",
+          "title": "Web Performance · 数据到全球实时视图",
+          "author": "UIX Maruf Hossen",
+          "originalDateNote": "2026-12-23",
+          "module": "UI动效",
+          "fullText": "开场倾斜白色仪表板显示指标，游标查看折线局部信息，约6秒见US地图与Live View Globe。先把流量放入数字/趋势坐标，关注地域时再给空间表达。\n\n核验：26.12秒作者原视频抽样，开场与约6秒已见；实时流量为概念，非后台实测。\n\n热度：1,408浏览·64赞·331收藏，Dribbble Shot Details，12月24日",
+          "verification": "26.12秒作者原视频抽样，开场与约6秒已见；实时流量为概念，非后台实测。",
+          "limitations": "26.12秒作者原视频抽样，开场与约6秒已见；实时流量为概念，非后台实测。",
+          "heat": "1,408浏览·64赞·331收藏，Dribbble Shot Details，12月24日",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/28003831-Web-Performance-Dashboard-Animation-Traffic-User-Analytics"
+            },
+            {
+              "label": "原视频",
+              "url": "https://cdn.dribbble.com/userupload/50039984/file/large-e56e30b175c52c09ef55bb993c4a75a5.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-play-740d79819e",
+          "date": "2026-12-24",
+          "title": "Turn Me On｜从太阳切换到月亮的触感开关",
+          "author": "Shreeraj Narwade",
+          "originalDateNote": "2026-12（Codrops 收录，原发布日期未核实）",
+          "module": "趣味交互",
+          "fullText": "Paper Valley 用一个固定胶囊容器承载纸质山谷，开关从左侧大太阳变成右侧月亮，日夜景观和房屋灯光同时改变。Pull Cord 用红色吊灯和实体拉绳代替普通拨杆。借鉴以一种物理对象的真实状态表达开关，而不是只移动圆点。\n\n核验：云浏览器实测 Paper Valley 开关值0→1，白昼太阳变为夜晚月亮；Pull Cord 从亮态向下拉绳，开关1→0且光熄灭。未核验声音/触觉震动；封面为作者 OG 原作图。\n\n热度：12月24日无可靠公开播放或使用量。",
+          "verification": "云浏览器实测 Paper Valley 开关值0→1，白昼太阳变为夜晚月亮；Pull Cord 从亮态向下拉绳，开关1→0且光熄灭。未核验声音/触觉震动；封面为作者 OG 原作图。",
+          "limitations": "云浏览器实测 Paper Valley 开关值0→1，白昼太阳变为夜晚月亮；Pull Cord 从亮态向下拉绳，开关1→0且光熄灭。未核验声音/触觉震动；封面为作者 OG 原作图。",
+          "heat": "12月24日无可靠公开播放或使用量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://turn-me-on.shreerajnarwade.com/"
+            },
+            {
+              "label": "拉绳开关",
+              "url": "https://turn-me-on.shreerajnarwade.com/#/toggle/pull-cord"
+            },
+            {
+              "label": "作者介绍",
+              "url": "https://tympanus.net/codrops/discover/turn-me-on/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-play-7e3c2ad1e5",
+          "date": "2026-12-24",
+          "title": "Sliced Word｜让文字在网格中错位切片",
+          "author": "Nikolaj Sokolowski",
+          "originalDateNote": "2026-12-17（Codrops 收录，原发布日期未知）",
+          "module": "趣味交互",
+          "fullText": "文字 SHAPES 保留整体字形，网格窗口逐行横移，让笔画错开却仍可辨认。借鉴局部掩模运动而不是整字跳动。\n\n核验：12月24日云端调整 Shift per Row 0.12→0.35，实际字形切片位置改变；14列不变。未验证导出。\n\n热度：12月24日页面显示41爱心。",
+          "verification": "12月24日云端调整 Shift per Row 0.12→0.35，实际字形切片位置改变；14列不变。未验证导出。",
+          "limitations": "12月24日云端调整 Shift per Row 0.12→0.35，实际字形切片位置改变；14列不变。未验证导出。",
+          "heat": "12月24日页面显示41爱心。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://bookofshapes.com/patterns/sliced_word/"
+            },
+            {
+              "label": "收录",
+              "url": "https://tympanus.net/codrops/discover/book-of-shapes/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-play-0e0b41df57",
+          "date": "2026-12-24",
+          "title": "Isobar｜气压改变时流线重新分布",
+          "author": "jccl.me",
+          "originalDateNote": "2026-12-20",
+          "module": "趣味交互",
+          "fullText": "蓝色低压与橙色高压同时控制等压线、动态风粒子和风羽，场变化直接映射到图形。借鉴多个中心控制同一粒子流场，表现天气、互联。\n\n核验：云端实际切换 Twin lows，出现相连的两个低压中心与重排风轨；探针997.2hPa、42kt；原站PNG导出。模拟非真实天气。\n\n热度：12月24日无可靠公开量",
+          "verification": "云端实际切换 Twin lows，出现相连的两个低压中心与重排风轨；探针997.2hPa、42kt；原站PNG导出。模拟非真实天气。",
+          "limitations": "云端实际切换 Twin lows，出现相连的两个低压中心与重排风轨；探针997.2hPa、42kt；原站PNG导出。模拟非真实天气。",
+          "heat": "12月24日无可靠公开量",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://jccl.me/playground/days/2026-12-20-cif12h/index.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-play-d939042b02",
+          "date": "2026-12-24",
+          "title": "Escapement｜不同尺寸的齿轮互相驱动",
+          "author": "jccl.me",
+          "originalDateNote": "2026-12-07（旧作）",
+          "module": "趣味交互",
+          "fullText": "不同大小、颜色的齿轮互相啮合，运动沿链传播，反向旋转与不同速度表达连接关系，适合参考机械反馈。\n\n核验：云端实测 Clock movement→Idler chain，七轮摆钟改成六枚横向相连齿轮；输入45rpm，输出-43.4rpm；可见持续转动，原站PNG导出；未验证工程精度。\n\n热度：12月24日无可靠公开量",
+          "verification": "云端实测 Clock movement→Idler chain，七轮摆钟改成六枚横向相连齿轮；输入45rpm，输出-43.4rpm；可见持续转动，原站PNG导出；未验证工程精度。",
+          "limitations": "云端实测 Clock movement→Idler chain，七轮摆钟改成六枚横向相连齿轮；输入45rpm，输出-43.4rpm；可见持续转动，原站PNG导出；未验证工程精度。",
+          "heat": "12月24日无可靠公开量",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://jccl.me/playground/days/2026-12-07-k11kb3/index.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-play-18f260a88c",
+          "date": "2026-12-24",
+          "title": "Cryostat｜冰晶可回溯的生成过程",
+          "author": "jccl.me",
+          "originalDateNote": "2026-11-26（旧作）",
+          "module": "趣味交互",
+          "fullText": "结晶由中心向外形成，通过底部时间轴回看生长过程；Facet 模式让六角结晶层分明，Aurora 色板从中心薄荷绿过渡青蓝紫。借鉴逐步生成的视觉层次而非用固定百分比冒充真实进度。\n\n核验：云端实际观察结晶从24步/19单元到408步/903单元，随后点 Hex Plate、Facet 和 Aurora，形成色彩分层六边晶格；原站2048×2048 PNG导出；未核验物理准确性。\n\n热度：12月24日无可靠公开量",
+          "verification": "云端实际观察结晶从24步/19单元到408步/903单元，随后点 Hex Plate、Facet 和 Aurora，形成色彩分层六边晶格；原站2048×2048 PNG导出；未核验物理准确性。",
+          "limitations": "云端实际观察结晶从24步/19单元到408步/903单元，随后点 Hex Plate、Facet 和 Aurora，形成色彩分层六边晶格；原站2048×2048 PNG导出；未核验物理准确性。",
+          "heat": "12月24日无可靠公开量",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://jccl.me/playground/days/2026-11-26-70x347/index.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-promo-8b84fd7803",
+          "date": "2026-12-24",
+          "title": "Martel｜同一空间由网格变成可探索世界",
+          "author": "World Labs",
+          "originalDateNote": "2026-12-21（UTC）",
+          "module": "AI产品宣传",
+          "fullText": "深底包围盒呈现树与地形，城市由网格、颗粒逐步填出材质；中段带有蓝色扫描面、白色建筑模型及孤立山间塔楼编辑，后段进入真实质感步行街并绕建筑转动。借鉴让同一空间结构在生成前后可辨认。\n\n核验：原作者81.50秒宣传 MP4 十点抽帧复看；持久三维场景能力为官方描述，未实际调用。\n\n热度：原 X 帖229,942次浏览，WhatShips 12月22日UTC快照，非影片播放量。",
+          "verification": "原作者81.50秒宣传 MP4 十点抽帧复看；持久三维场景能力为官方描述，未实际调用。",
+          "limitations": "原作者81.50秒宣传 MP4 十点抽帧复看；持久三维场景能力为官方描述，未实际调用。",
+          "heat": "原 X 帖229,942次浏览，WhatShips 12月22日UTC快照，非影片播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/theworldlabs/status/2135080019978551330"
+            },
+            {
+              "label": "影片索引",
+              "url": "https://whatships.com/videos/martel-551330/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-promo-8fb5487133",
+          "date": "2026-12-24",
+          "title": "Grok Bot in iMessage｜把群聊决策变成原位投票卡",
+          "author": "Grok Bot",
+          "originalDateNote": "2026-12-22（UTC）",
+          "module": "AI产品宣传",
+          "fullText": "蓝色气泡从旅行提问接到带狗狗海边照片的行程卡；桃色群聊由餐厅讨论接出三个胶囊投票选项，橙色填充反馈选择，再落到计划消息卡。让决策结果回归原聊天。\n\n核验：41秒原作者宣传 MP4十点抽帧复看，未发送消息、预订或操作 iMessage。与此前日历/Slack功能片不同。\n\n热度：原 X 帖587,606次浏览，WhatShips 12月22日UTC快照，非影片播放量。",
+          "verification": "41秒原作者宣传 MP4十点抽帧复看，未发送消息、预订或操作 iMessage。与此前日历/Slack功能片不同。",
+          "limitations": "41秒原作者宣传 MP4十点抽帧复看，未发送消息、预订或操作 iMessage。与此前日历/Slack功能片不同。",
+          "heat": "原 X 帖587,606次浏览，WhatShips 12月22日UTC快照，非影片播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/bot/status/2135437161763844393"
+            },
+            {
+              "label": "影片索引",
+              "url": "https://whatships.com/videos/grok-bot-imessage-763393/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-promo-0f825ebddf",
+          "date": "2026-12-24",
+          "title": "HeyGen Computer｜以角色叙事串联多参考视觉生成",
+          "author": "HeyGen",
+          "originalDateNote": "2026-12-22（UTC）",
+          "module": "AI产品宣传",
+          "fullText": "红色沙发上的动画角色穿过蓝色旋涡进入紫色跑车；多参考输入一幕并排展示角色、场景和素材缩略卡，同一角色跨越水墨、草地、飞行和火箭场景。固定角色锚点，用参考条解释输入。\n\n核验：59.67秒原作者宣传 MP4十点抽帧；未实际生成或确认作品授权/模型细节。\n\n热度：原 X 帖1,107,318次浏览，WhatShips 12月22日UTC快照，非影片播放量。",
+          "verification": "59.67秒原作者宣传 MP4十点抽帧；未实际生成或确认作品授权/模型细节。",
+          "limitations": "59.67秒原作者宣传 MP4十点抽帧；未实际生成或确认作品授权/模型细节。",
+          "heat": "原 X 帖1,107,318次浏览，WhatShips 12月22日UTC快照，非影片播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/HeyGen/status/2135423369830961229"
+            },
+            {
+              "label": "影片索引",
+              "url": "https://whatships.com/videos/heygen-computer-961229/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-promo-e8397fd920",
+          "date": "2026-12-24",
+          "title": "Vivix A1.2｜相机视角里的实时角色交互",
+          "author": "Vivix.AI",
+          "originalDateNote": "2026-12-22（UTC）",
+          "module": "AI产品宣传",
+          "fullText": "老式摄像机REC时间码给出房间定位；红衣角色把参考照片拿到镜头前，问答气泡出现后转身展示背景物件，拉远为全身并根据提示摆姿势。把输入附在取景框边，同时保留镜头与环境锚点。\n\n核验：33秒原作者宣传 MP4十点抽帧；官方标为私人预览，未验证实时、打断或1080p表现。\n\n热度：原 X 帖83,394次浏览，WhatShips 12月22日UTC快照，非影片播放量。",
+          "verification": "33秒原作者宣传 MP4十点抽帧；官方标为私人预览，未验证实时、打断或1080p表现。",
+          "limitations": "33秒原作者宣传 MP4十点抽帧；官方标为私人预览，未验证实时、打断或1080p表现。",
+          "heat": "原 X 帖83,394次浏览，WhatShips 12月22日UTC快照，非影片播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/VivixLabs_HQ/status/2135396256805523833"
+            },
+            {
+              "label": "影片索引",
+              "url": "https://whatships.com/videos/vivix-a1-2-238333/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-promo-1604d301ad",
+          "date": "2026-12-24",
+          "title": "Capy｜轻量品牌符号贯穿工具与社交页面",
+          "author": "Aatman Jain (AJ)",
+          "originalDateNote": "2026-12-20（UTC）",
+          "module": "AI产品宣传",
+          "fullText": "蓝白渐变的快捷键胶囊、白色水豚符号贯穿蓝色 Ship 字样、深色代码画面、手机企业主页和社交页；末端粗字和色块拼接成黑底白字标。同一图形锚点穿过不同材质、屏幕。\n\n核验：7.03秒作者短品牌片十点抽帧；WhatShips归因GPT-6.3 Astra制作，未核实具体流程，非实际AI工具交互demo。\n\n热度：原 X 帖102,335次浏览，WhatShips 12月22日UTC快照，非影片播放量。",
+          "verification": "7.03秒作者短品牌片十点抽帧；WhatShips归因GPT-6.3 Astra制作，未核实具体流程，非实际AI工具交互demo。",
+          "limitations": "7.03秒作者短品牌片十点抽帧；WhatShips归因GPT-6.3 Astra制作，未核实具体流程，非实际AI工具交互demo。",
+          "heat": "原 X 帖102,335次浏览，WhatShips 12月22日UTC快照，非影片播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/aiwithaj_/status/2134638735837065489"
+            },
+            {
+              "label": "影片索引",
+              "url": "https://whatships.com/videos/capy-astra-065489/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-making-d351dc9a76",
+          "date": "2026-12-24",
+          "title": "The Craving Machine｜复古机械传菜机",
+          "author": "Doreen Valencia",
+          "originalDateNote": "2026-12-22",
+          "module": "AI制作动画",
+          "fullText": "三份印尼菜在红白复古机械中传递：炸丸从金属曲槽落下、机械夹移动饺子，最后拉远呈现三层盘子。创作者负责构思、产品一致性与节奏声音设计，用AI生成视频；工具标签 ChatGPT、CapCut，未公开视频模型或原始素材。借鉴连续机械逻辑串联产品。\n\n核验：13.05秒原片六等分抽帧；模型参数及实拍素材未公开，非真实机器演示。\n\n热度：Contra 12月24日页面快照0浏览/0赞。",
+          "verification": "13.05秒原片六等分抽帧；模型参数及实拍素材未公开，非真实机器演示。",
+          "limitations": "13.05秒原片六等分抽帧；模型参数及实拍素材未公开，非真实机器演示。",
+          "heat": "Contra 12月24日页面快照0浏览/0赞。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/LgcPrkeU-the-craving-machine-ai-food-commercial"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-making-f1b31955c4",
+          "date": "2026-12-24",
+          "title": "Endless Matter｜保留有效镜头再修正时间轴",
+          "author": "David Scoggins / SkarsgaardWorks",
+          "originalDateNote": "2026-12-09",
+          "module": "AI制作动画",
+          "fullText": "粘土逐步分解为球群，镜头深入粒子隧道，过渡到微观电光与行星轨道。作者以比赛提供的粘土图为起点；画面太静态时提取原帧，经 Google Flow 做视觉参考，交 Seedance 2.0 在 Figma Weave 重做；Shotcut 人工重排配乐镜头，ChatGPT 辅助寻找边界帧及重定时，作者选片。借鉴局部修补而非整片重生成。\n\n核验：58.709秒原片六等分抽帧及作者过程记录；未复现工作流/核验耗费。\n\n热度：12月24日 Contra 页面8浏览/0赞。",
+          "verification": "58.709秒原片六等分抽帧及作者过程记录；未复现工作流/核验耗费。",
+          "limitations": "58.709秒原片六等分抽帧及作者过程记录；未复现工作流/核验耗费。",
+          "heat": "12月24日 Contra 页面8浏览/0赞。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/cPb6bcPO-endless-matter-cinematic-production-and-ai-workflow-recovery"
+            },
+            {
+              "label": "公开工作流",
+              "url": "https://app.weavy.ai/flow/NJatZ0FPDYKBG3YKMb0gPR"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-making-c874182442",
+          "date": "2026-12-24",
+          "title": "Shape of Me｜用遮挡完成角色形态切换",
+          "author": "Aya Khalifa",
+          "originalDateNote": "2026-12-18",
+          "module": "AI制作动画",
+          "fullText": "粘土孩子被塑成不同职业形态；父母的手覆盖面部后揭开，角色细节更换。作者以提供的粘土球起步，Nano Banana Pro锁定眉眼嘴、Nano Banana 3生成关键帧并带原人物参考，Kling 4.0/Seedance 2.5首尾帧动画，CapCut人工编辑声音。借鉴手部遮挡维护切换连续性。\n\n核验：74.46秒原片六等分抽帧及作者公开流程；未重跑模型。\n\n热度：12月24日 Contra 页面2浏览/0赞。",
+          "verification": "74.46秒原片六等分抽帧及作者公开流程；未重跑模型。",
+          "limitations": "74.46秒原片六等分抽帧及作者公开流程；未重跑模型。",
+          "heat": "12月24日 Contra 页面2浏览/0赞。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/MRlcsQvW-shape-of-me-a-clay-character-finds-his-own-form"
+            },
+            {
+              "label": "公开工作流",
+              "url": "https://app.weavy.ai/flow/pNXtRHV7ivEgdzTUwkIZYZ"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-making-4579826ab7",
+          "date": "2026-12-24",
+          "title": "Ace of the Roaring Sea｜单个起始帧的网球动画",
+          "author": "Dora King (Doraking)",
+          "originalDateNote": "2026-12-19",
+          "module": "AI制作动画",
+          "fullText": "蓝色海上球场与橘红晚霞反差，从球场线、脚部特写、人物回击到俯拍水面波纹，通过镜头远近强化力度。作者称以单个首帧在 TapNow 用 Kling 4.5 Preview 生成45秒网球动漫，并自己导演镜头；中间修正和编辑分工未公开。\n\n核验：45秒作者原片六等分抽样；单首帧为作者归因，未重跑生成。\n\n热度：12月24日 Contra 页面0浏览/0赞；TapNow AI体育动画竞赛参赛作品。",
+          "verification": "45秒作者原片六等分抽样；单首帧为作者归因，未重跑生成。",
+          "limitations": "45秒作者原片六等分抽样；单首帧为作者归因，未重跑生成。",
+          "heat": "12月24日 Contra 页面0浏览/0赞；TapNow AI体育动画竞赛参赛作品。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/kc2rX3OX-ace-of-the-roaring-sea"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-making-9dd5722f51",
+          "date": "2026-12-24",
+          "title": "Hudson West｜Blender 与 AI 辅助建筑电影",
+          "author": "Casey Choron",
+          "originalDateNote": "2026-12-21",
+          "module": "AI制作动画",
+          "fullText": "由外立面切入暖色卧房、木质室内、走廊和阳台。作者在 Blender 构建空间、Cycles渲染，称AI辅助实现接近 Vray/Corona 的风格并辅助交互代码，场地航拍也为生成制作。借鉴以真实3D空间做统一约束，再结合生成素材与交互视图。不是全片图生视频。\n\n核验：137秒作者原片六等分抽帧，作者过程介绍核实，交互站未测试、AI模型未公开。\n\n热度：12月24日 Contra 页面0浏览/0赞。",
+          "verification": "137秒作者原片六等分抽帧，作者过程介绍核实，交互站未测试、AI模型未公开。",
+          "limitations": "137秒作者原片六等分抽帧，作者过程介绍核实，交互站未测试、AI模型未公开。",
+          "heat": "12月24日 Contra 页面0浏览/0赞。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/X3X7l3Lq-hudson-west"
+            },
+            {
+              "label": "交互漫游",
+              "url": "https://legendhouse.io/hudson-west/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "title": "12 月 23 日 UI 与动效设计精选",
