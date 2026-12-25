@@ -1,6 +1,6 @@
 {
   "title": "UI 与动效设计精选",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "modules": [
     "UI设计",
     "UI动效",
@@ -10,6 +10,813 @@
   ],
   "archiveNote": "按原交付日期保存；原作发布日与热度观察日见各案例。历史收录保留当时数量，不用重复案例补足新配额。",
   "days": [
+    {
+      "date": "2026-12-25",
+      "title": "12 月 25 日 UI 与动效设计精选",
+      "fullText": "# 12 月 25 日 UI 与动效设计精选\n\n共 **34** 个案例。UI设计 5、UI动效 13、趣味交互 5、AI产品宣传 5、AI制作动画 6。\n\n优先看：Clipo 2.0（屏幕上的设计卡像真实纸片被剥下、归入画板）；Qamarero 与 Digital Detox（同一位置的灰稿逐区变成完整 UI，前者旧日期未能核实）；Mixfont SVG-1（先搭矢量路径，再填充视觉样式）；Surfing La Paulista（先做 3D 表演与空间约束，再生成成片）。今天的制作动画扩大到创作者、工作室及制作平台的原站，区分影片实看、剧照与作者流程自述。Bilibili 的《赛博英雄传》原片访问遇验证页，未绕过；以已核实的主创文字访谈放入独立阅读，不计为影片案例。\n\n## UI设计（5）\n\n### HUXLEY Saga · 科幻世界观网站\n\n[查看原作](https://www.huxleysaga.com/) · [作品及署名](https://www.awwwards.com/sites/huxley-saga) · Studio Freight · 2026-11-26（Awwwards SOTD；原始上线日未核实）\n\n深蓝金属机械面具特写配红色发光镜头，网页左侧把巨大红色竖排 HUXLEY 字标做成另一条视觉轴；实体表面、发光点和少量信息的关系很鲜明。可借鉴为车载主题开场：用一条高识别的文字轴稳定画面，主体材质负责情绪，不需铺满卡片。\n\n核验：已实际查看 Awwwards 原作提交图、核对工作室及奖项信息；属于已发布网站的项目展示，未实测网站导航或播放完整开场。\n\n热度：Awwwards Site of the Day（2026-11-26），非观看量；独立访问量未公开。\n\n### Monet 100 · 将博物馆做成数字空间\n\n[查看原作](https://100yearsmonet.com/) · [原作提交](https://www.awwwards.com/sites/monet-100) · übernatural / Egor Galiy · 2026-12-06（Awwwards SOTD；原始上线日未核实）\n\n黑色画廊、两侧窄光框、中心水面镜像和纤细高对比衬线标题构成很强的纵深。莫奈作品不是挤在画册网格中，而是让水面变成空间的视觉基底。值得借鉴的是导航信息克制、文字留在远近交汇处，与时间／空间概念 UI 的主体层级关联。\n\n核验：已实际查看 Awwwards 提交的原作画面；页面项目说明与署名核实，实景 WebGL 漫游和完整动画未实测。\n\n热度：Awwwards Site of the Day（2026-12-06），非访问量。\n\n### WTFridge! · 冰箱成为物理界面\n\n[查看原作](https://dribbble.com/shots/27952862-WTFridge-Case-Study) · [在线试玩](https://wtfridge-808.vercel.app/) · Ann Choe · 2026-12-06\n\n不是传统食品清单，而是一扇薄荷绿冰箱门：真实货架区域对应 Fresh、Freezer、Door 切换，磁贴与具象食物插画承担识别。作者作品图左、中、右分别展示冰箱门、食物架与食谱建议面板；对 HMI 的借鉴是让熟悉的物理容器本身就是信息架构，不再叠加一套拟物装饰。\n\n核验：已查看 Dribbble 原作图与详情；正常云端浏览器实际点击试玩冰箱把手，门打开后 Fresh 货架与三分区导航显现；未逐项测试记录/数据持久化。\n\n热度：Dribbble 249 浏览、1 喜欢、0 收藏（2026-12-25 实测），小众原创案例。\n\n### Glowo · 毛绒虚拟宠物和健康记录\n\n[查看原作](https://contra.com/p/BsgEBRlm-glowo-or-a-virtual-pet-for-modern-self-care) · Anita Autorino · 2025-12-09（旧作）\n\n温柔的紫蓝渐变导航和奶油底白卡片构成低压感基调，绿色毛绒小宠物与习惯日志、天气、肌肤折线、任务 XP 同处在组件式布局。作者用角色不同表情承接天气或习惯状态，适合探索座舱助手如何把后台状态转换为角色感知；保持数据卡片可读，不用让全部 UI 一起装饰化。\n\n核验：实见原作项目 UI 组件图；作者明确角色由 Firefly/Nano Banana 扩展生成、Photoshop 精修，并有 Anything 原型。未测试 App 或天气接口。\n\n热度：Contra 搜索原项目页 44 喜欢、1.3K 浏览（约 2026-12-19 抓取）；作者称获挑战赛第一，非影片播放。\n\n### OVUS · 深绿透色的智能戒指健康界面\n\n[查看原作](https://contra.com/p/qZZ2Ub3k-smart-ring-app-uxui-design) · Mateo Szymkowicz · 2024-06-06（Contra 原页发布；旧作）\n\n深绿色雾面背景搭配浅一层的半透明矩形，亮绿仅用于活动柱形、步数进度环及睡眠心率数据；较暗的次级信息自然退后。尤其适合深色仪表和健康卡片：大数字、图表、周状态半圆分别承担不同的扫读层级，而不是每个指标都高亮。\n\n核验：实际查看作者项目中活动手机 UI、组件及运动数据图；项目标注付费委托且交付设计，作者说明戒指三维图由客户供给、动态原型参考 Oura，故这里只收静态界面，不把动效或戒指模型归功于作者，也不声称实际产品可运行。\n\n热度：Contra 原项目页 100 喜欢、2.5K 浏览（约 2026-12-18 抓取）；非 app 使用量。\n\n## UI动效（13）\n\n### Qamarero · 线框依次长成餐饮 UI\n\n[查看原作](https://dribbble.com/shots/21032796-Qamarero-Wireframes-to-UI-animation) · [原片](https://cdn.dribbble.com/userupload/5792145/file/large-0f2cfae3a5f3445aff44b63d6188d837.mp4) · Z1 · 旧作，原页未显示精确发布日期\n\n三张白底餐饮界面在原位置由低保真转为高保真：左端菜单照片先长出，随后第二张菜品大图与珊瑚按钮填入，第三张心形和操作控件补完；灰线框与已完成界面短暂并存。适合把生成进度落实到固定布局内部，而不是整体换图。\n\n核验：原作者 Dribbble 6 秒视频实际逐秒抽帧；为设计过程展示，不是实际 AI 生成。\n\n热度：未核实\n\n### Digital Detox · 两屏灰稿染色成型\n\n[查看原作](https://dribbble.com/shots/5097490-Digital-Detox-app-wireframes-to-UI) · [原始 GIF](https://cdn.dribbble.com/userupload/42025907/file/original-d9d9167b7d9c39802dd2438296f2aed6.gif) · Natalka Smoczynska / App'n'roll · 旧作，原页日期未核实\n\n并列的统计手机界面不位移，灰色线稿与彩色 UI 短暂并存，白灰稿转为顶部渐变、彩色柱状图、图标与明黄/粉红背景装饰。用同坐标分区显现保持结构可读，适合作为生成式界面的非描边视觉参考。\n\n核验：作者原始 GIF 3.72 秒，逐秒抽帧核验；非真实 AI 生成。\n\n热度：未核实\n\n### Unveil3D Heat Map · 比赛数据长成发光地形\n\n[查看原作](https://contra.com/p/EBXMgNXX-unveil3-d-heat-map-dec-2026-product-design-and-engineering) · [原片](https://media.contra.com/video/upload/fl_progressive/q_auto%3Abest%2Cw_1600/qxngqwrbptwtzspxs7w9.mp4) · Vlad Kutepov · 2026-12-04\n\n场地边界固定，比赛时间推进时蓝色光点不断出现并生成实体状等高线地形，右侧统计跟着累积，约 12 秒起镜头转到斜侧视，热点隆起更明显。适合把空间位置信息、时间推进、发光强度联动表达；不是随机粒子装饰。\n\n核验：作者原片 22.8 秒每 2 秒抽帧；作者明确为虚构球队比赛演示，未实测交互。\n\n热度：Contra 6 浏览/0 赞，12 月 25 日读取的页面数据（非影片播放）\n\n### Clipo 2.0 · 设计灵感像纸片一样从屏幕进入画板\n\n[查看原作](https://clipo.one/) · [作者完整拆解](https://tympanus.net/codrops/2026/12/23/clipo/) · [原站收集演示](https://clipo.one/samples/paper-rolls/collect/import-4x3.mp4) · [官网互动演示](https://hello.clipo.one/) · Chien Pham / Linh Manh / Clipo 团队 · 2026-12-23 设计拆解原文，网站 2.0 年末上线\n\n网站把跨平台设计素材化为带着白线与彩色卡片的透明纸带，绕行实体滚轴，再过渡到 Collect 板。原站演示中鼠标拖起彩色图卡、白色 Drop on a board 浮层展开并把卡片收进文件夹。借鉴：同一个素材以连续形变完成从来源到归档的空间关系，不用中途切换无关缩略图；团队以 Blender 关键帧及几何参数驱动 Web 端重建纸带，报道 hero 压缩约 63KB。 首屏把素材内容画成彩色卷纸穿过滚轮；进入 ONE BOARD FOUR WAYS TO LOOK，实点 GRID，固定文件栏内的内容成为方块网格；点击 MAP，相同素材缩到不同区域，出现分组而非整屏替换。借鉴同一内容跨视图位置转换和固定侧栏锚点。作者另解释 6 个三维区域共享一个 WebGL Canvas。\n\n核验：云浏览器实看首屏，滚动到 Collect，标题遮罩显现且内容替换；原站 import 17.4 秒逐秒抽帧。产品安装/入库未实测。封面是原站公开 OG 画面，显示滚带和浮层。 另外在官网实点 GRID→MAP，看到同素材缩小、分组且侧栏保持；未验证产品安装或 AI 功能。\n\n热度：未核实；Codrops 12 月 23 日团队案例拆解，不当作播放量。\n\n### AI Chat Collection · 对话卡片变成并列编辑区\n\n[查看原作](https://dribbble.com/shots/25536717-AI-Chat-Collection-Layout-Interaction) · [原片](https://cdn.dribbble.com/userupload/19352913/file/large-289ca143b1a2dee1aa14c487cb82e62d.mp4) · Damian Skotzke · 旧作，原页未显示精确发布日期\n\nAI 对话左侧卡片保持为视觉锚点，右面空白工作区从上方主图和题目延伸为正文，随后第三列编辑控件从右侧展开、已生成文章仍留在中间，最后收成窄聊天列。跨状态最好保留生成结果身份和对话锚点，再移动布局边界，而不是整屏重新加载。\n\n核验：原作者 4.5 秒原片实际逐秒抽帧；AI 编辑器布局探索，不是实际生成流程或上架证明。\n\n热度：未核实\n\n### Finexa · 卡片平移与配图隐现同步\n\n[查看原作](https://dribbble.com/shots/25197641-Interactive-Card-Scroll) · [原片](https://cdn.dribbble.com/userupload/17594575/file/large-417c5d938642060f6e7a1ed9eed8ad74.mp4) · Abron Studio · 旧作，原页未显示精确发布日期\n\n标题和右上导航不动，中间深色说明卡、照片卡成对横向轮换，约 3、6、11 秒推进时相邻卡片先变为淡色、当前组再恢复饱和度，进度细线暗示阅读节拍，图片局部缩放不牵动圆角容器。适合宽容器内固定框负形的连续卡片层级提示；和插入删除避让是不同类型。\n\n核验：作者原片 12.53 秒，逐秒抽帧可见四组轮换；概念演示，未实测真实滑动。\n\n热度：未核实\n\n### Wavy · 冲浪匹配按钮的微型星轨反馈\n\n[查看原作](https://contra.com/p/vFcOZlFL-mobile-app-or-wavy-a-surf-app-from-experiment-to-app-store) · [原片](https://media.contra.com/video/upload/fl_progressive/q_auto%3Abest%2Cw_2000/rdwree2loozly9pmffjm.mp4) · [完整设计案例](https://www.barbararezende.com/work/wavy-app) · Barbara Rezende · 2026-06-09（旧作），作者 12 月更新已上线说明\n\n深蓝圆形 Magic Finder 中心图标持续稳定，少量亮点沿倾斜方向掠过边缘；左边荧光绿背景上的手机画面从待匹配到结果卡与问答选择。借鉴：小空间内保留中心按钮实体，通过有限的周边亮点表达处理状态，而不是整块闪烁。\n\n核验：作者原片 10.03 秒抽帧（原片并列界面和按钮放大展示），作者页面报告 12 月已在巴西 App Store 上线；未安装或实测实时海况。\n\n热度：Contra 27 浏览/0 赞，12 月 25 日读取页面数据（非影片播放）\n\n### Train Sun Seat Picker｜把选座时间轴变成车厢里的阳光\n\n[查看原作](https://x.com/peterdev934/status/2135714543082905977) · [视频镜像与作者归属](https://recent.design/i/o0itf4o-train-sun-seat-picker) · [对应视频](https://cdn.recent.design/items/o0itf4o/0/720x720.mp4) · peter (@peterdev934) · 2026-12-23（X 原帖 ID 对应 UTC 日期）\n\n四个座椅在同一真实感车厢里静置；拖动太阳图标从 08:20 经过 08:44，再到 09:14，阳光从左移到右。选 12D 时显示直晒 1 小时 10 分钟，换到 12A 变成 34 分钟。值得借鉴把抽象时间、朝向和信息用同一连续光照关系表达，映射给车载光照/时间类操作。\n\n核验：Recent 条目对应的原帖视频 10 秒，静音逐帧抽查，确认时间、日照入射和左右选座状态变化；这是演示，不确认真实列车数据或功能已上线。\n\n热度：截至 12月25日 Recent 10,175 impressions、16 次外链点击，不是 X 原帖播放量。\n\n### Nadnova｜滚动流程卡在一条弧线上交接\n\n[查看原作](https://nadnova.com/) · [作者过程动效发布](https://dribbble.com/shots/27998062-How-We-Work-Process-Section-Nadnova-Studio-Website) · [对应演示原片](https://cdn.dribbble.com/userupload/50018092/file/b9051861a04bdf182e01bc0bdd449eb3.mp4) · Nadnova Studio · 2026-12-21（Dribbble 原作上传）\n\n在 How we work 段落滚动，步骤 02 居中正立，01 与 03 从左右倾斜探入；继续滚动，02 向左旋走、03 向右上进入，固定的刻度弧线一直存在。借鉴此种中心位置保持可读、两侧卡同时进行连续转场，让流程成为可感知轨迹。\n\n核验：云浏览器实测官网滚动经过第 02 步及 02→03 原位交接，正式 Dribbble 作品 JSON-LD 确认发布日期与对应封面。未测移动端或滚动参数。\n\n热度：12月25日原作页面可见 3 条评论，可靠播放/点赞未知。\n\n### Moveset UI｜把快速充电开关做成像素游戏中的闪电攻击\n\n[查看原作](https://moveset-ui.vercel.app/gallery/) · [作品解读](https://tympanus.net/codrops/discover/moveset-ui/) · [独立开关演示](https://moveset-ui.vercel.app/toggle/) · Justin Finkelman · 2026-12-24（Codrops 收录时间；原站发布日期未核实）\n\n灰色 Fast charge 滑块变黄并滑到右侧；闪电在开关、电池两对象之间建立连接，电池由普通速度进入快速充电，时长文字由 6 h to full 对应改为 40 min to full。借鉴状态反馈不只改开关颜色，而是让能量从操控端流向被控制对象。\n\n核验：云浏览器先关闭 Sound，再实际点击 Fast charge，确认 checked:true、灰到黄和 40 min to full；闪电中间画面为 Codrops 对应原作截图，其他 13 个控件未实测。\n\n热度：截至 12月25日无可靠公开作品播放/点赞。\n\n### Maps AI Booking｜输入胶囊扩成对话，结果留在原处\n\n[查看原作](https://x.com/flowstated/status/2135768473137713225) · [视频镜像与来源](https://recent.design/i/wheo4qa-maps-ai-booking-ui) · [对应视频](https://cdn.recent.design/items/wheo4qa/0/720x720.mp4) · erik (@flowstated) · 2026-12-23（X 原帖 ID 对应 UTC 日期）\n\n小型 Maps 标签展开为输入胶囊，输入 table for two at 8? 后原位长成浮空白色对话卡；蓝色图标和消息气泡构成上下文锚点，Working on it 完成后替换为 Booked for 8, by the window。可借鉴将拖图标、自然语句、生成中和结果共用同一容器的连续变形。\n\n核验：Recent 对应原帖视频 9 秒静音抽查，辨认四个状态。概念动效，未验证任何真实餐厅预约或 Grok/地图功能。\n\n热度：12月25日 Recent 10,070 impressions、4 次外链点击，不是 X 原帖播放量。\n\n### Balloon Art Tool Onboarding｜给设计工具的路径与轮廓充气\n\n[查看原作](https://x.com/zygat3r/status/2135767127487611240) · [视频镜像](https://recent.design/i/z3duoyy-balloon-art-tool-onboarding) · [对应视频](https://cdn.recent.design/items/z3duoyy/0/720x720.mp4) · Leo (@zygat3r) · 2026-12-23（X 原帖 ID 对应 UTC 日期）\n\n像设计协作画布的白底上，彩色光标和选区跟着红色气球造型；气球狗打结成团，逐渐转为轮廓草图，再鼓成光面花朵，蓝绿螺旋包住下方花梗。特别适合参考图形从编辑轮廓向最终材质显现的过程，不等于真实 AI 生成功能。\n\n核验：Recent 对应的视频 15.23 秒静音抽样，看到气球结、花朵线形/轮廓与实体转换，未核实工具实际可运行。\n\n热度：12月25日 Recent 10,817 impressions、35 次外链点击，非 X 实际播放。\n\n### Dessn Splash Screen Experiments｜让登录反馈成为翻页和花开\n\n[查看原作](https://x.com/k_grajeda/status/2135470877588226061) · [镜像条目](https://recent.design/i/kvfinkz-dessn-splash-screen-experiments) · [对应视频](https://cdn.recent.design/items/kvfinkz/0/1152x720.mp4) · Kevin Grajeda (@k_grajeda) · 2026-12-22（X 原帖 ID 对应 UTC 日期）\n\n16 秒展示多个登录首屏实验：红底手写线条、紫绿波纹、蓝底折纸翻开，以及黄底幼苗在 Continue in browser 处长成茂盛花丛，按钮更为 You're in；之后按上午、下午、傍晚呈现不同鲜花。借鉴登录成功与生长表现结合，不必另弹通用进度条。\n\n核验：Recent 对应原帖 16 秒视频静音抽样，核验折页、植物发芽至盛开和时段首屏；多个变体只作为一项案例，不确认上线。\n\n热度：12月25日 Recent 16,035 impressions、48 次外链点击，非 X 原帖播放量。\n\n## 趣味交互（5）\n\n### NOEMA · 粒子宇宙入口\n\n[查看原作](https://creative-lab.moip.ai.kr/) · [作者源码](https://github.com/teamprotofelix/Creative_LAB) · Creative LAB / teamprotofelix · 2026-12-05 项目索引更新；首发未核\n\n38 个实验被组织为黑蓝宇宙中的一圈小节点，中央粒子球与右侧作品卡对应。切到 NAMES 时选中点改变位置及颜色，输入 TIME 后粒子向文字带聚拢、再散回球形。适合参考‘界面内容本身就是星云材质’及空间节点与详情面板的对应关系，不是生成式 AI 实录。\n\n核验：12 月 25 日云浏览器实际点下一项（MINDSCAPE→NAMES，07→08）、输入 TIME 并观察粒子收聚与散开；封面为原页面作品截图。未逐一验证 38 个实验；声音未开启。\n\n热度：VibeCruiser 索引显示 2 GitHub 星，非播放或使用量；实际热度未知。\n\n### Grid Studio · 交点拖动改变整个透视网格\n\n[查看原作](https://grid.berrielbrands.com/) · [作者项目说明](https://tympanus.net/codrops/discover/grid-studio/) · Victor Berriel / BerrielBrands · 2026-12-23 Codrops 收录；首发未核\n\n黑底白线网格不是统一旋转，而是由交点划出多个相邻平面，每个平面的疏密和斜率各自变化。移动交点立即改变空间切分，增加第二点生成局部密集网格；外框仍固定。适合界面避让及以固定外框表现局部空间重排。\n\n核验：12 月 25 日云浏览器实测添加一处、拖动交点、再添加第二处；官方按钮实际导出 4800×3200 PNG，封面来自该次原作导出。未验证 SVG。\n\n热度：入选 Codrops 12 月 23 日精选；访问数据未公布。\n\n### Flow Field Dashes · 格点短线随场旋转\n\n[查看原作](https://maxpfennig.haus/flow-field-dashes/) · [作者源码](https://github.com/mxpf/flow-field-dashes) · Max Pfennig（@mxpf） · 2026-12-06 索引更新；首发未核\n\n规整的黑色短线以方向和粗细表达持续流动；保留固定格点，切换 Vortex 形成涡旋，Spiral bands 令粗细呈不同明暗带。适合对固定单元阵列进行连续变化，用少量变量制造空间运动而不必让所有对象移位。\n\n核验：12 月 25 日云浏览器实测 Flow field→Vortex、Uniform→Spiral bands，并按 Pause 观察已暂停状态；封面是原作画布裁出的截图，PNG 导出未取得回执。\n\n热度：原站未公布浏览及点赞数据。\n\n### Tilt · 可即时搭建的霓虹弹珠台\n\n[查看原作](https://jccl.me/playground/days/2026-12-24-pjngzu/index.html) · [原发布归档](https://jccl.me/playground/) · jccl.me（Daily Playground） · 2026-12-24\n\n黑色竖向弹珠台用粉红环形碰撞点、黄色目标、紫色弹板和银白球表达不同物理功能；Build 画布加入部件后回到 Play 模式可立即试玩。球运动带有短拖尾，撞中目标点亮并计分，物理反馈同时表达操作结果。\n\n核验：12 月 25 日云浏览器实测 Build 放置一个 Bumper（Elements 16→17）并切回 Play，长按发射，银球沿导轨上行，随后积分 0→1000、Targets lit 2/5；封面是原作试玩区域截图。未测试触屏和完整一局。\n\n热度：作品页未公布访问量。\n\n### Galley · 让两种自动折行规则在画面中直接对比\n\n[查看原作](https://jccl.me/playground/days/2026-12-23-ru35l5/index.html) · [原发布归档](https://jccl.me/playground/) · jccl.me（Daily Playground） · 2026-12-23\n\n并排展示同一段文字的贪心式与全段优化式折行，同样的容器宽度下换行、断字和空白分布明显不同。热度色块与蓝色竖向痕迹显示过紧或过松以及空白河流。可借鉴到规则驱动的卡片阵列，观察不同折行方案，而不是只比较最终照片。\n\n核验：12 月 25 日实测 Total-fit→Compare，缩窄 Measure 后双列各 14 行，但字词断点、留白带不同。封面为原作左右对比截图。不能仅凭一次样本证明算法普遍优劣。\n\n热度：原作未公布热度数据。\n\n## AI产品宣传（5）\n\n### Mixfont SVG-1 · 从提示词到可编辑线稿\n\n[查看原作](https://x.com/ericlu/status/2135863856505446695) · [影片索引](https://whatships.com/videos/mixfont-svg-1-466695/) · Eric Lu / Mixfont · 2026-12-23（UTC）\n\n彩色成品围绕 any idea 字样切入，黄色画布上从鞋侧视线稿、路径计数过渡到彩色插画，后段显示同角色在不同环境中的系列图，再用超大彩色弧线强调矢量缩放。把生成过程拆成路径结构与视觉填充，可借鉴于生成式 UI。\n\n核验：原发布片48秒，均匀抽查10帧；产品速度与一致性为片方展示，未独立跑模型。\n\n热度：What Ships 索引20,384（2026-12-24 07:37 UTC；非本页播放量）\n\n### Blink · 从想法生成网页与研究应用\n\n[查看原作](https://contra.com/p/mRQ6W6Oq-blink-or-ai-app-builder-launch-video) · Bohdan Serdiuk / Flashmotion · 2026-12-19（作品页）\n\n暗底依次点亮构建前端、提示词和 Agent 工具的完成标记，再展示黑色工作区内白色预览从等待文字发展成粉色复古网页；另一段发光输入框提交问题后生成带来源的研究文字。阶段标记与固定预览位置令生成结果具有连续空间锚点。\n\n核验：作者公开宣传片55.253秒，均匀抽查10帧及作者说明；未实测生成速度或功能。 本次为另一作者与影片，非11月20日的 Flowjam 品牌片。\n\n热度：Contra 12月25日作品页3 views、0 like，非影片播放量。\n\n### GameAnalytics MCP · 数据如何进入代理\n\n[查看原作](https://contra.com/p/NOsbR6WO-motion-design-product-video-with-ui-animation) · Nikita Skopych / Impact Frames · 2026-12-17（作品页）\n\n薄荷与淡紫柔光中，Session/Event/Revenue 三类数据先做成柔光点，再组成环绕球形的点阵 SEARCH；下半段从输入提示切到工具图标连接、流失提问、白色研究报告。抽象数据隐喻和具体产出承接，适合表达 AI 数据互联。\n\n核验：作者公开片57.173秒，10帧抽查；未实测 MCP 连接或报告结果。\n\n热度：Contra 12月25日作品页16 views、0 like，非影片播放量。\n\n### Bionic for iOS · 手机与桌面 Agent 的角色化连接\n\n[查看原作](https://x.com/bionic/status/2135462592231727417) · [影片索引](https://whatships.com/videos/bionic-ios-727417/) · Bionic · 2026-12-22（UTC）\n\n实拍手持手机进入黑色舞台，紫色像素角色切换戴安全帽的 Remote 和魔法帽；任务标签与手机、电脑等设备轮廓围绕角色散开，再回到选择 Work MacBook 的手机 UI。角色变装表达模式切换、设备轮廓表达连接关系。\n\n核验：原发布片29.867秒，10帧抽查；非实际远控性能测试。\n\n热度：What Ships 原帖索引16,555（2026-12-22 21:00 UTC；非本页播放量）\n\n### Madison · 广告 Agent 的提案与批准\n\n[查看原作](https://x.com/zernio/status/2135752791541121082) · [影片索引](https://whatships.com/videos/madison-211082/) · Zernio · 2026-12-23（UTC）\n\n白底输入和广告指标面板切到黑底确认操作：Pause Brand search 卡片底部以绿字 Approved 强调由人批准；技能卡形成代理工具连接网络，结尾金属标识。状态卡表达代理建议、人工确认、随后执行。\n\n核验：50秒原影片10帧静默抽查，未测试真实广告账户或自动化能力。\n\n热度：What Ships 原帖索引68,019（2026-12-24 07:37 UTC；非本页播放量）\n\n## AI制作动画（6）\n\n### Spare a Thought for Santa · AI建模接回手工角色动画\n\n[查看原作](https://www.framestore.com/work/spare-thought-santa) · [原片](https://www.youtube.com/watch?v=ADTX5kp7f1Y) · [官方拆解](https://www.youtube.com/watch?v=7RTxwXXhrJU) · Framestore Design Studio / 导演 Ric Comline · 2026-12-15\n\n用 AI 建立 Santa 的基础几何，而不是让视频模型决定角色演技；艺术家继续精修模型、绑定、手工动画，环境生成以原画和艺术指导为输入，最终通过传统合成统一镜头。原官网剧照里角色坐在壁炉旁，暖灯、冷蓝窗光和地毯构成鲜明空间层次；官方分解封面还保留倒立跌入壁炉的原画。对有角色资产的团队尤其有价值：把 AI 放在基底及场景生成，保留可编辑表演及可控镜头；官方未公开具体 AI 模型版本。\n\n核验：已查看官网作品原图和分解封面、官网工作流及制作名单；YouTube 成片/拆解链接真实，未完整播放。\n\n热度：成片 YouTube 搜索索引（约 2026-12-19）3,793 次观看、67 赞；非 12-25 实时计数。\n\n### Surfing La Paulista · 先动捕和小车几何，再生成夜景\n\n[查看原作](https://magazine.reallusion.com/2026/12/24/2026-virtual-production-summit-reallusion-555-studios-pioneer-3d-guided-ai-in-brazil/amp/) · [原始成片](https://videopress.com/embed/bDzrmGQR) · [原分镜](https://magazine.reallusion.com/wp-content/uploads/2026/12/image-d27e42ce.jpeg) · [3D导引图](https://magazine.reallusion.com/wp-content/uploads/2026/12/3D-Guided-AI-Workflow-1024x572.jpg) · Enoc Burgos / Juan Fernando Collazos，Reallusion × 555 Studios · 2026-12-24（12-11 工作坊）\n\n先编三段分镜，再以不同角度均匀照明照片建立 Carlos Vecchi 的数字替身及身份参考；Vicon 捕捉动作，CC5/Headshot 3 与 iClone 8 处理角色、车辆和摄影机，AI Studio/Seedance 2.5 以 3D 表演、首尾帧及真实街景作为生成条件。成片由雨夜街道切驾驶位、车顶站立、人物特写再到城市俯视。将图像模型和姿态控制分开：简单车身、透视网格/地板也能保证动作与物体接触，这是比只改提示词更有用的结构输入。\n\n核验：读取官方合作团队制作说明、原始分镜和 3D 导引对照；原片实际抽查每2秒画面，36.309秒（静音视觉采样）。未重做工作流。\n\n热度：原站 12-25 未公开成片播放或点赞数；不能把会议参与人数当播放量。\n\n### The Hollows at the Storm Bell · 灰模对照验证生成走位\n\n[查看原作](https://aaronorelup.com/ledger/previs-film-flow/) · [灰模vs生成结果](https://aaronorelup.com/media/previs-film-flow/s04-side-by-side.mp4) · [完整片及红线](https://aaronorelup.com/media/previs-film-flow/hollows-red-outline.mp4) · Aaron Orelup · 2026-10-16（旧作拆解）\n\n作者先为角色、道具、场景画统一风格参考，适合可视化而非文字描述的镜头用 Blender 灰模预演，其他镜头直接生成；MiniMax-H3 依据预演、风格图片和分镜指令生成。Claude 自动做红线轮廓叠加/灰模与成片并排，人负责参考修正、动作和取舍。6 秒并排片能看到灰模中的穹顶、人物及动作走位大致对应暗金色最终画面；72.2 秒原成片有红色轮廓标记哪些镜头受3D引导。参考做法：将布局及相机从审美描述分离，结果与灰模对齐逐镜检查；作者的小样控制强度实验不可等同所有模型的通用参数。\n\n核验：已读作者原文，实际查看两条原站 MP4（72.2s 与 6s，静音每2秒取帧），未重做。\n\n热度：作者官网无可核实播放/赞数（12-25）。\n\n### The Santa Tracker · Claude 编程制作可编辑的 3D 动画\n\n[查看原作](https://www.cleardigital.com/insights/video/santa-tracker-3d-animated-film-behind-the-build) · [原片](https://www.youtube.com/watch?v=RyKpod6IMmg) · [电脑屏幕镜头](https://media.cleardigital.com/app/uploads/2026/12/santa-tracker-page-in-the-film.webp) · Steve Ohanians / Clear Digital，角色设计 Danny Halvorson · 2026-12-03\n\n粉色长毛吉祥物 Specs 在电脑前，先看到角色泄气再到拉电缆。作者先做好角色绑定和毛发（作者称约230万根毛发），准备明确逐镜故事和长度，让 Claude Fable 5.2 通过 Python 在 Blender 建真实模型、灯光、镜头与动画，再通过 RunPod 渲染。之后按时间轴逐条导演反馈；片中电脑 UI 由真实网页逐帧渲成 1,661 张画面放进玻璃屏，并保留角色倒影。借鉴：关键角色先锁资产，AI 改代码/镜头而非整体重抽；UI 实体屏幕保留其真实时间与物理反射。2分23秒成片及流程由作者公开；具体数值是作者从文件统计，非独立审计。\n\n核验：实际查看作者官网0:25.4、0:30.7等原镜头剧照及屏幕反射图；源 YouTube 在本轮未成功播放，不把静态帧当连续动作实测。\n\n热度：原站未公开播放量（12-25）。\n\n### Four Days, Ninety Seconds · 四角色 Agent 的一致性流水线\n\n[查看原作](https://www.jimmy.hk/blog/ai-short-film-pipeline/) · [原始视频](https://www.jimmy.hk/media/ep001/episode_001_v4.mp4) · [作者 YouTube Shorts](https://www.youtube.com/shorts/V1NCMs2Q8cc) · Jimmy Chung / Skytech Creations · 2026-10-31 拆解；成片 2026-11-23 发布（旧作）\n\n90秒竖屏中华风Q版妈祖与小朋友：四个 Agent 不互相直接调用，而通过看板交接，编剧拆20镜；插画员参考图生成每镜首尾帧；动画员生成4–5秒段；QA对固定角色表做轮廓/色彩检查并用内容哈希查重复。作者记载缓存被清空导致服饰从红变粉、整集返工；后来把参考图跟剧集一起版本化。遇视频接口失败采用 FFmpeg 平移变焦和淡切，作者明确承认那段是动效而不是角色动画。可借鉴：为生产制定可验收资产锁、失败回退，不以工具自动生成代替质量判断。具体模型版本未披露。\n\n核验：作者原站视频实际抽查画面每5秒；ffprobe视频长90.000秒、768×1344（音轨约95秒，未播放）；文字工序与失败归因是作者自述。\n\n热度：未核到原作者公开播放/赞数（12-25）。\n\n### TRUE NORTH · 多视图角色参考和角色导向特写\n\n[查看原作](https://arcanewiz.com/how-i-made-true-north-ai-short-film/) · [原片](https://www.youtube.com/watch?v=9PAOGcPtwko) · [幕后制作](https://www.youtube.com/watch?v=jDvohxyk_eg) · [角色多视图](https://arcanewiz.com/wp-content/uploads/2026/11/arc1885-tn-son-sheet-1280.webp) · Daniel Atzil / ArcaneWiz · 2026-12-12 制作文章（12-21更新）\n\n父子记忆主题短片，先以 GPT 设计角色前侧后视及衣服细节，Magnific 生成基础画面，大部分视频由 Dreamina 内的 Seedance 2.5 生成；OpenArt DIRECTOR 辅助重整故事，Topaz 放大、CapCut 剪制作纪录。官网雪湿森林俯拍中父子前后分开，细小人物与深色树干建立纵深，参考表有多个方向的衣服和面部。作者坦言最难的是在雪上画 X 的动作；学习重点是拆开角色参考、精确接触动作与镜头构图，而非把故事提示直接扔给视频模型。\n\n核验：读取导演制作流程，实际查看原始剧照及角色多视图；YouTube 原片与4:33幕后均已查到作者链接，本轮未完整播放。\n\n热度：原站未显示播放/赞数（12-25）。\n\n## 延伸阅读（不计入案例）\n\n### 手绘不是绕路｜《赛博英雄传》主创如何让生成服从构图\n\nKino 刷子 / AI新榜（新浪转载） · 2026-09-07（旧文） · [原文访谈](https://finance.sina.com.cn/wm/2026-09-07/doc-iniqyvru9636832.shtml) · [原片入口（本期未核验播放）](https://www.bilibili.com/video/BV1Bng369Ets/)\n\n赵彬与团队访谈里最值得复用的不是生成次数，而是控制方法：多人镜头先用不同颜色的区块锁定各角色站位、朝向；复杂夜景先明确光能照到哪里、人物和阴影的位置；角色失真时单独修正偏离的参考图，再回到镜头生成。团队称用 Seedance 生成并配合传统分镜、美术设计、人工筛选与后期。可转成设计提效方案：让模型先读一张描述空间关系的图，而非靠反复增加形容词。原文已阅读；原片播放与封面本期未核验，制作数量、耗时均为采访口径，不作为实测成绩。\n\n### 把 Apple 的流体交互原则移植到 Web，什么时候才该用弹簧？\n\nHiruna Gallage · 2026-12-11 · [作者原文](https://www.hiruna.dev/blog/apple-s-fluid-interface-principles-translated-to-the-web) · [Apple Motion 指南](https://developer.apple.com/design/human-interface-guidelines/motion)\n\n文章审查的是作者自己的网站：同一 700 ms、cubic-bezier(0.22, 1, 0.36, 1) 入场曲线被使用 23 次；作者发现部分手势反馈在未指定参数时仍由 Framer Motion 默认弹簧处理。真正需要判断的是能否中途再抓、重定向和沿用当前状态，而不是所有内容都套物理曲线。另一处经验是 CSS 减少动态效果的规则覆盖不到 JavaScript 主动更新值的动画，作者因此把 28 px 位移取消，保留短透明度反馈，并报告更新了全站配置。借鉴：在动效规范中区分可中断的连续手势与单次入场，并独立验证系统减弱动态设置。已读作者原文及 Apple 指南正文（明确建议动作符合手势预期、尽可能允许取消动画）；作者的代码计数与库行为是其自查，不是 iOS 系统参数或本期实测。\n",
+      "cases": [
+        {
+          "id": "2026-12-25-design-74aab392a4",
+          "date": "2026-12-25",
+          "title": "HUXLEY Saga · 科幻世界观网站",
+          "author": "Studio Freight",
+          "originalDateNote": "2026-11-26（Awwwards SOTD；原始上线日未核实）",
+          "module": "UI设计",
+          "fullText": "深蓝金属机械面具特写配红色发光镜头，网页左侧把巨大红色竖排 HUXLEY 字标做成另一条视觉轴；实体表面、发光点和少量信息的关系很鲜明。可借鉴为车载主题开场：用一条高识别的文字轴稳定画面，主体材质负责情绪，不需铺满卡片。\n\n核验：已实际查看 Awwwards 原作提交图、核对工作室及奖项信息；属于已发布网站的项目展示，未实测网站导航或播放完整开场。\n\n热度：Awwwards Site of the Day（2026-11-26），非观看量；独立访问量未公开。",
+          "verification": "已实际查看 Awwwards 原作提交图、核对工作室及奖项信息；属于已发布网站的项目展示，未实测网站导航或播放完整开场。",
+          "limitations": "已实际查看 Awwwards 原作提交图、核对工作室及奖项信息；属于已发布网站的项目展示，未实测网站导航或播放完整开场。",
+          "heat": "Awwwards Site of the Day（2026-11-26），非观看量；独立访问量未公开。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.huxleysaga.com/"
+            },
+            {
+              "label": "作品及署名",
+              "url": "https://www.awwwards.com/sites/huxley-saga"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-design-35608c4537",
+          "date": "2026-12-25",
+          "title": "Monet 100 · 将博物馆做成数字空间",
+          "author": "übernatural / Egor Galiy",
+          "originalDateNote": "2026-12-06（Awwwards SOTD；原始上线日未核实）",
+          "module": "UI设计",
+          "fullText": "黑色画廊、两侧窄光框、中心水面镜像和纤细高对比衬线标题构成很强的纵深。莫奈作品不是挤在画册网格中，而是让水面变成空间的视觉基底。值得借鉴的是导航信息克制、文字留在远近交汇处，与时间／空间概念 UI 的主体层级关联。\n\n核验：已实际查看 Awwwards 提交的原作画面；页面项目说明与署名核实，实景 WebGL 漫游和完整动画未实测。\n\n热度：Awwwards Site of the Day（2026-12-06），非访问量。",
+          "verification": "已实际查看 Awwwards 提交的原作画面；页面项目说明与署名核实，实景 WebGL 漫游和完整动画未实测。",
+          "limitations": "已实际查看 Awwwards 提交的原作画面；页面项目说明与署名核实，实景 WebGL 漫游和完整动画未实测。",
+          "heat": "Awwwards Site of the Day（2026-12-06），非访问量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://100yearsmonet.com/"
+            },
+            {
+              "label": "原作提交",
+              "url": "https://www.awwwards.com/sites/monet-100"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-design-5469559201",
+          "date": "2026-12-25",
+          "title": "WTFridge! · 冰箱成为物理界面",
+          "author": "Ann Choe",
+          "originalDateNote": "2026-12-06",
+          "module": "UI设计",
+          "fullText": "不是传统食品清单，而是一扇薄荷绿冰箱门：真实货架区域对应 Fresh、Freezer、Door 切换，磁贴与具象食物插画承担识别。作者作品图左、中、右分别展示冰箱门、食物架与食谱建议面板；对 HMI 的借鉴是让熟悉的物理容器本身就是信息架构，不再叠加一套拟物装饰。\n\n核验：已查看 Dribbble 原作图与详情；正常云端浏览器实际点击试玩冰箱把手，门打开后 Fresh 货架与三分区导航显现；未逐项测试记录/数据持久化。\n\n热度：Dribbble 249 浏览、1 喜欢、0 收藏（2026-12-25 实测），小众原创案例。",
+          "verification": "已查看 Dribbble 原作图与详情；正常云端浏览器实际点击试玩冰箱把手，门打开后 Fresh 货架与三分区导航显现；未逐项测试记录/数据持久化。",
+          "limitations": "已查看 Dribbble 原作图与详情；正常云端浏览器实际点击试玩冰箱把手，门打开后 Fresh 货架与三分区导航显现；未逐项测试记录/数据持久化。",
+          "heat": "Dribbble 249 浏览、1 喜欢、0 收藏（2026-12-25 实测），小众原创案例。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/27952862-WTFridge-Case-Study"
+            },
+            {
+              "label": "在线试玩",
+              "url": "https://wtfridge-808.vercel.app/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-design-2eff02e408",
+          "date": "2026-12-25",
+          "title": "Glowo · 毛绒虚拟宠物和健康记录",
+          "author": "Anita Autorino",
+          "originalDateNote": "2025-12-09（旧作）",
+          "module": "UI设计",
+          "fullText": "温柔的紫蓝渐变导航和奶油底白卡片构成低压感基调，绿色毛绒小宠物与习惯日志、天气、肌肤折线、任务 XP 同处在组件式布局。作者用角色不同表情承接天气或习惯状态，适合探索座舱助手如何把后台状态转换为角色感知；保持数据卡片可读，不用让全部 UI 一起装饰化。\n\n核验：实见原作项目 UI 组件图；作者明确角色由 Firefly/Nano Banana 扩展生成、Photoshop 精修，并有 Anything 原型。未测试 App 或天气接口。\n\n热度：Contra 搜索原项目页 44 喜欢、1.3K 浏览（约 2026-12-19 抓取）；作者称获挑战赛第一，非影片播放。",
+          "verification": "实见原作项目 UI 组件图；作者明确角色由 Firefly/Nano Banana 扩展生成、Photoshop 精修，并有 Anything 原型。未测试 App 或天气接口。",
+          "limitations": "实见原作项目 UI 组件图；作者明确角色由 Firefly/Nano Banana 扩展生成、Photoshop 精修，并有 Anything 原型。未测试 App 或天气接口。",
+          "heat": "Contra 搜索原项目页 44 喜欢、1.3K 浏览（约 2026-12-19 抓取）；作者称获挑战赛第一，非影片播放。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/BsgEBRlm-glowo-or-a-virtual-pet-for-modern-self-care"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-design-f248708e06",
+          "date": "2026-12-25",
+          "title": "OVUS · 深绿透色的智能戒指健康界面",
+          "author": "Mateo Szymkowicz",
+          "originalDateNote": "2024-06-06（Contra 原页发布；旧作）",
+          "module": "UI设计",
+          "fullText": "深绿色雾面背景搭配浅一层的半透明矩形，亮绿仅用于活动柱形、步数进度环及睡眠心率数据；较暗的次级信息自然退后。尤其适合深色仪表和健康卡片：大数字、图表、周状态半圆分别承担不同的扫读层级，而不是每个指标都高亮。\n\n核验：实际查看作者项目中活动手机 UI、组件及运动数据图；项目标注付费委托且交付设计，作者说明戒指三维图由客户供给、动态原型参考 Oura，故这里只收静态界面，不把动效或戒指模型归功于作者，也不声称实际产品可运行。\n\n热度：Contra 原项目页 100 喜欢、2.5K 浏览（约 2026-12-18 抓取）；非 app 使用量。",
+          "verification": "实际查看作者项目中活动手机 UI、组件及运动数据图；项目标注付费委托且交付设计，作者说明戒指三维图由客户供给、动态原型参考 Oura，故这里只收静态界面，不把动效或戒指模型归功于作者，也不声称实际产品可运行。",
+          "limitations": "实际查看作者项目中活动手机 UI、组件及运动数据图；项目标注付费委托且交付设计，作者说明戒指三维图由客户供给、动态原型参考 Oura，故这里只收静态界面，不把动效或戒指模型归功于作者，也不声称实际产品可运行。",
+          "heat": "Contra 原项目页 100 喜欢、2.5K 浏览（约 2026-12-18 抓取）；非 app 使用量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/qZZ2Ub3k-smart-ring-app-uxui-design"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-motion-9dc18feaec",
+          "date": "2026-12-25",
+          "title": "Qamarero · 线框依次长成餐饮 UI",
+          "author": "Z1",
+          "originalDateNote": "旧作，原页未显示精确发布日期",
+          "module": "UI动效",
+          "fullText": "三张白底餐饮界面在原位置由低保真转为高保真：左端菜单照片先长出，随后第二张菜品大图与珊瑚按钮填入，第三张心形和操作控件补完；灰线框与已完成界面短暂并存。适合把生成进度落实到固定布局内部，而不是整体换图。\n\n核验：原作者 Dribbble 6 秒视频实际逐秒抽帧；为设计过程展示，不是实际 AI 生成。\n\n热度：未核实",
+          "verification": "原作者 Dribbble 6 秒视频实际逐秒抽帧；为设计过程展示，不是实际 AI 生成。",
+          "limitations": "原作者 Dribbble 6 秒视频实际逐秒抽帧；为设计过程展示，不是实际 AI 生成。",
+          "heat": "未核实",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/21032796-Qamarero-Wireframes-to-UI-animation"
+            },
+            {
+              "label": "原片",
+              "url": "https://cdn.dribbble.com/userupload/5792145/file/large-0f2cfae3a5f3445aff44b63d6188d837.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-motion-4ecf0c7854",
+          "date": "2026-12-25",
+          "title": "Digital Detox · 两屏灰稿染色成型",
+          "author": "Natalka Smoczynska / App'n'roll",
+          "originalDateNote": "旧作，原页日期未核实",
+          "module": "UI动效",
+          "fullText": "并列的统计手机界面不位移，灰色线稿与彩色 UI 短暂并存，白灰稿转为顶部渐变、彩色柱状图、图标与明黄/粉红背景装饰。用同坐标分区显现保持结构可读，适合作为生成式界面的非描边视觉参考。\n\n核验：作者原始 GIF 3.72 秒，逐秒抽帧核验；非真实 AI 生成。\n\n热度：未核实",
+          "verification": "作者原始 GIF 3.72 秒，逐秒抽帧核验；非真实 AI 生成。",
+          "limitations": "作者原始 GIF 3.72 秒，逐秒抽帧核验；非真实 AI 生成。",
+          "heat": "未核实",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/5097490-Digital-Detox-app-wireframes-to-UI"
+            },
+            {
+              "label": "原始 GIF",
+              "url": "https://cdn.dribbble.com/userupload/42025907/file/original-d9d9167b7d9c39802dd2438296f2aed6.gif"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-motion-e97ef2d9a6",
+          "date": "2026-12-25",
+          "title": "Unveil3D Heat Map · 比赛数据长成发光地形",
+          "author": "Vlad Kutepov",
+          "originalDateNote": "2026-12-04",
+          "module": "UI动效",
+          "fullText": "场地边界固定，比赛时间推进时蓝色光点不断出现并生成实体状等高线地形，右侧统计跟着累积，约 12 秒起镜头转到斜侧视，热点隆起更明显。适合把空间位置信息、时间推进、发光强度联动表达；不是随机粒子装饰。\n\n核验：作者原片 22.8 秒每 2 秒抽帧；作者明确为虚构球队比赛演示，未实测交互。\n\n热度：Contra 6 浏览/0 赞，12 月 25 日读取的页面数据（非影片播放）",
+          "verification": "作者原片 22.8 秒每 2 秒抽帧；作者明确为虚构球队比赛演示，未实测交互。",
+          "limitations": "作者原片 22.8 秒每 2 秒抽帧；作者明确为虚构球队比赛演示，未实测交互。",
+          "heat": "Contra 6 浏览/0 赞，12 月 25 日读取的页面数据（非影片播放）",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/EBXMgNXX-unveil3-d-heat-map-dec-2026-product-design-and-engineering"
+            },
+            {
+              "label": "原片",
+              "url": "https://media.contra.com/video/upload/fl_progressive/q_auto%3Abest%2Cw_1600/qxngqwrbptwtzspxs7w9.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-motion-533355819c",
+          "date": "2026-12-25",
+          "title": "Clipo 2.0 · 设计灵感像纸片一样从屏幕进入画板",
+          "author": "Chien Pham / Linh Manh / Clipo 团队",
+          "originalDateNote": "2026-12-23 设计拆解原文，网站 2.0 年末上线",
+          "module": "UI动效",
+          "fullText": "网站把跨平台设计素材化为带着白线与彩色卡片的透明纸带，绕行实体滚轴，再过渡到 Collect 板。原站演示中鼠标拖起彩色图卡、白色 Drop on a board 浮层展开并把卡片收进文件夹。借鉴：同一个素材以连续形变完成从来源到归档的空间关系，不用中途切换无关缩略图；团队以 Blender 关键帧及几何参数驱动 Web 端重建纸带，报道 hero 压缩约 63KB。 首屏把素材内容画成彩色卷纸穿过滚轮；进入 ONE BOARD FOUR WAYS TO LOOK，实点 GRID，固定文件栏内的内容成为方块网格；点击 MAP，相同素材缩到不同区域，出现分组而非整屏替换。借鉴同一内容跨视图位置转换和固定侧栏锚点。作者另解释 6 个三维区域共享一个 WebGL Canvas。\n\n核验：云浏览器实看首屏，滚动到 Collect，标题遮罩显现且内容替换；原站 import 17.4 秒逐秒抽帧。产品安装/入库未实测。封面是原站公开 OG 画面，显示滚带和浮层。 另外在官网实点 GRID→MAP，看到同素材缩小、分组且侧栏保持；未验证产品安装或 AI 功能。\n\n热度：未核实；Codrops 12 月 23 日团队案例拆解，不当作播放量。",
+          "verification": "云浏览器实看首屏，滚动到 Collect，标题遮罩显现且内容替换；原站 import 17.4 秒逐秒抽帧。产品安装/入库未实测。封面是原站公开 OG 画面，显示滚带和浮层。 另外在官网实点 GRID→MAP，看到同素材缩小、分组且侧栏保持；未验证产品安装或 AI 功能。",
+          "limitations": "云浏览器实看首屏，滚动到 Collect，标题遮罩显现且内容替换；原站 import 17.4 秒逐秒抽帧。产品安装/入库未实测。封面是原站公开 OG 画面，显示滚带和浮层。 另外在官网实点 GRID→MAP，看到同素材缩小、分组且侧栏保持；未验证产品安装或 AI 功能。",
+          "heat": "未核实；Codrops 12 月 23 日团队案例拆解，不当作播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://clipo.one/"
+            },
+            {
+              "label": "作者完整拆解",
+              "url": "https://tympanus.net/codrops/2026/12/23/clipo/"
+            },
+            {
+              "label": "原站收集演示",
+              "url": "https://clipo.one/samples/paper-rolls/collect/import-4x3.mp4"
+            },
+            {
+              "label": "官网互动演示",
+              "url": "https://hello.clipo.one/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-motion-e4bddf0d44",
+          "date": "2026-12-25",
+          "title": "AI Chat Collection · 对话卡片变成并列编辑区",
+          "author": "Damian Skotzke",
+          "originalDateNote": "旧作，原页未显示精确发布日期",
+          "module": "UI动效",
+          "fullText": "AI 对话左侧卡片保持为视觉锚点，右面空白工作区从上方主图和题目延伸为正文，随后第三列编辑控件从右侧展开、已生成文章仍留在中间，最后收成窄聊天列。跨状态最好保留生成结果身份和对话锚点，再移动布局边界，而不是整屏重新加载。\n\n核验：原作者 4.5 秒原片实际逐秒抽帧；AI 编辑器布局探索，不是实际生成流程或上架证明。\n\n热度：未核实",
+          "verification": "原作者 4.5 秒原片实际逐秒抽帧；AI 编辑器布局探索，不是实际生成流程或上架证明。",
+          "limitations": "原作者 4.5 秒原片实际逐秒抽帧；AI 编辑器布局探索，不是实际生成流程或上架证明。",
+          "heat": "未核实",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/25536717-AI-Chat-Collection-Layout-Interaction"
+            },
+            {
+              "label": "原片",
+              "url": "https://cdn.dribbble.com/userupload/19352913/file/large-289ca143b1a2dee1aa14c487cb82e62d.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-motion-6d802ca526",
+          "date": "2026-12-25",
+          "title": "Finexa · 卡片平移与配图隐现同步",
+          "author": "Abron Studio",
+          "originalDateNote": "旧作，原页未显示精确发布日期",
+          "module": "UI动效",
+          "fullText": "标题和右上导航不动，中间深色说明卡、照片卡成对横向轮换，约 3、6、11 秒推进时相邻卡片先变为淡色、当前组再恢复饱和度，进度细线暗示阅读节拍，图片局部缩放不牵动圆角容器。适合宽容器内固定框负形的连续卡片层级提示；和插入删除避让是不同类型。\n\n核验：作者原片 12.53 秒，逐秒抽帧可见四组轮换；概念演示，未实测真实滑动。\n\n热度：未核实",
+          "verification": "作者原片 12.53 秒，逐秒抽帧可见四组轮换；概念演示，未实测真实滑动。",
+          "limitations": "作者原片 12.53 秒，逐秒抽帧可见四组轮换；概念演示，未实测真实滑动。",
+          "heat": "未核实",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://dribbble.com/shots/25197641-Interactive-Card-Scroll"
+            },
+            {
+              "label": "原片",
+              "url": "https://cdn.dribbble.com/userupload/17594575/file/large-417c5d938642060f6e7a1ed9eed8ad74.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-motion-18d6aabdae",
+          "date": "2026-12-25",
+          "title": "Wavy · 冲浪匹配按钮的微型星轨反馈",
+          "author": "Barbara Rezende",
+          "originalDateNote": "2026-06-09（旧作），作者 12 月更新已上线说明",
+          "module": "UI动效",
+          "fullText": "深蓝圆形 Magic Finder 中心图标持续稳定，少量亮点沿倾斜方向掠过边缘；左边荧光绿背景上的手机画面从待匹配到结果卡与问答选择。借鉴：小空间内保留中心按钮实体，通过有限的周边亮点表达处理状态，而不是整块闪烁。\n\n核验：作者原片 10.03 秒抽帧（原片并列界面和按钮放大展示），作者页面报告 12 月已在巴西 App Store 上线；未安装或实测实时海况。\n\n热度：Contra 27 浏览/0 赞，12 月 25 日读取页面数据（非影片播放）",
+          "verification": "作者原片 10.03 秒抽帧（原片并列界面和按钮放大展示），作者页面报告 12 月已在巴西 App Store 上线；未安装或实测实时海况。",
+          "limitations": "作者原片 10.03 秒抽帧（原片并列界面和按钮放大展示），作者页面报告 12 月已在巴西 App Store 上线；未安装或实测实时海况。",
+          "heat": "Contra 27 浏览/0 赞，12 月 25 日读取页面数据（非影片播放）",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/vFcOZlFL-mobile-app-or-wavy-a-surf-app-from-experiment-to-app-store"
+            },
+            {
+              "label": "原片",
+              "url": "https://media.contra.com/video/upload/fl_progressive/q_auto%3Abest%2Cw_2000/rdwree2loozly9pmffjm.mp4"
+            },
+            {
+              "label": "完整设计案例",
+              "url": "https://www.barbararezende.com/work/wavy-app"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-motion-7c207e6bcf",
+          "date": "2026-12-25",
+          "title": "Train Sun Seat Picker｜把选座时间轴变成车厢里的阳光",
+          "author": "peter (@peterdev934)",
+          "originalDateNote": "2026-12-23（X 原帖 ID 对应 UTC 日期）",
+          "module": "UI动效",
+          "fullText": "四个座椅在同一真实感车厢里静置；拖动太阳图标从 08:20 经过 08:44，再到 09:14，阳光从左移到右。选 12D 时显示直晒 1 小时 10 分钟，换到 12A 变成 34 分钟。值得借鉴把抽象时间、朝向和信息用同一连续光照关系表达，映射给车载光照/时间类操作。\n\n核验：Recent 条目对应的原帖视频 10 秒，静音逐帧抽查，确认时间、日照入射和左右选座状态变化；这是演示，不确认真实列车数据或功能已上线。\n\n热度：截至 12月25日 Recent 10,175 impressions、16 次外链点击，不是 X 原帖播放量。",
+          "verification": "Recent 条目对应的原帖视频 10 秒，静音逐帧抽查，确认时间、日照入射和左右选座状态变化；这是演示，不确认真实列车数据或功能已上线。",
+          "limitations": "Recent 条目对应的原帖视频 10 秒，静音逐帧抽查，确认时间、日照入射和左右选座状态变化；这是演示，不确认真实列车数据或功能已上线。",
+          "heat": "截至 12月25日 Recent 10,175 impressions、16 次外链点击，不是 X 原帖播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/peterdev934/status/2135714543082905977"
+            },
+            {
+              "label": "视频镜像与作者归属",
+              "url": "https://recent.design/i/o0itf4o-train-sun-seat-picker"
+            },
+            {
+              "label": "对应视频",
+              "url": "https://cdn.recent.design/items/o0itf4o/0/720x720.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-motion-3cbaa9229c",
+          "date": "2026-12-25",
+          "title": "Nadnova｜滚动流程卡在一条弧线上交接",
+          "author": "Nadnova Studio",
+          "originalDateNote": "2026-12-21（Dribbble 原作上传）",
+          "module": "UI动效",
+          "fullText": "在 How we work 段落滚动，步骤 02 居中正立，01 与 03 从左右倾斜探入；继续滚动，02 向左旋走、03 向右上进入，固定的刻度弧线一直存在。借鉴此种中心位置保持可读、两侧卡同时进行连续转场，让流程成为可感知轨迹。\n\n核验：云浏览器实测官网滚动经过第 02 步及 02→03 原位交接，正式 Dribbble 作品 JSON-LD 确认发布日期与对应封面。未测移动端或滚动参数。\n\n热度：12月25日原作页面可见 3 条评论，可靠播放/点赞未知。",
+          "verification": "云浏览器实测官网滚动经过第 02 步及 02→03 原位交接，正式 Dribbble 作品 JSON-LD 确认发布日期与对应封面。未测移动端或滚动参数。",
+          "limitations": "云浏览器实测官网滚动经过第 02 步及 02→03 原位交接，正式 Dribbble 作品 JSON-LD 确认发布日期与对应封面。未测移动端或滚动参数。",
+          "heat": "12月25日原作页面可见 3 条评论，可靠播放/点赞未知。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://nadnova.com/"
+            },
+            {
+              "label": "作者过程动效发布",
+              "url": "https://dribbble.com/shots/27998062-How-We-Work-Process-Section-Nadnova-Studio-Website"
+            },
+            {
+              "label": "对应演示原片",
+              "url": "https://cdn.dribbble.com/userupload/50018092/file/b9051861a04bdf182e01bc0bdd449eb3.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-motion-7461506f77",
+          "date": "2026-12-25",
+          "title": "Moveset UI｜把快速充电开关做成像素游戏中的闪电攻击",
+          "author": "Justin Finkelman",
+          "originalDateNote": "2026-12-24（Codrops 收录时间；原站发布日期未核实）",
+          "module": "UI动效",
+          "fullText": "灰色 Fast charge 滑块变黄并滑到右侧；闪电在开关、电池两对象之间建立连接，电池由普通速度进入快速充电，时长文字由 6 h to full 对应改为 40 min to full。借鉴状态反馈不只改开关颜色，而是让能量从操控端流向被控制对象。\n\n核验：云浏览器先关闭 Sound，再实际点击 Fast charge，确认 checked:true、灰到黄和 40 min to full；闪电中间画面为 Codrops 对应原作截图，其他 13 个控件未实测。\n\n热度：截至 12月25日无可靠公开作品播放/点赞。",
+          "verification": "云浏览器先关闭 Sound，再实际点击 Fast charge，确认 checked:true、灰到黄和 40 min to full；闪电中间画面为 Codrops 对应原作截图，其他 13 个控件未实测。",
+          "limitations": "云浏览器先关闭 Sound，再实际点击 Fast charge，确认 checked:true、灰到黄和 40 min to full；闪电中间画面为 Codrops 对应原作截图，其他 13 个控件未实测。",
+          "heat": "截至 12月25日无可靠公开作品播放/点赞。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://moveset-ui.vercel.app/gallery/"
+            },
+            {
+              "label": "作品解读",
+              "url": "https://tympanus.net/codrops/discover/moveset-ui/"
+            },
+            {
+              "label": "独立开关演示",
+              "url": "https://moveset-ui.vercel.app/toggle/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-motion-e7d178df7e",
+          "date": "2026-12-25",
+          "title": "Maps AI Booking｜输入胶囊扩成对话，结果留在原处",
+          "author": "erik (@flowstated)",
+          "originalDateNote": "2026-12-23（X 原帖 ID 对应 UTC 日期）",
+          "module": "UI动效",
+          "fullText": "小型 Maps 标签展开为输入胶囊，输入 table for two at 8? 后原位长成浮空白色对话卡；蓝色图标和消息气泡构成上下文锚点，Working on it 完成后替换为 Booked for 8, by the window。可借鉴将拖图标、自然语句、生成中和结果共用同一容器的连续变形。\n\n核验：Recent 对应原帖视频 9 秒静音抽查，辨认四个状态。概念动效，未验证任何真实餐厅预约或 Grok/地图功能。\n\n热度：12月25日 Recent 10,070 impressions、4 次外链点击，不是 X 原帖播放量。",
+          "verification": "Recent 对应原帖视频 9 秒静音抽查，辨认四个状态。概念动效，未验证任何真实餐厅预约或 Grok/地图功能。",
+          "limitations": "Recent 对应原帖视频 9 秒静音抽查，辨认四个状态。概念动效，未验证任何真实餐厅预约或 Grok/地图功能。",
+          "heat": "12月25日 Recent 10,070 impressions、4 次外链点击，不是 X 原帖播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/flowstated/status/2135768473137713225"
+            },
+            {
+              "label": "视频镜像与来源",
+              "url": "https://recent.design/i/wheo4qa-maps-ai-booking-ui"
+            },
+            {
+              "label": "对应视频",
+              "url": "https://cdn.recent.design/items/wheo4qa/0/720x720.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-motion-de0c708b9a",
+          "date": "2026-12-25",
+          "title": "Balloon Art Tool Onboarding｜给设计工具的路径与轮廓充气",
+          "author": "Leo (@zygat3r)",
+          "originalDateNote": "2026-12-23（X 原帖 ID 对应 UTC 日期）",
+          "module": "UI动效",
+          "fullText": "像设计协作画布的白底上，彩色光标和选区跟着红色气球造型；气球狗打结成团，逐渐转为轮廓草图，再鼓成光面花朵，蓝绿螺旋包住下方花梗。特别适合参考图形从编辑轮廓向最终材质显现的过程，不等于真实 AI 生成功能。\n\n核验：Recent 对应的视频 15.23 秒静音抽样，看到气球结、花朵线形/轮廓与实体转换，未核实工具实际可运行。\n\n热度：12月25日 Recent 10,817 impressions、35 次外链点击，非 X 实际播放。",
+          "verification": "Recent 对应的视频 15.23 秒静音抽样，看到气球结、花朵线形/轮廓与实体转换，未核实工具实际可运行。",
+          "limitations": "Recent 对应的视频 15.23 秒静音抽样，看到气球结、花朵线形/轮廓与实体转换，未核实工具实际可运行。",
+          "heat": "12月25日 Recent 10,817 impressions、35 次外链点击，非 X 实际播放。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/zygat3r/status/2135767127487611240"
+            },
+            {
+              "label": "视频镜像",
+              "url": "https://recent.design/i/z3duoyy-balloon-art-tool-onboarding"
+            },
+            {
+              "label": "对应视频",
+              "url": "https://cdn.recent.design/items/z3duoyy/0/720x720.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-motion-071a7a3a6d",
+          "date": "2026-12-25",
+          "title": "Dessn Splash Screen Experiments｜让登录反馈成为翻页和花开",
+          "author": "Kevin Grajeda (@k_grajeda)",
+          "originalDateNote": "2026-12-22（X 原帖 ID 对应 UTC 日期）",
+          "module": "UI动效",
+          "fullText": "16 秒展示多个登录首屏实验：红底手写线条、紫绿波纹、蓝底折纸翻开，以及黄底幼苗在 Continue in browser 处长成茂盛花丛，按钮更为 You're in；之后按上午、下午、傍晚呈现不同鲜花。借鉴登录成功与生长表现结合，不必另弹通用进度条。\n\n核验：Recent 对应原帖 16 秒视频静音抽样，核验折页、植物发芽至盛开和时段首屏；多个变体只作为一项案例，不确认上线。\n\n热度：12月25日 Recent 16,035 impressions、48 次外链点击，非 X 原帖播放量。",
+          "verification": "Recent 对应原帖 16 秒视频静音抽样，核验折页、植物发芽至盛开和时段首屏；多个变体只作为一项案例，不确认上线。",
+          "limitations": "Recent 对应原帖 16 秒视频静音抽样，核验折页、植物发芽至盛开和时段首屏；多个变体只作为一项案例，不确认上线。",
+          "heat": "12月25日 Recent 16,035 impressions、48 次外链点击，非 X 原帖播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/k_grajeda/status/2135470877588226061"
+            },
+            {
+              "label": "镜像条目",
+              "url": "https://recent.design/i/kvfinkz-dessn-splash-screen-experiments"
+            },
+            {
+              "label": "对应视频",
+              "url": "https://cdn.recent.design/items/kvfinkz/0/1152x720.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-play-7a7ff88982",
+          "date": "2026-12-25",
+          "title": "NOEMA · 粒子宇宙入口",
+          "author": "Creative LAB / teamprotofelix",
+          "originalDateNote": "2026-12-05 项目索引更新；首发未核",
+          "module": "趣味交互",
+          "fullText": "38 个实验被组织为黑蓝宇宙中的一圈小节点，中央粒子球与右侧作品卡对应。切到 NAMES 时选中点改变位置及颜色，输入 TIME 后粒子向文字带聚拢、再散回球形。适合参考‘界面内容本身就是星云材质’及空间节点与详情面板的对应关系，不是生成式 AI 实录。\n\n核验：12 月 25 日云浏览器实际点下一项（MINDSCAPE→NAMES，07→08）、输入 TIME 并观察粒子收聚与散开；封面为原页面作品截图。未逐一验证 38 个实验；声音未开启。\n\n热度：VibeCruiser 索引显示 2 GitHub 星，非播放或使用量；实际热度未知。",
+          "verification": "12 月 25 日云浏览器实际点下一项（MINDSCAPE→NAMES，07→08）、输入 TIME 并观察粒子收聚与散开；封面为原页面作品截图。未逐一验证 38 个实验；声音未开启。",
+          "limitations": "12 月 25 日云浏览器实际点下一项（MINDSCAPE→NAMES，07→08）、输入 TIME 并观察粒子收聚与散开；封面为原页面作品截图。未逐一验证 38 个实验；声音未开启。",
+          "heat": "VibeCruiser 索引显示 2 GitHub 星，非播放或使用量；实际热度未知。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://creative-lab.moip.ai.kr/"
+            },
+            {
+              "label": "作者源码",
+              "url": "https://github.com/teamprotofelix/Creative_LAB"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-play-d49878f3d0",
+          "date": "2026-12-25",
+          "title": "Grid Studio · 交点拖动改变整个透视网格",
+          "author": "Victor Berriel / BerrielBrands",
+          "originalDateNote": "2026-12-23 Codrops 收录；首发未核",
+          "module": "趣味交互",
+          "fullText": "黑底白线网格不是统一旋转，而是由交点划出多个相邻平面，每个平面的疏密和斜率各自变化。移动交点立即改变空间切分，增加第二点生成局部密集网格；外框仍固定。适合界面避让及以固定外框表现局部空间重排。\n\n核验：12 月 25 日云浏览器实测添加一处、拖动交点、再添加第二处；官方按钮实际导出 4800×3200 PNG，封面来自该次原作导出。未验证 SVG。\n\n热度：入选 Codrops 12 月 23 日精选；访问数据未公布。",
+          "verification": "12 月 25 日云浏览器实测添加一处、拖动交点、再添加第二处；官方按钮实际导出 4800×3200 PNG，封面来自该次原作导出。未验证 SVG。",
+          "limitations": "12 月 25 日云浏览器实测添加一处、拖动交点、再添加第二处；官方按钮实际导出 4800×3200 PNG，封面来自该次原作导出。未验证 SVG。",
+          "heat": "入选 Codrops 12 月 23 日精选；访问数据未公布。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://grid.berrielbrands.com/"
+            },
+            {
+              "label": "作者项目说明",
+              "url": "https://tympanus.net/codrops/discover/grid-studio/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-play-4d617c375b",
+          "date": "2026-12-25",
+          "title": "Flow Field Dashes · 格点短线随场旋转",
+          "author": "Max Pfennig（@mxpf）",
+          "originalDateNote": "2026-12-06 索引更新；首发未核",
+          "module": "趣味交互",
+          "fullText": "规整的黑色短线以方向和粗细表达持续流动；保留固定格点，切换 Vortex 形成涡旋，Spiral bands 令粗细呈不同明暗带。适合对固定单元阵列进行连续变化，用少量变量制造空间运动而不必让所有对象移位。\n\n核验：12 月 25 日云浏览器实测 Flow field→Vortex、Uniform→Spiral bands，并按 Pause 观察已暂停状态；封面是原作画布裁出的截图，PNG 导出未取得回执。\n\n热度：原站未公布浏览及点赞数据。",
+          "verification": "12 月 25 日云浏览器实测 Flow field→Vortex、Uniform→Spiral bands，并按 Pause 观察已暂停状态；封面是原作画布裁出的截图，PNG 导出未取得回执。",
+          "limitations": "12 月 25 日云浏览器实测 Flow field→Vortex、Uniform→Spiral bands，并按 Pause 观察已暂停状态；封面是原作画布裁出的截图，PNG 导出未取得回执。",
+          "heat": "原站未公布浏览及点赞数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://maxpfennig.haus/flow-field-dashes/"
+            },
+            {
+              "label": "作者源码",
+              "url": "https://github.com/mxpf/flow-field-dashes"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-play-3ec2f374f1",
+          "date": "2026-12-25",
+          "title": "Tilt · 可即时搭建的霓虹弹珠台",
+          "author": "jccl.me（Daily Playground）",
+          "originalDateNote": "2026-12-24",
+          "module": "趣味交互",
+          "fullText": "黑色竖向弹珠台用粉红环形碰撞点、黄色目标、紫色弹板和银白球表达不同物理功能；Build 画布加入部件后回到 Play 模式可立即试玩。球运动带有短拖尾，撞中目标点亮并计分，物理反馈同时表达操作结果。\n\n核验：12 月 25 日云浏览器实测 Build 放置一个 Bumper（Elements 16→17）并切回 Play，长按发射，银球沿导轨上行，随后积分 0→1000、Targets lit 2/5；封面是原作试玩区域截图。未测试触屏和完整一局。\n\n热度：作品页未公布访问量。",
+          "verification": "12 月 25 日云浏览器实测 Build 放置一个 Bumper（Elements 16→17）并切回 Play，长按发射，银球沿导轨上行，随后积分 0→1000、Targets lit 2/5；封面是原作试玩区域截图。未测试触屏和完整一局。",
+          "limitations": "12 月 25 日云浏览器实测 Build 放置一个 Bumper（Elements 16→17）并切回 Play，长按发射，银球沿导轨上行，随后积分 0→1000、Targets lit 2/5；封面是原作试玩区域截图。未测试触屏和完整一局。",
+          "heat": "作品页未公布访问量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://jccl.me/playground/days/2026-12-24-pjngzu/index.html"
+            },
+            {
+              "label": "原发布归档",
+              "url": "https://jccl.me/playground/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-play-7ff09b2968",
+          "date": "2026-12-25",
+          "title": "Galley · 让两种自动折行规则在画面中直接对比",
+          "author": "jccl.me（Daily Playground）",
+          "originalDateNote": "2026-12-23",
+          "module": "趣味交互",
+          "fullText": "并排展示同一段文字的贪心式与全段优化式折行，同样的容器宽度下换行、断字和空白分布明显不同。热度色块与蓝色竖向痕迹显示过紧或过松以及空白河流。可借鉴到规则驱动的卡片阵列，观察不同折行方案，而不是只比较最终照片。\n\n核验：12 月 25 日实测 Total-fit→Compare，缩窄 Measure 后双列各 14 行，但字词断点、留白带不同。封面为原作左右对比截图。不能仅凭一次样本证明算法普遍优劣。\n\n热度：原作未公布热度数据。",
+          "verification": "12 月 25 日实测 Total-fit→Compare，缩窄 Measure 后双列各 14 行，但字词断点、留白带不同。封面为原作左右对比截图。不能仅凭一次样本证明算法普遍优劣。",
+          "limitations": "12 月 25 日实测 Total-fit→Compare，缩窄 Measure 后双列各 14 行，但字词断点、留白带不同。封面为原作左右对比截图。不能仅凭一次样本证明算法普遍优劣。",
+          "heat": "原作未公布热度数据。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://jccl.me/playground/days/2026-12-23-ru35l5/index.html"
+            },
+            {
+              "label": "原发布归档",
+              "url": "https://jccl.me/playground/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-promo-ec4066d257",
+          "date": "2026-12-25",
+          "title": "Mixfont SVG-1 · 从提示词到可编辑线稿",
+          "author": "Eric Lu / Mixfont",
+          "originalDateNote": "2026-12-23（UTC）",
+          "module": "AI产品宣传",
+          "fullText": "彩色成品围绕 any idea 字样切入，黄色画布上从鞋侧视线稿、路径计数过渡到彩色插画，后段显示同角色在不同环境中的系列图，再用超大彩色弧线强调矢量缩放。把生成过程拆成路径结构与视觉填充，可借鉴于生成式 UI。\n\n核验：原发布片48秒，均匀抽查10帧；产品速度与一致性为片方展示，未独立跑模型。\n\n热度：What Ships 索引20,384（2026-12-24 07:37 UTC；非本页播放量）",
+          "verification": "原发布片48秒，均匀抽查10帧；产品速度与一致性为片方展示，未独立跑模型。",
+          "limitations": "原发布片48秒，均匀抽查10帧；产品速度与一致性为片方展示，未独立跑模型。",
+          "heat": "What Ships 索引20,384（2026-12-24 07:37 UTC；非本页播放量）",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/ericlu/status/2135863856505446695"
+            },
+            {
+              "label": "影片索引",
+              "url": "https://whatships.com/videos/mixfont-svg-1-466695/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-promo-916f9ef430",
+          "date": "2026-12-25",
+          "title": "Blink · 从想法生成网页与研究应用",
+          "author": "Bohdan Serdiuk / Flashmotion",
+          "originalDateNote": "2026-12-19（作品页）",
+          "module": "AI产品宣传",
+          "fullText": "暗底依次点亮构建前端、提示词和 Agent 工具的完成标记，再展示黑色工作区内白色预览从等待文字发展成粉色复古网页；另一段发光输入框提交问题后生成带来源的研究文字。阶段标记与固定预览位置令生成结果具有连续空间锚点。\n\n核验：作者公开宣传片55.253秒，均匀抽查10帧及作者说明；未实测生成速度或功能。 本次为另一作者与影片，非11月20日的 Flowjam 品牌片。\n\n热度：Contra 12月25日作品页3 views、0 like，非影片播放量。",
+          "verification": "作者公开宣传片55.253秒，均匀抽查10帧及作者说明；未实测生成速度或功能。 本次为另一作者与影片，非11月20日的 Flowjam 品牌片。",
+          "limitations": "作者公开宣传片55.253秒，均匀抽查10帧及作者说明；未实测生成速度或功能。 本次为另一作者与影片，非11月20日的 Flowjam 品牌片。",
+          "heat": "Contra 12月25日作品页3 views、0 like，非影片播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/mRQ6W6Oq-blink-or-ai-app-builder-launch-video"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-promo-4e3a5de852",
+          "date": "2026-12-25",
+          "title": "GameAnalytics MCP · 数据如何进入代理",
+          "author": "Nikita Skopych / Impact Frames",
+          "originalDateNote": "2026-12-17（作品页）",
+          "module": "AI产品宣传",
+          "fullText": "薄荷与淡紫柔光中，Session/Event/Revenue 三类数据先做成柔光点，再组成环绕球形的点阵 SEARCH；下半段从输入提示切到工具图标连接、流失提问、白色研究报告。抽象数据隐喻和具体产出承接，适合表达 AI 数据互联。\n\n核验：作者公开片57.173秒，10帧抽查；未实测 MCP 连接或报告结果。\n\n热度：Contra 12月25日作品页16 views、0 like，非影片播放量。",
+          "verification": "作者公开片57.173秒，10帧抽查；未实测 MCP 连接或报告结果。",
+          "limitations": "作者公开片57.173秒，10帧抽查；未实测 MCP 连接或报告结果。",
+          "heat": "Contra 12月25日作品页16 views、0 like，非影片播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://contra.com/p/NOsbR6WO-motion-design-product-video-with-ui-animation"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-promo-dbc0a9c102",
+          "date": "2026-12-25",
+          "title": "Bionic for iOS · 手机与桌面 Agent 的角色化连接",
+          "author": "Bionic",
+          "originalDateNote": "2026-12-22（UTC）",
+          "module": "AI产品宣传",
+          "fullText": "实拍手持手机进入黑色舞台，紫色像素角色切换戴安全帽的 Remote 和魔法帽；任务标签与手机、电脑等设备轮廓围绕角色散开，再回到选择 Work MacBook 的手机 UI。角色变装表达模式切换、设备轮廓表达连接关系。\n\n核验：原发布片29.867秒，10帧抽查；非实际远控性能测试。\n\n热度：What Ships 原帖索引16,555（2026-12-22 21:00 UTC；非本页播放量）",
+          "verification": "原发布片29.867秒，10帧抽查；非实际远控性能测试。",
+          "limitations": "原发布片29.867秒，10帧抽查；非实际远控性能测试。",
+          "heat": "What Ships 原帖索引16,555（2026-12-22 21:00 UTC；非本页播放量）",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/bionic/status/2135462592231727417"
+            },
+            {
+              "label": "影片索引",
+              "url": "https://whatships.com/videos/bionic-ios-727417/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-promo-8da6621b17",
+          "date": "2026-12-25",
+          "title": "Madison · 广告 Agent 的提案与批准",
+          "author": "Zernio",
+          "originalDateNote": "2026-12-23（UTC）",
+          "module": "AI产品宣传",
+          "fullText": "白底输入和广告指标面板切到黑底确认操作：Pause Brand search 卡片底部以绿字 Approved 强调由人批准；技能卡形成代理工具连接网络，结尾金属标识。状态卡表达代理建议、人工确认、随后执行。\n\n核验：50秒原影片10帧静默抽查，未测试真实广告账户或自动化能力。\n\n热度：What Ships 原帖索引68,019（2026-12-24 07:37 UTC；非本页播放量）",
+          "verification": "50秒原影片10帧静默抽查，未测试真实广告账户或自动化能力。",
+          "limitations": "50秒原影片10帧静默抽查，未测试真实广告账户或自动化能力。",
+          "heat": "What Ships 原帖索引68,019（2026-12-24 07:37 UTC；非本页播放量）",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://x.com/zernio/status/2135752791541121082"
+            },
+            {
+              "label": "影片索引",
+              "url": "https://whatships.com/videos/madison-211082/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-making-221c9ecbeb",
+          "date": "2026-12-25",
+          "title": "Spare a Thought for Santa · AI建模接回手工角色动画",
+          "author": "Framestore Design Studio / 导演 Ric Comline",
+          "originalDateNote": "2026-12-15",
+          "module": "AI制作动画",
+          "fullText": "用 AI 建立 Santa 的基础几何，而不是让视频模型决定角色演技；艺术家继续精修模型、绑定、手工动画，环境生成以原画和艺术指导为输入，最终通过传统合成统一镜头。原官网剧照里角色坐在壁炉旁，暖灯、冷蓝窗光和地毯构成鲜明空间层次；官方分解封面还保留倒立跌入壁炉的原画。对有角色资产的团队尤其有价值：把 AI 放在基底及场景生成，保留可编辑表演及可控镜头；官方未公开具体 AI 模型版本。\n\n核验：已查看官网作品原图和分解封面、官网工作流及制作名单；YouTube 成片/拆解链接真实，未完整播放。\n\n热度：成片 YouTube 搜索索引（约 2026-12-19）3,793 次观看、67 赞；非 12-25 实时计数。",
+          "verification": "已查看官网作品原图和分解封面、官网工作流及制作名单；YouTube 成片/拆解链接真实，未完整播放。",
+          "limitations": "已查看官网作品原图和分解封面、官网工作流及制作名单；YouTube 成片/拆解链接真实，未完整播放。",
+          "heat": "成片 YouTube 搜索索引（约 2026-12-19）3,793 次观看、67 赞；非 12-25 实时计数。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.framestore.com/work/spare-thought-santa"
+            },
+            {
+              "label": "原片",
+              "url": "https://www.youtube.com/watch?v=ADTX5kp7f1Y"
+            },
+            {
+              "label": "官方拆解",
+              "url": "https://www.youtube.com/watch?v=7RTxwXXhrJU"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-making-8b277e7aa4",
+          "date": "2026-12-25",
+          "title": "Surfing La Paulista · 先动捕和小车几何，再生成夜景",
+          "author": "Enoc Burgos / Juan Fernando Collazos，Reallusion × 555 Studios",
+          "originalDateNote": "2026-12-24（12-11 工作坊）",
+          "module": "AI制作动画",
+          "fullText": "先编三段分镜，再以不同角度均匀照明照片建立 Carlos Vecchi 的数字替身及身份参考；Vicon 捕捉动作，CC5/Headshot 3 与 iClone 8 处理角色、车辆和摄影机，AI Studio/Seedance 2.5 以 3D 表演、首尾帧及真实街景作为生成条件。成片由雨夜街道切驾驶位、车顶站立、人物特写再到城市俯视。将图像模型和姿态控制分开：简单车身、透视网格/地板也能保证动作与物体接触，这是比只改提示词更有用的结构输入。\n\n核验：读取官方合作团队制作说明、原始分镜和 3D 导引对照；原片实际抽查每2秒画面，36.309秒（静音视觉采样）。未重做工作流。\n\n热度：原站 12-25 未公开成片播放或点赞数；不能把会议参与人数当播放量。",
+          "verification": "读取官方合作团队制作说明、原始分镜和 3D 导引对照；原片实际抽查每2秒画面，36.309秒（静音视觉采样）。未重做工作流。",
+          "limitations": "读取官方合作团队制作说明、原始分镜和 3D 导引对照；原片实际抽查每2秒画面，36.309秒（静音视觉采样）。未重做工作流。",
+          "heat": "原站 12-25 未公开成片播放或点赞数；不能把会议参与人数当播放量。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://magazine.reallusion.com/2026/12/24/2026-virtual-production-summit-reallusion-555-studios-pioneer-3d-guided-ai-in-brazil/amp/"
+            },
+            {
+              "label": "原始成片",
+              "url": "https://videopress.com/embed/bDzrmGQR"
+            },
+            {
+              "label": "原分镜",
+              "url": "https://magazine.reallusion.com/wp-content/uploads/2026/12/image-d27e42ce.jpeg"
+            },
+            {
+              "label": "3D导引图",
+              "url": "https://magazine.reallusion.com/wp-content/uploads/2026/12/3D-Guided-AI-Workflow-1024x572.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-making-9922db66df",
+          "date": "2026-12-25",
+          "title": "The Hollows at the Storm Bell · 灰模对照验证生成走位",
+          "author": "Aaron Orelup",
+          "originalDateNote": "2026-10-16（旧作拆解）",
+          "module": "AI制作动画",
+          "fullText": "作者先为角色、道具、场景画统一风格参考，适合可视化而非文字描述的镜头用 Blender 灰模预演，其他镜头直接生成；MiniMax-H3 依据预演、风格图片和分镜指令生成。Claude 自动做红线轮廓叠加/灰模与成片并排，人负责参考修正、动作和取舍。6 秒并排片能看到灰模中的穹顶、人物及动作走位大致对应暗金色最终画面；72.2 秒原成片有红色轮廓标记哪些镜头受3D引导。参考做法：将布局及相机从审美描述分离，结果与灰模对齐逐镜检查；作者的小样控制强度实验不可等同所有模型的通用参数。\n\n核验：已读作者原文，实际查看两条原站 MP4（72.2s 与 6s，静音每2秒取帧），未重做。\n\n热度：作者官网无可核实播放/赞数（12-25）。",
+          "verification": "已读作者原文，实际查看两条原站 MP4（72.2s 与 6s，静音每2秒取帧），未重做。",
+          "limitations": "已读作者原文，实际查看两条原站 MP4（72.2s 与 6s，静音每2秒取帧），未重做。",
+          "heat": "作者官网无可核实播放/赞数（12-25）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://aaronorelup.com/ledger/previs-film-flow/"
+            },
+            {
+              "label": "灰模vs生成结果",
+              "url": "https://aaronorelup.com/media/previs-film-flow/s04-side-by-side.mp4"
+            },
+            {
+              "label": "完整片及红线",
+              "url": "https://aaronorelup.com/media/previs-film-flow/hollows-red-outline.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-making-5f168e4343",
+          "date": "2026-12-25",
+          "title": "The Santa Tracker · Claude 编程制作可编辑的 3D 动画",
+          "author": "Steve Ohanians / Clear Digital，角色设计 Danny Halvorson",
+          "originalDateNote": "2026-12-03",
+          "module": "AI制作动画",
+          "fullText": "粉色长毛吉祥物 Specs 在电脑前，先看到角色泄气再到拉电缆。作者先做好角色绑定和毛发（作者称约230万根毛发），准备明确逐镜故事和长度，让 Claude Fable 5.2 通过 Python 在 Blender 建真实模型、灯光、镜头与动画，再通过 RunPod 渲染。之后按时间轴逐条导演反馈；片中电脑 UI 由真实网页逐帧渲成 1,661 张画面放进玻璃屏，并保留角色倒影。借鉴：关键角色先锁资产，AI 改代码/镜头而非整体重抽；UI 实体屏幕保留其真实时间与物理反射。2分23秒成片及流程由作者公开；具体数值是作者从文件统计，非独立审计。\n\n核验：实际查看作者官网0:25.4、0:30.7等原镜头剧照及屏幕反射图；源 YouTube 在本轮未成功播放，不把静态帧当连续动作实测。\n\n热度：原站未公开播放量（12-25）。",
+          "verification": "实际查看作者官网0:25.4、0:30.7等原镜头剧照及屏幕反射图；源 YouTube 在本轮未成功播放，不把静态帧当连续动作实测。",
+          "limitations": "实际查看作者官网0:25.4、0:30.7等原镜头剧照及屏幕反射图；源 YouTube 在本轮未成功播放，不把静态帧当连续动作实测。",
+          "heat": "原站未公开播放量（12-25）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.cleardigital.com/insights/video/santa-tracker-3d-animated-film-behind-the-build"
+            },
+            {
+              "label": "原片",
+              "url": "https://www.youtube.com/watch?v=RyKpod6IMmg"
+            },
+            {
+              "label": "电脑屏幕镜头",
+              "url": "https://media.cleardigital.com/app/uploads/2026/12/santa-tracker-page-in-the-film.webp"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-making-a77d637a4c",
+          "date": "2026-12-25",
+          "title": "Four Days, Ninety Seconds · 四角色 Agent 的一致性流水线",
+          "author": "Jimmy Chung / Skytech Creations",
+          "originalDateNote": "2026-10-31 拆解；成片 2026-11-23 发布（旧作）",
+          "module": "AI制作动画",
+          "fullText": "90秒竖屏中华风Q版妈祖与小朋友：四个 Agent 不互相直接调用，而通过看板交接，编剧拆20镜；插画员参考图生成每镜首尾帧；动画员生成4–5秒段；QA对固定角色表做轮廓/色彩检查并用内容哈希查重复。作者记载缓存被清空导致服饰从红变粉、整集返工；后来把参考图跟剧集一起版本化。遇视频接口失败采用 FFmpeg 平移变焦和淡切，作者明确承认那段是动效而不是角色动画。可借鉴：为生产制定可验收资产锁、失败回退，不以工具自动生成代替质量判断。具体模型版本未披露。\n\n核验：作者原站视频实际抽查画面每5秒；ffprobe视频长90.000秒、768×1344（音轨约95秒，未播放）；文字工序与失败归因是作者自述。\n\n热度：未核到原作者公开播放/赞数（12-25）。",
+          "verification": "作者原站视频实际抽查画面每5秒；ffprobe视频长90.000秒、768×1344（音轨约95秒，未播放）；文字工序与失败归因是作者自述。",
+          "limitations": "作者原站视频实际抽查画面每5秒；ffprobe视频长90.000秒、768×1344（音轨约95秒，未播放）；文字工序与失败归因是作者自述。",
+          "heat": "未核到原作者公开播放/赞数（12-25）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://www.jimmy.hk/blog/ai-short-film-pipeline/"
+            },
+            {
+              "label": "原始视频",
+              "url": "https://www.jimmy.hk/media/ep001/episode_001_v4.mp4"
+            },
+            {
+              "label": "作者 YouTube Shorts",
+              "url": "https://www.youtube.com/shorts/V1NCMs2Q8cc"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-making-a56d2ae8c5",
+          "date": "2026-12-25",
+          "title": "TRUE NORTH · 多视图角色参考和角色导向特写",
+          "author": "Daniel Atzil / ArcaneWiz",
+          "originalDateNote": "2026-12-12 制作文章（12-21更新）",
+          "module": "AI制作动画",
+          "fullText": "父子记忆主题短片，先以 GPT 设计角色前侧后视及衣服细节，Magnific 生成基础画面，大部分视频由 Dreamina 内的 Seedance 2.5 生成；OpenArt DIRECTOR 辅助重整故事，Topaz 放大、CapCut 剪制作纪录。官网雪湿森林俯拍中父子前后分开，细小人物与深色树干建立纵深，参考表有多个方向的衣服和面部。作者坦言最难的是在雪上画 X 的动作；学习重点是拆开角色参考、精确接触动作与镜头构图，而非把故事提示直接扔给视频模型。\n\n核验：读取导演制作流程，实际查看原始剧照及角色多视图；YouTube 原片与4:33幕后均已查到作者链接，本轮未完整播放。\n\n热度：原站未显示播放/赞数（12-25）。",
+          "verification": "读取导演制作流程，实际查看原始剧照及角色多视图；YouTube 原片与4:33幕后均已查到作者链接，本轮未完整播放。",
+          "limitations": "读取导演制作流程，实际查看原始剧照及角色多视图；YouTube 原片与4:33幕后均已查到作者链接，本轮未完整播放。",
+          "heat": "原站未显示播放/赞数（12-25）。",
+          "links": [
+            {
+              "label": "查看原作",
+              "url": "https://arcanewiz.com/how-i-made-true-north-ai-short-film/"
+            },
+            {
+              "label": "原片",
+              "url": "https://www.youtube.com/watch?v=9PAOGcPtwko"
+            },
+            {
+              "label": "幕后制作",
+              "url": "https://www.youtube.com/watch?v=jDvohxyk_eg"
+            },
+            {
+              "label": "角色多视图",
+              "url": "https://arcanewiz.com/wp-content/uploads/2026/11/arc1885-tn-son-sheet-1280.webp"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "title": "12 月 24 日 UI 与动效设计精选",
